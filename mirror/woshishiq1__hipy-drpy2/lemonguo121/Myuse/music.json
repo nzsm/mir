@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "musicSources": [
+    {
+      "id": "aiting",
+      "name": "爱听",
+      "baseUrl": "https://www.2t58.com",
+      "rules": {
+        "search": {
+          "music": {
+            "url": "/so/{query}/{page}.html",
+            "format": "html",
+            "list": "div.play_list li",
+            "pageSize": 68,
+            "fields": {
+              "id": {
+                "selector": "a",
+                "attribute": "href",
+                "regex": "/song/(.*?)\\.html",
+                "group": 1
+              },
+              "title": {
+                "selector": "a",
+                "split": " - ",
+                "index": 1,
+                "remainder": true
+              },
+              "artist": {
+                "selector": "a",
+                "split": " - ",
+                "index": 0
+              },
+              "artwork": {
+                "selector": "img",
+                "attribute": "src",
+                "url": true
+              }
+            }
+          }
+        },
+        "topLists": {
+          "url": "/list/top.html",
+          "format": "html",
+          "group": "官方榜单",
+          "list": "div.ilingku_fl li",
+          "fields": {
+            "id": {
+              "selector": "a",
+              "attribute": "href",
+              "regex": "/list/(.*?)\\.html",
+              "group": 1
+            },
+            "title": {
+              "selector": "a"
+            },
+            "description": {
+              "value": "来自爱听音乐"
+            }
+          },
+          "prepend": [
+            {
+              "id": "new",
+              "title": "新歌榜",
+              "description": "来自爱听音乐"
+            },
+            {
+              "id": "top",
+              "title": "飙升榜",
+              "description": "来自爱听音乐"
+            }
+          ]
+        },
+        "topListDetail": {
+          "url": "/list/{id}/{page}.html",
+          "format": "html",
+          "list": "div.play_list li",
+          "pageSize": 68,
+          "maxPages": 3,
+          "fields": {
+            "id": {
+              "selector": "a",
+              "attribute": "href",
+              "regex": "/song/(.*?)\\.html",
+              "group": 1
+            },
+            "title": {
+              "selector": "a",
+              "split": "_",
+              "index": 1,
+              "remainder": true
+            },
+            "artist": {
+              "selector": "a",
+              "split": "_",
+              "index": 0
+            },
+            "artwork": {
+              "selector": "img",
+              "attribute": "src",
+              "url": true
+            }
+          }
+        },
+        "media": {
+          "page": "/song/{id}.html",
+          "format": "json",
+          "fetch": {
+            "url": "/js/play.php",
+            "method": "POST",
+            "form": {
+              "id": "{id}",
+              "type": "music"
+            },
+            "decode": {
+              "url": "decodeUrl"
+            }
+          },
+          "fields": {
+            "url": {
+              "path": "url",
+              "url": true,
+              "absolute": true
+            }
+          }
+        },
+        "lyric": {
+          "page": "/song/{id}.html",
+          "format": "text",
+          "fetch": {
+            "url": "/plug/down.php",
+            "query": {
+              "ac": "music",
+              "lk": "lrc",
+              "id": "{id}"
+            }
+          },
+          "fields": {
+            "rawLrc": {
+              "path": "",
+              "replace": [
+                {
+                  "pattern": "(www\\.44h4\\.com|www\\.2t58\\.com|44h4|2t58|欢迎来访|爱听音乐网)",
+                  "with": "****"
+                }
+              ]
+            }
+          }
+        },
+        "artwork": {
+          "url": "/js/play.php",
+          "method": "POST",
+          "format": "json",
+          "referer": "/song/{id}.html",
+          "form": {
+            "id": "{id}",
+            "type": "music"
+          },
+          "fields": {
+            "artwork": {
+              "path": "pic",
+              "url": true
+            }
+          }
+        }
+      },
+      "legacyBaseUrls": [
+        "https://music.2t58.com"
+      ]
+    },
+    {
+      "id": "zz",
+      "name": "种子",
+      "baseUrl": "https://zz123.com",
+      "rules": {
+        "search": {
+          "music": {
+            "url": "/ajax/?act=search&key={query}&lang=",
+            "format": "json",
+            "list": "data",
+            "fields": {
+              "id": {
+                "path": "id"
+              },
+              "title": {
+                "path": "mname"
+              },
+              "artist": {
+                "path": "sname"
+              },
+              "artwork": {
+                "path": "pic",
+                "url": true
+              },
+              "duration": {
+                "path": "play_time",
+                "seconds": true
+              }
+            }
+          },
+          "album": {
+            "url": "/ajax/?act=search&key={query}&lang=&type=album",
+            "format": "json",
+            "list": "data",
+            "fields": {
+              "id": {
+                "path": "id"
+              },
+              "title": {
+                "path": "mname"
+              },
+              "artist": {
+                "path": "sname"
+              },
+              "artwork": {
+                "path": "pic",
+                "url": true
+              },
+              "duration": {
+                "path": "play_time",
+                "seconds": true
+              }
+            }
+          },
+          "artist": {
+            "url": "/ajax/?act=search&key={query}&lang=&type=artist",
+            "format": "json",
+            "list": "data",
+            "fields": {
+              "id": {
+                "path": "id"
+              },
+              "title": {
+                "path": "mname"
+              },
+              "artist": {
+                "path": "sname"
+              },
+              "artwork": {
+                "path": "pic",
+                "url": true
+              },
+              "duration": {
+                "path": "play_time",
+                "seconds": true
+              }
+            }
+          },
+          "sheet": {
+            "url": "/ajax/?act=search&key={query}&lang=&type=sheet",
+            "format": "json",
+            "list": "data",
+            "fields": {
+              "id": {
+                "path": "id"
+              },
+              "title": {
+                "path": "mname"
+              },
+              "artist": {
+                "path": "sname"
+              },
+              "artwork": {
+                "path": "pic",
+                "url": true
+              },
+              "duration": {
+                "path": "play_time",
+                "seconds": true
+              }
+            }
+          }
+        },
+        "topLists": {
+          "url": "/",
+          "format": "html",
+          "list": ".d-none .cate-list a",
+          "group": "种子音乐",
+          "fields": {
+            "id": {
+              "attribute": "href",
+              "regex": "/list/(\\w+)\\.htm",
+              "group": 1
+            },
+            "title": {},
+            "description": {
+              "value": "来自种子音乐"
+            }
+          }
+        },
+        "topListDetail": {
+          "url": "/ajax/?act=topsong&topid={id}&lang=",
+          "format": "json",
+          "list": "data",
+          "fields": {
+            "id": {
+              "path": "id"
+            },
+            "title": {
+              "path": "mname"
+            },
+            "artist": {
+              "path": "sname"
+            },
+            "artwork": {
+              "path": "pic",
+              "url": true
+            },
+            "duration": {
+              "path": "play_time",
+              "seconds": true
+            }
+          }
+        },
+        "media": {
+          "url": "/ajax/?act=songinfo&id={id}&lang=",
+          "format": "json",
+          "fields": {
+            "url": {
+              "path": "data.mp3",
+              "url": true
+            }
+          }
+        },
+        "lyric": {
+          "url": "/ajax/?act=songinfo&id={id}&lang=",
+          "format": "json",
+          "fields": {
+            "rawLrc": {
+              "path": "data.lrc"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "htqyy",
+      "name": "好听轻音乐",
+      "baseUrl": "http://www.htqyy.com",
+      "rules": {
+        "search": {
+          "music": {
+            "format": "html",
+            "list": "#musicList li",
+            "fields": {
+              "id": {
+                "selector": ".title a[href^=\"/play/\"]",
+                "attribute": "href",
+                "regex": "/play/(\\d+)",
+                "group": 1
+              },
+              "title": {
+                "selector": ".title a[href^=\"/play/\"]",
+                "replace": [
+                  {
+                    "pattern": "\\s+",
+                    "with": " "
+                  }
+                ]
+              },
+              "artist": {
+                "selector": ".artistName a"
+              },
+              "duration": {
+                "value": "0"
+              },
+              "artwork": {
+                "value": ""
+              }
+            },
+            "page": "/",
+            "fetch": {
+              "url": "/home/search?wd={query}"
+            }
+          }
+        },
+        "topLists": {
+          "url": "/top",
+          "format": "html",
+          "list": ".topL a[href^=\"/top/\"]:not([href=\"/top/gedan\"])",
+          "group": "好听轻音乐",
+          "fields": {
+            "id": {
+              "attribute": "href",
+              "regex": "/top/([A-Za-z]+)"
+            },
+            "title": {
+              "attribute": "title"
+            },
+            "description": {
+              "value": "来自好听轻音乐，每榜最多读取200首"
+            }
+          }
+        },
+        "topListDetail": {
+          "format": "html",
+          "list": "#musicList li",
+          "pageStart": 0,
+          "pageSize": 20,
+          "maxPages": 10,
+          "fields": {
+            "id": {
+              "selector": ".title a[href^=\"/play/\"]",
+              "attribute": "href",
+              "regex": "/play/(\\d+)",
+              "group": 1
+            },
+            "title": {
+              "selector": ".title a[href^=\"/play/\"]",
+              "replace": [
+                {
+                  "pattern": "\\s+",
+                  "with": " "
+                }
+              ]
+            },
+            "artist": {
+              "selector": ".artistName a"
+            },
+            "duration": {
+              "value": "0"
+            },
+            "artwork": {
+              "value": ""
+            }
+          },
+          "page": "/top/{id}",
+          "fetch": {
+            "url": "/top/musicList/{id}?pageIndex={page}&pageSize=20",
+            "headers": {
+              "X-Requested-With": "XMLHttpRequest"
+            }
+          }
+        },
+        "media": {
+          "page": "/",
+          "format": "html",
+          "fetch": {
+            "url": "/play/{id}"
+          },
+          "headers": {
+            "Referer": "http://www.htqyy.com/play/{id}"
+          },
+          "useBrowserUserAgent": true,
+          "fields": {
+            "url": {
+              "concat": [
+                {
+                  "selector": "html",
+                  "regex": "\\bvar\\s+(?:fileHost\\s*=\\s*|playPath\\s*=\\s*window\\.playPath\\s*\\|\\|\\s*)[\\\"\\x27]([^\\\"\\x27]+)"
+                },
+                {
+                  "selector": "html",
+                  "regex": "(?:PageData\\.musicId|\\bvar\\s+musicId)\\s*=\\s*[\\\"\\x27](\\d+)"
+                },
+                {
+                  "value": "/"
+                },
+                {
+                  "selector": "html",
+                  "regex": "(?:PageData\\.format\\s*=\\s*|\\bfmt\\s*:\\s*)[\\\"\\x27]([^\\\"\\x27]+)"
+                },
+                {
+                  "value": "/"
+                },
+                {
+                  "selector": "html",
+                  "regex": "(?:PageData\\.code|\\bvar\\s+code)\\s*=\\s*[\\\"\\x27]?(\\d+)"
+                }
+              ],
+              "url": true,
+              "absolute": true
+            }
+          }
+        },
+        "artwork": {
+          "url": "/play/{id}",
+          "format": "html",
+          "referer": "/",
+          "fields": {
+            "artwork": {
+              "selector": "html",
+              "regex": "(?:\\bvar\\s+imgUrl|\\bmedia2\\.pic)\\s*=\\s*[\\\"\\x27]([^\\\"\\x27]+)",
+              "url": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "gequla",
+      "name": "歌曲宝（gequla）",
+      "baseUrl": "https://www.gequla.com",
+      "rules": {
+        "search": {
+          "music": {
+            "url": "https://open.puduoduo.top/zb_users/plugin/kk_music/api.php?act=searchmusic&word={query}&limit=50",
+            "format": "json",
+            "list": "data.songs",
+            "fields": {
+              "id": {
+                "path": "id"
+              },
+              "title": {
+                "path": "name"
+              },
+              "artist": {
+                "path": "artists"
+              },
+              "duration": {
+                "path": "duration",
+                "regex": "^(\\d+)\\d{3}$"
+              },
+              "artwork": {
+                "path": "picUrl",
+                "url": true,
+                "replace": [
+                  {
+                    "pattern": "^http:",
+                    "with": "https:"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "topLists": {
+          "url": "/",
+          "format": "html",
+          "list": ".charts-wrap .chart-card:last-child",
+          "group": "歌曲宝（gequla）",
+          "fields": {
+            "id": {
+              "value": "hot"
+            },
+            "title": {
+              "selector": ".panel-title"
+            },
+            "description": {
+              "value": "网站首页展示的热歌，非完整排行榜"
+            }
+          }
+        },
+        "topListDetail": {
+          "url": "/",
+          "format": "html",
+          "list": ".charts-wrap .chart-card:last-child .chart-item",
+          "fields": {
+            "id": {
+              "selector": "a.chart-song",
+              "attribute": "href",
+              "regex": "[?&]id=(\\d+)"
+            },
+            "title": {
+              "selector": "a.chart-song"
+            },
+            "artist": {
+              "selector": ".listen-time"
+            },
+            "duration": {
+              "value": "0"
+            },
+            "artwork": {
+              "value": ""
+            }
+          }
+        },
+        "media": {
+          "url": "https://open.puduoduo.top/zb_users/plugin/kk_music/api.php?act=musicurl&id={id}&quality=standard",
+          "format": "json",
+          "fields": {
+            "url": {
+              "path": "data.url",
+              "url": true,
+              "absolute": true
+            }
+          }
+        },
+        "artwork": {
+          "url": "https://open.puduoduo.top/zb_users/plugin/kk_music/api.php?act=songdetail&id={id}",
+          "format": "json",
+          "referer": "/",
+          "fields": {
+            "artwork": {
+              "path": "data.cover",
+              "url": true,
+              "replace": [
+                {
+                  "pattern": "^http:",
+                  "with": "https:"
+                }
+              ]
+            }
+          }
+        },
+        "lyric": {
+          "url": "https://open.puduoduo.top/zb_users/plugin/kk_music/api.php?act=lyric&id={id}",
+          "format": "json",
+          "fields": {
+            "rawLrc": {
+              "path": "data.lyric"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

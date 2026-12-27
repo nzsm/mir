@@ -1,0 +1,5738 @@
+[
+  {
+    "name": "📺大师兄",
+    "api": "http://www.dsxys8.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "http://www.dsxys8.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/sort-1-{{page}}/",
+        "url2": "/sort-1/"
+      },
+      {
+        "name": "连续剧",
+        "url": "/sort-2-{{page}}/",
+        "url2": "/sort-2/"
+      },
+      {
+        "name": "综艺",
+        "url": "/sort-3-{{page}}/",
+        "url2": "/sort-3/"
+      },
+      {
+        "name": "动漫",
+        "url": "/sort-4-{{page}}/",
+        "url2": "/sort-4/"
+      },
+      {
+        "name": "短剧",
+        "url": "/sort-27-{{page}}/",
+        "url2": "/sort-27/"
+      },
+      {
+        "name": "理论片",
+        "url": "/sort-20-{{page}}/",
+        "url2": "/sort-20/"
+      },
+      {
+        "name": "动作片",
+        "url": "/sort-5-{{page}}/",
+        "url2": "/sort-5/"
+      },
+      {
+        "name": "喜剧片",
+        "url": "/sort-6-{{page}}/",
+        "url2": "/sort-6/"
+      },
+      {
+        "name": "爱情片",
+        "url": "/sort-7-{{page}}/",
+        "url2": "/sort-7/"
+      },
+      {
+        "name": "科幻片",
+        "url": "/sort-8-{{page}}/",
+        "url2": "/sort-8/"
+      },
+      {
+        "name": "恐怖片",
+        "url": "/sort-9-{{page}}/",
+        "url2": "/sort-9/"
+      },
+      {
+        "name": "剧情片",
+        "url": "/sort-10-{{page}}/",
+        "url2": "/sort-10/"
+      },
+      {
+        "name": "战争片",
+        "url": "/sort-11-{{page}}/",
+        "url2": "/sort-11/"
+      },
+      {
+        "name": "国产剧",
+        "url": "/sort-12-{{page}}/",
+        "url2": "/sort-12/"
+      },
+      {
+        "name": "香港剧",
+        "url": "/sort-13-{{page}}/",
+        "url2": "/sort-13/"
+      },
+      {
+        "name": "台湾剧",
+        "url": "/sort-14-{{page}}/",
+        "url2": "/sort-14/"
+      },
+      {
+        "name": "日本剧",
+        "url": "/sort-15-{{page}}/",
+        "url2": "/sort-15/"
+      },
+      {
+        "name": "韩国剧",
+        "url": "/sort-16-{{page}}/",
+        "url2": "/sort-16/"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/sort-17-{{page}}/",
+        "url2": "/sort-17/"
+      },
+      {
+        "name": "国产动漫",
+        "url": "/sort-28-{{page}}/",
+        "url2": "/sort-28/"
+      },
+      {
+        "name": "日韩动漫",
+        "url": "/sort-30-{{page}}/",
+        "url2": "/sort-30/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/detail-'], .stui-vodlist__thumb, .myui-vodlist__thumb, .module-item, .module-poster-item",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.pic-text1@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search--------------/?wd={{key}}",
+      "list": "a[href*='/detail-'], .stui-vodlist__thumb, .myui-vodlist__thumb, .module-item",
+      "name": "title||img@alt||.title@text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.myui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/play-'], .stui-content__playlist a, .myui-content__list a, .module-play-list a, .module-play-list-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/play-'], .stui-content__playlist a, .myui-content__list a, .module-play-list a",
+      "name": "text||title||span@text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺冠建影视",
+    "api": "https://www.pandaguard.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://www.pandaguard.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/lanmu/1/page/{{page}}/",
+        "url2": "/lanmu/1/"
+      },
+      {
+        "name": "连续剧",
+        "url": "/lanmu/2/page/{{page}}/",
+        "url2": "/lanmu/2/"
+      },
+      {
+        "name": "综艺",
+        "url": "/lanmu/3/page/{{page}}/",
+        "url2": "/lanmu/3/"
+      },
+      {
+        "name": "动漫",
+        "url": "/lanmu/4/page/{{page}}/",
+        "url2": "/lanmu/4/"
+      },
+      {
+        "name": "Netflix",
+        "url": "/lanmu/16/page/{{page}}/",
+        "url2": "/lanmu/16/"
+      },
+      {
+        "name": "短剧",
+        "url": "/lanmu/36/page/{{page}}/",
+        "url2": "/lanmu/36/"
+      },
+      {
+        "name": "AI漫剧",
+        "url": "/lanmu/37/page/{{page}}/",
+        "url2": "/lanmu/37/"
+      },
+      {
+        "name": "体育",
+        "url": "/lanmu/31/page/{{page}}/",
+        "url2": "/lanmu/31/"
+      },
+      {
+        "name": "热榜",
+        "url": "/label/hot/",
+        "url2": "/label/hot/"
+      }
+    ],
+    "list": {
+      "list": "a.module-poster-item, .module-item",
+      "name": "title||.module-poster-item-title@text||img@alt",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img@data-original||img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}-------------/",
+      "list": "a.module-poster-item, .module-item",
+      "name": "title||.module-poster-item-title@text||img@alt",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.module-info-introduction@html||.module-info-item@html||title@text"
+    },
+    "play": {
+      "list": "a.module-play-list-link, .module-play-list a",
+      "name": "span@text||text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.module-play-list-link, .module-play-list a",
+      "name": "span@text||text||title",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺骚火",
+    "api": "https://saohuo.tv",
+    "type": 2,
+    "searchable": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Referer": "https://saohuo.tv"
+    },
+    "removeReferer": true,
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/list/1-{{page}}.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/list/2-{{page}}.html"
+      },
+      {
+        "name": "大陆剧",
+        "url": "/list/20-{{page}}.html"
+      },
+      {
+        "name": "TVB",
+        "url": "/list/21-{{page}}.html"
+      },
+      {
+        "name": "韩剧",
+        "url": "/list/22-{{page}}.html"
+      },
+      {
+        "name": "美剧",
+        "url": "/list/23-{{page}}.html"
+      },
+      {
+        "name": "日剧",
+        "url": "/list/24-{{page}}.html"
+      },
+      {
+        "name": "英剧",
+        "url": "/list/25-{{page}}.html"
+      },
+      {
+        "name": "台剧",
+        "url": "/list/26-{{page}}.html"
+      },
+      {
+        "name": "其它剧",
+        "url": "/list/27-{{page}}.html"
+      },
+      {
+        "name": "喜剧",
+        "url": "/list/6-{{page}}.html"
+      },
+      {
+        "name": "爱情",
+        "url": "/list/7-{{page}}.html"
+      },
+      {
+        "name": "恐怖",
+        "url": "/list/8-{{page}}.html"
+      },
+      {
+        "name": "动作",
+        "url": "/list/9-{{page}}.html"
+      },
+      {
+        "name": "科幻",
+        "url": "/list/10-{{page}}.html"
+      },
+      {
+        "name": "战争",
+        "url": "/list/11-{{page}}.html"
+      },
+      {
+        "name": "犯罪",
+        "url": "/list/12-{{page}}.html"
+      },
+      {
+        "name": "动画",
+        "url": "/list/13-{{page}}.html"
+      },
+      {
+        "name": "奇幻",
+        "url": "/list/14-{{page}}.html"
+      },
+      {
+        "name": "剧情",
+        "url": "/list/15-{{page}}.html"
+      },
+      {
+        "name": "冒险",
+        "url": "/list/16-{{page}}.html"
+      },
+      {
+        "name": "悬疑",
+        "url": "/list/17-{{page}}.html"
+      },
+      {
+        "name": "惊悚",
+        "url": "/list/18-{{page}}.html"
+      },
+      {
+        "name": "其它",
+        "url": "/list/19-{{page}}.html"
+      }
+    ],
+    "search": {
+      "url": "/s----------.html?wd={{key}}",
+      "list": ".v_list .v_img",
+      "name": "a.0@title",
+      "tips": ".v_note@.text",
+      "coverUrl": "img.0@data-original",
+      "detailUrl": "a.0@href"
+    },
+    "detail": {
+      "meta": ".v_info_box > p@text"
+    },
+    "play": {
+      "list": "li.current a",
+      "reverse": true,
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺57短剧",
+    "api": "https://57duanju.org",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://57duanju.org/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "成人AI短剧",
+        "url": "/aichengduanju/{{page}}/",
+        "url2": "/aichengduanju/"
+      },
+      {
+        "name": "热门短剧",
+        "url": "/hot-dramas/{{page}}/",
+        "url2": "/hot-dramas/"
+      },
+      {
+        "name": "连载中",
+        "url": "/ongoing/{{page}}/",
+        "url2": "/ongoing/"
+      },
+      {
+        "name": "人气",
+        "url": "/popular/{{page}}/",
+        "url2": "/popular/"
+      },
+      {
+        "name": "排行",
+        "url": "/top/{{page}}/",
+        "url2": "/top/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/events/']",
+      "name": "img@alt||@title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/?q={{key}}",
+      "list": "a[href*='/events/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "video",
+      "name": "播放",
+      "url": "data-hls-src||data-fallback-src||src||data-hls"
+    },
+    "toc": {
+      "list": "video",
+      "name": "播放",
+      "url": "data-hls-src||data-fallback-src||src||data-hls"
+    }
+  },
+  {
+    "name": "📺91短剧",
+    "api": "https://91kankan.cc",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://91kankan.cc/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "AI成人短剧",
+        "url": "/ai-duanju/{{page}}/",
+        "url2": "/ai-duanju/"
+      },
+      {
+        "name": "AI成人漫剧",
+        "url": "/ai-manju/{{page}}/",
+        "url2": "/ai-manju/"
+      },
+      {
+        "name": "专题",
+        "url": "/topics/{{page}}/",
+        "url2": "/topics/"
+      },
+      {
+        "name": "排行榜",
+        "url": "/ranks/hot/{{page}}/",
+        "url2": "/ranks/hot/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/video/']",
+      "name": "img@alt||@title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/?q={{key}}",
+      "list": "a[href*='/video/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/data-hg-src=\"(https?:\\/\\/[^\"]+\\.mp4[^\"]*)\"/);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/data-hls-src=\"([^\"]+)\"/);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/data-hg-src=\"(https?:\\/\\/[^\"]+\\.mp4[^\"]*)\"/);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/data-hls-src=\"([^\"]+)\"/);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺网飞猫",
+    "api": "https://www.fjszjm.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://www.fjszjm.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/wfmwutp/1-{{page}}.html",
+        "url2": "/wfmwutp/1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/wfmwutp/2-{{page}}.html",
+        "url2": "/wfmwutp/2.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/wfmwutp/3-{{page}}.html",
+        "url2": "/wfmwutp/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/wfmwutp/4-{{page}}.html",
+        "url2": "/wfmwutp/4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/wfmwutp/5-{{page}}.html",
+        "url2": "/wfmwutp/5.html"
+      },
+      {
+        "name": "动作片",
+        "url": "/wfmwutp/6-{{page}}.html",
+        "url2": "/wfmwutp/6.html"
+      },
+      {
+        "name": "喜剧片",
+        "url": "/wfmwutp/7-{{page}}.html",
+        "url2": "/wfmwutp/7.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/wfmwutp/17-{{page}}.html",
+        "url2": "/wfmwutp/17.html"
+      },
+      {
+        "name": "港台剧",
+        "url": "/wfmwutp/18-{{page}}.html",
+        "url2": "/wfmwutp/18.html"
+      },
+      {
+        "name": "日韩剧",
+        "url": "/wfmwutp/20-{{page}}.html",
+        "url2": "/wfmwutp/20.html"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/wfmwutp/21-{{page}}.html",
+        "url2": "/wfmwutp/21.html"
+      },
+      {
+        "name": "国产动漫",
+        "url": "/wfmwutp/27-{{page}}.html",
+        "url2": "/wfmwutp/27.html"
+      }
+    ],
+    "list": {
+      "list": "a.stui-vodlist__thumb",
+      "name": "title||alt",
+      "tips": ".pic-text@text||.pic-text1@text",
+      "coverUrl": "data-original||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/wfmwusc/{{key}}-------------.html",
+      "list": "a.stui-vodlist__thumb",
+      "name": "title||alt",
+      "tips": ".pic-text@text",
+      "coverUrl": "data-original||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html"
+    },
+    "play": {
+      "list": ".stui-content__playlist a[href*='wfmwupy']",
+      "name": "text",
+      "url": "href"
+    },
+    "toc": {
+      "list": ".stui-content__playlist a[href*='wfmwupy']",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺奇优",
+    "type": 2,
+    "api": "https://www.qiyou07.com",
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"
+    },
+    "removeReferer": true,
+    "injectJs": {
+      "start": "Object.defineProperty(window.navigator, 'platform', {value: 'iPhone', writable: false});"
+    },
+    "categories": [
+      {
+        "url": "/list/1_{{page}}.html",
+        "name": "电影"
+      },
+      {
+        "url": "/list/2_{{page}}.html",
+        "name": "电视剧"
+      },
+      {
+        "url": "/list/3_{{page}}.html",
+        "name": "动漫"
+      },
+      {
+        "url": "/list/4_{{page}}.html",
+        "name": "综艺"
+      }
+    ],
+    "detail": {
+      "meta": ".stui-content__detail .data@html"
+    },
+    "search": {
+      "list": ".stui-vodlist__thumb",
+      "name": "title",
+      "detailUrl": "href",
+      "coverUrl": "data-original",
+      "tips": ".pic-text@text",
+      "method": "POST",
+      "post": "searchword={{key}}",
+      "url": "/search.php"
+    },
+    "play": {
+      "list": ".stui-content__playlist.0@a",
+      "name": "text",
+      "url": "href"
+    },
+    "searchable": true,
+    "discoverable": true
+  },
+  {
+    "name": "📺奇优2",
+    "type": 2,
+    "api": "http://www.wdbay.com",
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"
+    },
+    "removeReferer": true,
+    "injectJs": {
+      "start": "Object.defineProperty(window.navigator, 'platform', {value: 'iPhone', writable: false});"
+    },
+    "categories": [
+      {
+        "url": "/list/1_{{page}}.html",
+        "name": "电影"
+      },
+      {
+        "url": "/list/2_{{page}}.html",
+        "name": "电视剧"
+      },
+      {
+        "url": "/list/3_{{page}}.html",
+        "name": "动漫"
+      },
+      {
+        "url": "/list/4_{{page}}.html",
+        "name": "综艺"
+      }
+    ],
+    "detail": {
+      "meta": ".stui-content__detail .data@html"
+    },
+    "search": {
+      "list": ".stui-vodlist__thumb",
+      "name": "title",
+      "detailUrl": "href",
+      "coverUrl": "data-original",
+      "tips": ".pic-text@text",
+      "method": "POST",
+      "post": "searchword={{key}}",
+      "url": "/search.php"
+    },
+    "play": {
+      "list": ".stui-content__playlist.0@a",
+      "name": "text",
+      "url": "href"
+    },
+    "searchable": true,
+    "discoverable": true
+  },
+  {
+    "name": "Auete",
+    "api": "https://www.aeete.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/Movie/index{{page}}.html",
+        "url2": "/Movie/index.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/Tv/index{{page}}.html",
+        "url2": "/Tv/index.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/Tv/neidi/index{{page}}.html",
+        "url2": "/Tv/neidi/index.html"
+      },
+      {
+        "name": "美剧",
+        "url": "/Tv/oumei/index{{page}}.html",
+        "url2": "/Tv/oumei/index.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/Dm/index{{page}}.html",
+        "url2": "/Dm/index.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/Zy/index{{page}}.html",
+        "url2": "/Zy/index.html"
+      }
+    ],
+    "list": {
+      "list": ".threadlist li",
+      "name": "h2 a@text||a@text",
+      "tips": ".hdtag@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "a@href||@data-href"
+    },
+    "detail": {
+      "meta": ".message p@html||.message@html"
+    },
+    "play": {
+      "list": "#player_list a, .player_list a",
+      "name": "text",
+      "url": "href"
+    },
+    "search": {
+      "url": "/search.php?searchword={{key}}",
+      "list": ".threadlist li",
+      "name": "h2 a@text||a@text",
+      "coverUrl": "img@src",
+      "detailUrl": "a@href"
+    }
+  },
+  {
+    "name": "📺金牌",
+    "api": "https://www.hellorlgzf7sn.com",
+    "type": 2,
+    "searchable": true,
+    "categories": [
+      {
+        "name": "电视剧",
+        "url": "/vod/show/id/2/page/{{page}}"
+      },
+      {
+        "name": "电影",
+        "url": "/vod/show/id/1/page/{{page}}"
+      },
+      {
+        "name": "动漫",
+        "url": "/vod/show/id/4/page/{{page}}"
+      },
+      {
+        "name": "国产剧",
+        "url": "/vod/show/id/2/type/14/page/{{page}}"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/vod/show/id/2/type/15/page/{{page}}"
+      },
+      {
+        "name": "港台剧",
+        "url": "/vod/show/id/2/type/16/page/{{page}}"
+      },
+      {
+        "name": "日韩剧",
+        "url": "/vod/show/id/2/type/62/page/{{page}}"
+      },
+      {
+        "name": "其它剧",
+        "url": "/vod/show/id/2/type/68/page/{{page}}"
+      },
+      {
+        "name": "喜剧",
+        "url": "/vod/show/id/1/type/22/page/{{page}}"
+      },
+      {
+        "name": "动作",
+        "url": "/vod/show/id/1/type/23/page/{{page}}"
+      },
+      {
+        "name": "科幻",
+        "url": "/vod/show/id/1/type/30/page/{{page}}"
+      },
+      {
+        "name": "爱情",
+        "url": "/vod/show/id/1/type/26/page/{{page}}"
+      },
+      {
+        "name": "悬疑",
+        "url": "/vod/show/id/1/type/27/page/{{page}}"
+      },
+      {
+        "name": "恐怖",
+        "url": "/vod/show/id/1/type/36/page/{{page}}"
+      },
+      {
+        "name": "惊悚",
+        "url": "/vod/show/id/1/type/34/page/{{page}}"
+      },
+      {
+        "name": "动画",
+        "url": "/vod/show/id/1/type/33/page/{{page}}"
+      },
+      {
+        "name": "灾难",
+        "url": "/vod/show/id/1/type/81/page/{{page}}"
+      },
+      {
+        "name": "剧情",
+        "url": "/vod/show/id/1/type/37/page/{{page}}"
+      }
+    ],
+    "search": {
+      "url": "/vod/search/{{key}}",
+      "list": "body@js:function getSearchList(html) { var a = substring(html, '\\\"result\\\":', 11, ']}', 1); a = substring(a, '\\\"list\\\":', 7); return a; } getSearchList(__result);",
+      "name": "$.vodName",
+      "tips": "$.vodRemarks",
+      "coverUrl": "$.vodPic",
+      "detailUrl": "/detail/{{$.vodId}}",
+      "rate": "$.vodDoubanScore"
+    },
+    "detail": {
+      "meta": ".director,.item-top@html"
+    },
+    "list": {
+      "list": "body@js:substring(__result,'\\\"list\\\":',7,']}',1);",
+      "name": "$.vodName",
+      "tips": "$.vodRemarks",
+      "coverUrl": "$.vodPic",
+      "detailUrl": "/detail/{{$.vodId}}",
+      "rate": "$.vodDoubanScore"
+    },
+    "toc": {
+      "list": "body@js:function getPlayList(html) { var vodId = substring(html,'\\\"vodId\\\":',8,','); var script = substring(html,'episodeList',13,']',1); script = script.replaceAll('null',vodId); return script; }; getPlayList(__result)",
+      "name": "name",
+      "url": "/vod/play/{{$.playUrl}}/1/{{$.nid}}"
+    }
+  },
+  {
+    "name": "📺动漫巴士",
+    "api": "https://dmbus.cc",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Referer": "https://dmbus.cc/"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/list-4-{{page}}.html"
+      },
+      {
+        "name": "国产动漫",
+        "url": "/list-1-{{page}}.html"
+      },
+      {
+        "name": "日本动漫",
+        "url": "/list-2-{{page}}.html"
+      },
+      {
+        "name": "欧美动漫",
+        "url": "/list-3-{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": ".v_list .item, .v_list li",
+      "name": "a@text||img@alt",
+      "tips": "span@text",
+      "coverUrl": "a@data-bg||img@data-original||img@src",
+      "detailUrl": "a@href"
+    },
+    "search": {
+      "url": "/s----------.html?wd={{key}}",
+      "list": ".v_list .item, .v_list li",
+      "name": "a@text||img@alt",
+      "tips": "span@text",
+      "coverUrl": "a@data-bg||img@src",
+      "detailUrl": "a@href"
+    },
+    "detail": {
+      "meta": "#intro@html||.intro@html"
+    },
+    "play": {
+      "list": ".play_list.current a, .play_list a",
+      "name": "text",
+      "reverse": true,
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺A123TV",
+    "api": "https://a123tv.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Referer": "https://a123tv.com/",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/t/10/p{{page}}.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/t/11/p{{page}}.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/t/12/p{{page}}.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/t/13/p{{page}}.html"
+      },
+      {
+        "name": "动作片",
+        "url": "/t/1001/p{{page}}.html"
+      },
+      {
+        "name": "喜剧片",
+        "url": "/t/1002/p{{page}}.html"
+      },
+      {
+        "name": "爱情片",
+        "url": "/t/1003/p{{page}}.html"
+      },
+      {
+        "name": "科幻片",
+        "url": "/t/1004/p{{page}}.html"
+      },
+      {
+        "name": "恐怖片",
+        "url": "/t/1005/p{{page}}.html"
+      },
+      {
+        "name": "剧情片",
+        "url": "/t/1006/p{{page}}.html"
+      },
+      {
+        "name": "战争片",
+        "url": "/t/1007/p{{page}}.html"
+      },
+      {
+        "name": "4K电影",
+        "url": "/t/1027/p{{page}}.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/t/1101/p{{page}}.html"
+      },
+      {
+        "name": "香港剧",
+        "url": "/t/1102/p{{page}}.html"
+      },
+      {
+        "name": "韩国剧",
+        "url": "/t/1103/p{{page}}.html"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/t/1104/p{{page}}.html"
+      },
+      {
+        "name": "台湾剧",
+        "url": "/t/1105/p{{page}}.html"
+      },
+      {
+        "name": "日本剧",
+        "url": "/t/1106/p{{page}}.html"
+      },
+      {
+        "name": "泰国剧",
+        "url": "/t/1108/p{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": "a.w4-item, .w4-item",
+      "name": ".t@title||.t@text||img@alt",
+      "tips": ".r@text||.i@text||.s@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/s/{{key}}.html",
+      "list": "a.w4-item, .w4-item",
+      "name": ".t@title||.t@text||img@alt",
+      "tips": ".r@text||.i@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.w4-meta@html||.w4-info@html"
+    },
+    "play": {
+      "list": ".w4-episode-list a, .w4-line-item",
+      "name": "title||text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺57吃瓜",
+    "api": "https://57chigua.co",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://57cg4.com/",
+      "Origin": "https://57cg4.com",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "*/*"
+    },
+    "categories": [
+      {
+        "name": "全部",
+        "url": "/page/{{page}}/",
+        "url2": "/"
+      },
+      {
+        "name": "热门",
+        "url": "/hot/{{page}}/",
+        "url2": "/hot/"
+      },
+      {
+        "name": "成人AI短剧",
+        "url": "/aichengduanju/{{page}}/",
+        "url2": "/aichengduanju/"
+      },
+      {
+        "name": "今日吃瓜",
+        "url": "/jrcg/{{page}}/",
+        "url2": "/jrcg/"
+      },
+      {
+        "name": "每日大赛",
+        "url": "/mrds/{{page}}/",
+        "url2": "/mrds/"
+      },
+      {
+        "name": "网红黑料",
+        "url": "/wanghong/{{page}}/",
+        "url2": "/wanghong/"
+      },
+      {
+        "name": "网黄合集",
+        "url": "/video/{{page}}/",
+        "url2": "/video/"
+      },
+      {
+        "name": "出轨劈腿",
+        "url": "/cheating/{{page}}/",
+        "url2": "/cheating/"
+      },
+      {
+        "name": "直播擦边",
+        "url": "/live/{{page}}/",
+        "url2": "/live/"
+      },
+      {
+        "name": "社会事件",
+        "url": "/society/{{page}}/",
+        "url2": "/society/"
+      },
+      {
+        "name": "明星八卦",
+        "url": "/star/{{page}}/",
+        "url2": "/star/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/events/']",
+      "name": "img@alt||@title||h2@text||h3@text||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/?q={{key}}",
+      "list": "a[href*='/events/']",
+      "name": "img@alt||@title||h2@text||h3@text||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/data-hls-src=[\\\"']([^\\\"']+)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'线路'+(r.length+1),url:m[1]});}}re=/data-fallback-src=[\\\"']([^\\\"']+)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'MP4-'+(r.length+1),url:m[1]});}}re=/[\\\"'](https?:\\/\\/[^\\\"'\\s]+\\.(?:m3u8|mp4)[^\\\"'\\s]*)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'播放'+(r.length+1),url:m[1]});}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/data-hls-src=[\\\"']([^\\\"']+)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'线路'+(r.length+1),url:m[1]});}}re=/data-fallback-src=[\\\"']([^\\\"']+)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'MP4-'+(r.length+1),url:m[1]});}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺Porn87",
+    "api": "https://porn87.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://porn87.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9,zh-TW;q=0.8",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/main/tag?lineup=create_time&page={{page}}",
+        "url2": "/main/tag?lineup=create_time"
+      },
+      {
+        "name": "热门",
+        "url": "/main/tag?lineup=recent_views&page={{page}}",
+        "url2": "/main/tag?lineup=recent_views"
+      },
+      {
+        "name": "高清日本AV",
+        "url": "/main/tag?name=%E9%AB%98%E6%B8%85%E6%97%A5%E6%9C%ACAV&page={{page}}",
+        "url2": "/main/tag?name=%E9%AB%98%E6%B8%85%E6%97%A5%E6%9C%ACAV"
+      },
+      {
+        "name": "中港台",
+        "url": "/main/tag?name=%E4%B8%AD%E6%B8%AF%E5%8F%B0&page={{page}}",
+        "url2": "/main/tag?name=%E4%B8%AD%E6%B8%AF%E5%8F%B0"
+      },
+      {
+        "name": "人妻",
+        "url": "/main/tag?name=%E4%BA%BA%E5%A6%BB&page={{page}}",
+        "url2": "/main/tag?name=%E4%BA%BA%E5%A6%BB"
+      },
+      {
+        "name": "巨乳",
+        "url": "/main/tag?name=%E5%B7%A8%E4%B9%B3&page={{page}}",
+        "url2": "/main/tag?name=%E5%B7%A8%E4%B9%B3"
+      },
+      {
+        "name": "素人",
+        "url": "/main/tag?name=%E7%B4%A0%E4%BA%BA&page={{page}}",
+        "url2": "/main/tag?name=%E7%B4%A0%E4%BA%BA"
+      },
+      {
+        "name": "少女女友",
+        "url": "/main/tag?name=%E5%B0%91%E5%A5%B3%E5%A5%B3%E5%8F%8B&page={{page}}",
+        "url2": "/main/tag?name=%E5%B0%91%E5%A5%B3%E5%A5%B3%E5%8F%8B"
+      },
+      {
+        "name": "口交",
+        "url": "/main/tag?name=%E5%8F%A3%E4%BA%A4&page={{page}}",
+        "url2": "/main/tag?name=%E5%8F%A3%E4%BA%A4"
+      },
+      {
+        "name": "中出",
+        "url": "/main/tag?name=%E4%B8%AD%E5%87%BA&page={{page}}",
+        "url2": "/main/tag?name=%E4%B8%AD%E5%87%BA"
+      },
+      {
+        "name": "偷拍",
+        "url": "/main/tag?name=%E5%81%B7%E6%8B%8D&page={{page}}",
+        "url2": "/main/tag?name=%E5%81%B7%E6%8B%8D"
+      },
+      {
+        "name": "制服",
+        "url": "/main/tag?name=%E5%88%B6%E6%9C%8D&page={{page}}",
+        "url2": "/main/tag?name=%E5%88%B6%E6%9C%8D"
+      },
+      {
+        "name": "名人明星",
+        "url": "/main/tag?name=%E5%90%8D%E4%BA%BA%E6%98%8E%E6%98%9F&page={{page}}",
+        "url2": "/main/tag?name=%E5%90%8D%E4%BA%BA%E6%98%8E%E6%98%9F"
+      },
+      {
+        "name": "多P",
+        "url": "/main/tag?name=%E5%A4%9AP&page={{page}}",
+        "url2": "/main/tag?name=%E5%A4%9AP"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/main/html?id=']",
+      "name": "span@text||img@alt||@title||text",
+      "tips": ".video_time@text||p@text",
+      "coverUrl": "img.video_thumbnail@src||img@src||img@preview_image",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/main/search?name={{key}}",
+      "list": "a[href*='/main/html?id=']",
+      "name": "span@text||img@alt||text",
+      "coverUrl": "img.video_thumbnail@src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||span@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/https?:\\/\\/(cdn-\\d+\\.porn87\\.com)\\/media\\/image_1\\/([a-z0-9]+)(?:_\\d+)?\\.(?:jpg|png|webp)/gi;while((m=re.exec(html))){var cdn=m[1],h=m[2];if(s[h])continue;s[h]=1;r.push({name:'播放',url:'https://'+cdn+'/media/video_1/'+h+'.mp4/index.m3u8'});break;}if(!r.length){m=html.match(/\\/main\\/embed\\?id=(\\d+)/);if(m)r.push({name:'播放',url:'https://porn87.com/main/embed?id='+m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/https?:\\/\\/(cdn-\\d+\\.porn87\\.com)\\/media\\/image_1\\/([a-z0-9]+)(?:_\\d+)?\\.(?:jpg|png|webp)/gi;while((m=re.exec(html))){var cdn=m[1],h=m[2];if(s[h])continue;s[h]=1;r.push({name:'播放',url:'https://'+cdn+'/media/video_1/'+h+'.mp4/index.m3u8'});break;}if(!r.length){m=html.match(/\\/main\\/embed\\?id=(\\d+)/);if(m)r.push({name:'播放',url:'https://porn87.com/main/embed?id='+m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺韩片电影",
+    "api": "https://koreanpornmovie.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://koreanpornmovie.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/page/{{page}}/",
+        "url2": "/"
+      },
+      {
+        "name": "Latest",
+        "url": "/?filter=latest",
+        "url2": "/?filter=latest"
+      },
+      {
+        "name": "热门",
+        "url": "/?filter=popular",
+        "url2": "/?filter=popular"
+      },
+      {
+        "name": "最多观看",
+        "url": "/?filter=most-viewed",
+        "url2": "/?filter=most-viewed"
+      },
+      {
+        "name": "最长",
+        "url": "/?filter=longest",
+        "url2": "/?filter=longest"
+      },
+      {
+        "name": "Korean",
+        "url": "/category/korean/page/{{page}}/",
+        "url2": "/category/korean/"
+      },
+      {
+        "name": "Amateur",
+        "url": "/tag/amateur/page/{{page}}/",
+        "url2": "/tag/amateur/"
+      },
+      {
+        "name": "4K",
+        "url": "/tag/4k/page/{{page}}/",
+        "url2": "/tag/4k/"
+      },
+      {
+        "name": "18+ movies",
+        "url": "/tag/18-movies/page/{{page}}/",
+        "url2": "/tag/18-movies/"
+      },
+      {
+        "name": "Korean erotic",
+        "url": "/tag/korean-erotic/page/{{page}}/",
+        "url2": "/tag/korean-erotic/"
+      },
+      {
+        "name": "Soft porn",
+        "url": "/tag/soft-porn-movies/page/{{page}}/",
+        "url2": "/tag/soft-porn-movies/"
+      },
+      {
+        "name": "Celebrity",
+        "url": "/tag/celebrity-porn-movies/page/{{page}}/",
+        "url2": "/tag/celebrity-porn-movies/"
+      }
+    ],
+    "list": {
+      "list": "article.loop-video, .loop-video, .thumb-block, .video-preview-item",
+      "name": "a@title||img@alt||.entry-title@text||h2@text||h3@text",
+      "tips": ".duration@text||.video-duration@text||span@text",
+      "coverUrl": "img@data-src||img@src||video@poster",
+      "detailUrl": "a@href||href"
+    },
+    "search": {
+      "url": "/?s={{key}}",
+      "list": "article.loop-video, .loop-video, .thumb-block, .video-preview-item",
+      "name": "a@title||img@alt||.entry-title@text||h2@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a@href||href"
+    },
+    "detail": {
+      "meta": "h1@text||.entry-title@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m;var re=/https?:\\/\\/koreanporn\\.stream\\/[^\"'\\s<>]+\\.mp4[^\"'\\s<>]*/gi;while((m=re.exec(html))){var u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'播放',url:u});break;}if(!r.length){m=html.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m&&m[1].indexOf('xvideos')<0&&m[1].indexOf('preview')<0)r.push({name:'播放',url:m[1]});}if(!r.length){m=html.match(/player-x\\.php\\?q=([A-Za-z0-9+/=]+)/);if(m){try{var d=decodeURIComponent(escape(atob(m[1])));var m2=d.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m2)r.push({name:'播放',url:m2[1]});}catch(e){}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m;var re=/https?:\\/\\/koreanporn\\.stream\\/[^\"'\\s<>]+\\.mp4[^\"'\\s<>]*/gi;while((m=re.exec(html))){var u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'播放',url:u});break;}if(!r.length){m=html.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m&&m[1].indexOf('xvideos')<0&&m[1].indexOf('preview')<0)r.push({name:'播放',url:m[1]});}if(!r.length){m=html.match(/player-x\\.php\\?q=([A-Za-z0-9+/=]+)/);if(m){try{var d=decodeURIComponent(escape(atob(m[1])));var m2=d.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m2)r.push({name:'播放',url:m2[1]});}catch(e){}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺1234影视",
+    "api": "https://www.1234sp.cc",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.1234sp.cc/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,*/*"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/list/A2mOC0y4HbZ3l/{{page}}.html",
+        "url2": "/list/A2mOC0y4HbZ3l/1.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/list/A2xeflx0UY1tu/{{page}}.html",
+        "url2": "/list/A2xeflx0UY1tu/1.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/list/A2ttqWI1YGgTu/{{page}}.html",
+        "url2": "/list/A2ttqWI1YGgTu/1.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/list/A2b7iFz0ozYru/{{page}}.html",
+        "url2": "/list/A2b7iFz0ozYru/1.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/v/']",
+      "name": "img@alt||@title||text",
+      "tips": "text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?s={{key}}&page=1",
+      "list": "a[href*='/v/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/p/']",
+      "name": "text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/p/']",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺麒麟影视",
+    "api": "https://www.qlys.cc",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.qlys.cc/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/index.php/vod/type/id/1/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/index.php/vod/type/id/2/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/2.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/index.php/vod/type/id/3/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/index.php/vod/type/id/4/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/4.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/index.php/vod/type/id/5/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/5.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/index.php/vod/type/id/6/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/6.html"
+      },
+      {
+        "name": "动作片",
+        "url": "/index.php/vod/type/id/10/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/10.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/vod/detail/']",
+      "name": "title||img@alt||text",
+      "tips": ".remarks@text||.pic-text@text||.module-item-note@text",
+      "coverUrl": "img@data-original||img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/index.php/vod/search.html?wd={{key}}",
+      "list": "a[href*='/vod/detail/']",
+      "name": "title||img@alt||text",
+      "coverUrl": "img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vod/play/']",
+      "name": "text||title",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺大白鲨影院",
+    "api": "https://shipin.trjsgc.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+      "Referer": "https://shipin.trjsgc.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodshow/dianying--------{{page}}---.html",
+        "url2": "/vodshow/dianying-----------.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/vodshow/lianxuju--------{{page}}---.html",
+        "url2": "/vodshow/lianxuju-----------.html"
+      },
+      {
+        "name": "恐怖片",
+        "url": "/vodshow/kongbupian--------{{page}}---.html",
+        "url2": "/vodshow/kongbupian-----------.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/vodshow/guochanju--------{{page}}---.html",
+        "url2": "/vodshow/guochanju-----------.html"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/vodshow/oumeiju--------{{page}}---.html",
+        "url2": "/vodshow/oumeiju-----------.html"
+      },
+      {
+        "name": "日韩剧",
+        "url": "/vodshow/rihanju--------{{page}}---.html",
+        "url2": "/vodshow/rihanju-----------.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodshow/zongyi--------{{page}}---.html",
+        "url2": "/vodshow/zongyi-----------.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodshow/dongman--------{{page}}---.html",
+        "url2": "/vodshow/dongman-----------.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vodshow/duanju--------{{page}}---.html",
+        "url2": "/vodshow/duanju-----------.html"
+      }
+    ],
+    "list": {
+      "list": "a.stui-vodlist__thumb, a[href*='/tr-']",
+      "name": "title||img@alt||text",
+      "tips": ".pic-text@text",
+      "coverUrl": "data-original||img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/-------------.html?wd={{key}}",
+      "list": "a.stui-vodlist__thumb, a[href*='/tr-']",
+      "name": "title||img@alt||text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/trplay-'], .stui-content__playlist a",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺美女视频收藏馆",
+    "api": "https://mnspscg.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://mnspscg.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/page_{{page}}.html",
+        "url2": "/"
+      },
+      {
+        "name": "分类7",
+        "url": "/category-7.html",
+        "url2": "/category-7.html"
+      },
+      {
+        "name": "首页",
+        "url": "/",
+        "url2": "/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/post/']",
+      "name": "title||img@alt||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search.php?q={{key}}",
+      "list": "a[href*='/post/']",
+      "name": "title||img@alt||text",
+      "coverUrl": "img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m;var re=/https?:\\/\\/[^\"'\\s<>]+\\.(?:mp4|m3u8)[^\"'\\s<>]*/gi;while((m=re.exec(html))){var u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'播放',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m;var re=/https?:\\/\\/[^\"'\\s<>]+\\.(?:mp4|m3u8)[^\"'\\s<>]*/gi;while((m=re.exec(html))){var u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'播放',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺XVideos",
+    "api": "https://www.xvideos.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://www.xvideos.com/",
+      "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/new/{{page}}",
+        "url2": "/new/1"
+      },
+      {
+        "name": "最佳",
+        "url": "/best/{{page}}",
+        "url2": "/best"
+      },
+      {
+        "name": "亚洲女",
+        "url": "/c/Asian_Woman-32/{{page}}",
+        "url2": "/c/Asian_Woman-32"
+      },
+      {
+        "name": "日本",
+        "url": "/c/Japanese_Woman-45/{{page}}",
+        "url2": "/c/Japanese_Woman-45"
+      },
+      {
+        "name": "业余",
+        "url": "/c/Amateur-65/{{page}}",
+        "url2": "/c/Amateur-65"
+      },
+      {
+        "name": "肛交",
+        "url": "/c/Anal-12/{{page}}",
+        "url2": "/c/Anal-12"
+      },
+      {
+        "name": "巨乳",
+        "url": "/c/Big_Tits-23/{{page}}",
+        "url2": "/c/Big_Tits-23"
+      },
+      {
+        "name": "熟女",
+        "url": "/c/Mature-38/{{page}}",
+        "url2": "/c/Mature-38"
+      },
+      {
+        "name": "女同",
+        "url": "/c/Lesbian-26/{{page}}",
+        "url2": "/c/Lesbian-26"
+      },
+      {
+        "name": "口交",
+        "url": "/c/Blowjob-15/{{page}}",
+        "url2": "/c/Blowjob-15"
+      },
+      {
+        "name": "中出",
+        "url": "/c/Creampie-40/{{page}}",
+        "url2": "/c/Creampie-40"
+      },
+      {
+        "name": "黑人",
+        "url": "/c/Black_Woman-30/{{page}}",
+        "url2": "/c/Black_Woman-30"
+      },
+      {
+        "name": "金发",
+        "url": "/c/Blonde-20/{{page}}",
+        "url2": "/c/Blonde-20"
+      },
+      {
+        "name": "拉丁",
+        "url": "/c/Latina-28/{{page}}",
+        "url2": "/c/Latina-28"
+      },
+      {
+        "name": "阿拉伯",
+        "url": "/c/Arab-159/{{page}}",
+        "url2": "/c/Arab-159"
+      },
+      {
+        "name": "出轨",
+        "url": "/c/Cuckold-237/{{page}}",
+        "url2": "/c/Cuckold-237"
+      },
+      {
+        "name": "AI",
+        "url": "/c/AI-239/{{page}}",
+        "url2": "/c/AI-239"
+      }
+    ],
+    "list": {
+      "list": ".thumb-block, div.thumb-block",
+      "name": "a@title||p.title a@text||img@alt",
+      "tips": ".duration@text||span.duration@text",
+      "coverUrl": "img@data-src||img@data-src-avif||img@src",
+      "detailUrl": "a@href"
+    },
+    "search": {
+      "url": "/?k={{key}}&p={{page}}",
+      "list": ".thumb-block, div.thumb-block",
+      "name": "a@title||p.title a@text||img@alt",
+      "tips": ".duration@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a@href"
+    },
+    "detail": {
+      "meta": "title@text||h2@text||h1@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,u;[['setVideoHLS','HLS'],['setVideoUrlHigh','高清'],['setVideoUrlLow','标清']].forEach(function(p){var re=new RegExp(p[0]+\"\\\\(['\\\"]([^'\\\"]+)\");m=html.match(re);if(m){u=m[1].replace(/&amp;/g,'&');if(u&&!s[u]){s[u]=1;r.push({name:p[1],url:u});}}});var re2=/https?:\\/\\/[^\"'\\\\\\s]+?\\.(?:m3u8|mp4)[^\"'\\\\\\s]*/gi;while((m=re2.exec(html))){u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'直链',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,u;[['setVideoHLS','HLS'],['setVideoUrlHigh','高清'],['setVideoUrlLow','标清']].forEach(function(p){var re=new RegExp(p[0]+\"\\\\(['\\\"]([^'\\\"]+)\");m=html.match(re);if(m){u=m[1].replace(/&amp;/g,'&');if(u&&!s[u]){s[u]=1;r.push({name:p[1],url:u});}}});var re2=/https?:\\/\\/[^\"'\\\\\\s]+?\\.(?:m3u8|mp4)[^\"'\\\\\\s]*/gi;while((m=re2.exec(html))){u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'直链',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺555电影",
+    "api": "https://5k12.top",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://5k12.top/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      },
+      {
+        "name": "擦边短剧",
+        "url": "/vodtype/126-{{page}}.html",
+        "url2": "/vodtype/126.html"
+      },
+      {
+        "name": "综艺纪录",
+        "url": "/vodtype/3-{{page}}.html",
+        "url2": "/vodtype/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodtype/4-{{page}}.html",
+        "url2": "/vodtype/4.html"
+      },
+      {
+        "name": "热门连续剧",
+        "url": "/vodtype/13-{{page}}.html",
+        "url2": "/vodtype/13.html"
+      },
+      {
+        "name": "港台剧",
+        "url": "/vodtype/15-{{page}}.html",
+        "url2": "/vodtype/15.html"
+      },
+      {
+        "name": "日韩剧",
+        "url": "/vodtype/44-{{page}}.html",
+        "url2": "/vodtype/44.html"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/vodtype/45-{{page}}.html",
+        "url2": "/vodtype/45.html"
+      }
+    ],
+    "list": {
+      "list": "a.module-poster-item, a.module-item, a[href*='/voddetail/']",
+      "name": "title||img@alt||.module-poster-item-title@text||text",
+      "tips": ".module-item-note@text||.module-item-douban@text",
+      "coverUrl": "img@data-original||img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/-------------.html?wd={{key}}",
+      "list": "a.module-poster-item, a.module-item, a[href*='/voddetail/']",
+      "name": "title||img@alt||text",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], .module-play-list a, .module-play-list-link",
+      "name": "text||span@text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], .module-play-list a, .module-play-list-link",
+      "name": "text||span@text||title",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺人人影视PRO",
+    "api": "https://www.renren.pro",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://www.renren.pro/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "全部",
+        "url": "/list/all?page={{page}}",
+        "url2": "/list/all"
+      },
+      {
+        "name": "影片库",
+        "url": "/list/all?page={{page}}",
+        "url2": "/list/all"
+      }
+    ],
+    "list": {
+      "list": ".module-item",
+      "name": "a[title]@title||.module-item-title@text||img@alt||.video-name@text",
+      "tips": ".module-item-text@text||.module-item-caption@text||.video-text@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a[href*='/play/']@href||href"
+    },
+    "search": {
+      "url": "/search?wd={{key}}",
+      "list": ".module-item, a[href*='/play/']",
+      "name": "img@alt||a[title]@title||.module-item-title@text||text",
+      "tips": ".module-item-text@text||.video-text@text||.module-item-caption@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a[href*='/play/']@href||href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||.video-info-header@text"
+    },
+    "play": {
+      "list": "a[href*='/play/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m;var re=/https?:\\/\\/[^\"'\\s<>]+\\.m3u8[^\"'\\s<>]*/gi;while((m=re.exec(html))){var u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'播放',url:u});}if(!r.length){var re2=/url\\s*:\\s*[\"'](https?:\\/\\/[^\"']+\\.m3u8[^\"']*)[\"']/i;m=html.match(re2);if(m)r.push({name:'播放',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺韩娱网",
+    "api": "https://koreayule.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://koreayule.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "全部",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "韩剧",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "综艺",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "动漫",
+        "url": "/",
+        "url2": "/"
+      }
+    ],
+    "list": {
+      "list": "a[href^='/tv/'], a[href^='/movie/'], a[href^='/zongyi/'], a[href^='/dongman/']",
+      "name": "img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@data-src||img@src||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search?wd={{key}}",
+      "list": "a[href^='/tv/'], a[href^='/movie/'], a[href^='/zongyi/'], a[href^='/dongman/']",
+      "name": "img@alt||title||text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a.player__ep, a[href*='?sid=']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,u;function abs(u){if(!u)return'';u=String(u).replace(/&amp;/g,'&').replace(/\\\\\\//g,'/');if(u.indexOf('//')===0)return'https:'+u;if(u.indexOf('http')===0)return u;return'https://koreayule.com'+(u.charAt(0)==='/'?u:'/'+u);}m=html.match(/var\\s+player_aaaa\\s*=\\s*(\\{[\\s\\S]*?\\});/);if(m){try{var j=JSON.parse(m[1]);u=abs(j.url||'');if(u)r.push({name:(j.from||'线路'),url:u});}catch(e){}}var re=/href=\"(\\/(?:tv|movie|zongyi|dongman)\\/[^\"\\/]+\\/\\d+\\?sid=\\d+)\"[^>]*class=\"[^\"]*player__ep[^\"]*\"[^>]*>\\s*([^<]+)/gi;while((m=re.exec(html))){u=abs(m[1]);if(s[u])continue;s[u]=1;r.push({name:(m[2]||'').trim()||'播放',url:u});}if(!r.length){re=/href=\"(\\/(?:tv|movie|zongyi|dongman)\\/[^\"]+\\/\\d+\\?sid=\\d+)\"[^>]*>\\s*(第?\\d+集)/gi;while((m=re.exec(html))){u=abs(m[1]);if(s[u])continue;s[u]=1;r.push({name:m[2],url:u});}}re=/https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*/gi;while((m=re.exec(html))){u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'直链',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺威视TV",
+    "api": "https://weishitv.xyz",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://weishitv.xyz/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/index.php/vod/show/id/1/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/index.php/vod/show/id/2/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/2.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/index.php/vod/show/id/3/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/index.php/vod/show/id/4/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/4.html"
+      },
+      {
+        "name": "动作",
+        "url": "/index.php/vod/show/id/6/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/6.html"
+      },
+      {
+        "name": "喜剧",
+        "url": "/index.php/vod/show/id/7/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/7.html"
+      },
+      {
+        "name": "爱情",
+        "url": "/index.php/vod/show/id/8/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/8.html"
+      },
+      {
+        "name": "科幻",
+        "url": "/index.php/vod/show/id/9/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/9.html"
+      },
+      {
+        "name": "恐怖",
+        "url": "/index.php/vod/show/id/10/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/10.html"
+      },
+      {
+        "name": "剧情",
+        "url": "/index.php/vod/show/id/11/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/11.html"
+      },
+      {
+        "name": "战争",
+        "url": "/index.php/vod/show/id/12/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/12.html"
+      },
+      {
+        "name": "中国地区",
+        "url": "/index.php/vod/show/id/13/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/13.html"
+      },
+      {
+        "name": "中国港台地区",
+        "url": "/index.php/vod/show/id/14/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/14.html"
+      },
+      {
+        "name": "日韩地区",
+        "url": "/index.php/vod/show/id/15/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/15.html"
+      },
+      {
+        "name": "欧美地区",
+        "url": "/index.php/vod/show/id/16/page/{{page}}.html",
+        "url2": "/index.php/vod/show/id/16.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/vod/detail/id/']",
+      "name": "title||img@alt||.title@text||text",
+      "tips": "span@text||.pic-text@text||.public-bg@text",
+      "coverUrl": "img@data-src||img@src||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/index.php/vod/search.html?wd={{key}}",
+      "list": "a[href*='/vod/detail/id/']",
+      "name": "title||img@alt||text",
+      "tips": "span@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,u;\nfunction abs(u){if(!u)return'';u=String(u).replace(/&amp;/g,'&').replace(/\\\\\\//g,'/');if(u.indexOf('//')===0)return'https:'+u;if(u.indexOf('http')===0)return u;return'https://weishitv.xyz'+(u.charAt(0)==='/'?u:'/'+u);}\nfunction dec(u){if(!u)return'';u=String(u);if(u.indexOf('%')>=0){try{u=decodeURIComponent(u);}catch(e){}}if(/^https?:\\/\\//i.test(u)===false&&/^[A-Za-z0-9+\\/=]+$/.test(u)&&u.length>20){try{u=decodeURIComponent(escape(atob(u)));}catch(e){try{u=atob(u);}catch(e2){}}}return u;}\nm=html.match(/player_aaaa\\s*=\\s*(\\{[\\s\\S]*?\\})\\s*;/);\nif(m){try{var j=JSON.parse(m[1]);u=abs(dec(j.url||''));if(u&&/m3u8|mp4|\\.flv/i.test(u))r.push({name:j.from||'播放',url:u});}catch(e){var mm=html.match(/\"url\"\\s*:\\s*\"([^\"]+)\"/);if(mm){u=abs(dec(mm[1].replace(/\\\\\\//g,'/')));if(u)r.push({name:'播放',url:u});}}}\nif(!r.length){var mm=html.match(/\"url\"\\s*:\\s*\"([^\"]+\\.m3u8[^\"]*)\"/);if(mm)r.push({name:'播放',url:abs(mm[1].replace(/\\\\\\//g,'/'))});}\nvar re=/https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*/gi;while((m=re.exec(html))){u=m[0].replace(/&amp;/g,'&');if(s[u])continue;s[u]=1;r.push({name:'直链',url:u});}\nreturn r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺咸鱼影视",
+    "api": "https://jxw888.cn",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://jxw888.cn/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/list/1-{{page}}.html",
+        "url2": "/list/1.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/list/2-{{page}}.html",
+        "url2": "/list/2.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/list/3-{{page}}.html",
+        "url2": "/list/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/list/4-{{page}}.html",
+        "url2": "/list/4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/list/46-{{page}}.html",
+        "url2": "/list/46-1.html"
+      },
+      {
+        "name": "电影解说",
+        "url": "/list/35-{{page}}.html",
+        "url2": "/list/35.html"
+      },
+      {
+        "name": "体育",
+        "url": "/list/36-{{page}}.html",
+        "url2": "/list/36.html"
+      }
+    ],
+    "list": {
+      "list": "a.card, a[href*='/detail/']",
+      "name": ".nm@text||img@alt||@title||text",
+      "tips": "b@text||.rm@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?wd={{key}}",
+      "list": "a.card, a[href*='/detail/']",
+      "name": ".nm@text||img@alt||@title||text",
+      "tips": "b@text||.rm@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||#vtitle@text||title@text"
+    },
+    "play": {
+      "list": ".eps a, a[href*='/detail/'][href*='-']",
+      "name": "b@text||text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": ".eps a, a[href*='/detail/'][href*='-']",
+      "name": "b@text||text||title",
+      "url": "href"
+    },
+    "_note": "集页含 m3u8；线路为 /detail/id-集-源.html"
+  },
+  {
+    "name": "📺饭搭子影视",
+    "api": "https://fdzys.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://fdzys.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/movie?page={{page}}",
+        "url2": "/movie"
+      },
+      {
+        "name": "电视剧",
+        "url": "/tv?page={{page}}",
+        "url2": "/tv"
+      },
+      {
+        "name": "综艺",
+        "url": "/zongyi?page={{page}}",
+        "url2": "/zongyi"
+      },
+      {
+        "name": "动漫",
+        "url": "/dongman?page={{page}}",
+        "url2": "/dongman"
+      },
+      {
+        "name": "短剧",
+        "url": "/duanju?page={{page}}",
+        "url2": "/duanju"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/movie/'], a[href*='/tv/'], a[href*='/dongman/'], a[href*='/zongyi/'], a[href*='/duanju/']",
+      "name": "@title||img@alt||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||@data-slide-bg",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search?q={{key}}",
+      "list": "a[href*='/movie/'], a[href*='/tv/'], a[href*='/dongman/'], a[href*='/zongyi/']",
+      "name": "@title||img@alt||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},re=/href=\"(https?:\\/\\/fdzys\\.com\\/(?:movie|tv|dongman|zongyi|duanju)\\/[^\"]+)\"[^>]*>([^<]{1,30})</g,m;while((m=re.exec(html))){var n=m[2].trim();if(!n||n.length>20)continue;if(/集|正片|HD|高清|国语|中字|播放|\\d+/.test(n)){if(s[m[1]])continue;s[m[1]]=1;r.push({name:n,url:m[1]});}}if(!r.length){m=html.match(/player_aaaa\\s*=\\s*(\\{[\\s\\S]*?\\})/);if(m){try{var j=JSON.parse(m[1].replace(/'/g,'\"'));var u=(j.url||'').replace(/\\\\\\//g,'/');if(u)r.push({name:'正片',url:u});}catch(e){}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "a[href*='?sid='], a[href*='/hd'], a[href*='zheng-pian']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "class 被 hash，靠 href 路径匹配"
+  },
+  {
+    "name": "📺4K影视",
+    "api": "https://www.4kvm.tv",
+    "type": 2,
+    "searchable": true,
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/filter?classify=1&page={{page}}"
+      },
+      {
+        "name": "电视剧",
+        "url": "/filter?classify=2&page={{page}}"
+      },
+      {
+        "name": "动漫",
+        "url": "/filter?classify=3&page={{page}}"
+      },
+      {
+        "name": "国产剧",
+        "url": "/filter?classify=2&tvclasses=20&page={{page}}"
+      },
+      {
+        "name": "美剧",
+        "url": "/filter?classify=2&tvclasses=21&page={{page}}"
+      },
+      {
+        "name": "韩剧",
+        "url": "/filter?classify=2&tvclasses=22&page={{page}}"
+      },
+      {
+        "name": "港台剧",
+        "url": "/filter?classify=2&tvclasses=27&page={{page}}"
+      },
+      {
+        "name": "国漫",
+        "url": "/filter?classify=2&tvclasses=26&page={{page}}"
+      }
+    ],
+    "search": {
+      "url": "/search?q={{key}}",
+      "list": ".group a.block",
+      "name": "h3.0@text",
+      "tips": ".bottom-0.0@text",
+      "coverUrl": ".object-cover.0@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": ".grid-cols-3.text-xs .col-span-2@html"
+    },
+    "toc": {
+      "list": "a.episode-link",
+      "name": "span.0@text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺Mxone",
+    "api": "https://www.ybwdy.com",
+    "type": 2,
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/s/dianying--------{{page}}---.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/s/lianxuju--------{{page}}---.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/s/guochanju--------{{page}}---.html"
+      },
+      {
+        "name": "美剧",
+        "url": "/s/oumeiju--------{{page}}---.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/s/dongman--------{{page}}---.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/s/zongyi--------{{page}}---.html"
+      }
+    ],
+    "search": {
+      "url": "/sou/-------------.html?wd={{key}}",
+      "list": ".module-card-item",
+      "name": "a.1@text",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img.0@data-original",
+      "detailUrl": "a.1@href"
+    },
+    "list": {
+      "list": "a.module-item",
+      "name": "title",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img.0@data-original",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": ".module-info-item-content!0@html"
+    },
+    "play": {
+      "list": ".module-play-list-content.0@a",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺FreeOK",
+    "api": "https://freeokk.pro",
+    "type": 2,
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/show/1--------{{page}}---.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/show/2--------{{page}}---.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/show/4--------{{page}}---.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/show/3--------{{page}}---.html"
+      }
+    ],
+    "search": {
+      "url": "/sou/-------------.html?wd={{key}}",
+      "list": ".module-card-item",
+      "name": "a.1@text",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img.0@data-original",
+      "detailUrl": "a.1@href"
+    },
+    "list": {
+      "list": "a.module-item",
+      "name": "title",
+      "tips": ".module-item-note@text",
+      "coverUrl": "img.0@data-original",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": ".module-info-item-content!0@html"
+    },
+    "play": {
+      "list": ".module-play-list-content.0@a",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺雪糕TV",
+    "api": "https://www.xgitv.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.xgitv.com/"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodshow/dianying--------{{page}}---.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodshow/dianshiju--------{{page}}---.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodshow/zongyi--------{{page}}---.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodshow/dongman--------{{page}}---.html"
+      },
+      {
+        "name": "动作片",
+        "url": "/vodshow/zilei1--------{{page}}---.html"
+      },
+      {
+        "name": "喜剧片",
+        "url": "/vodshow/zilei2--------{{page}}---.html"
+      },
+      {
+        "name": "国产剧",
+        "url": "/vodshow/zilei8--------{{page}}---.html"
+      }
+    ],
+    "list": {
+      "list": "a.hl-item-thumb",
+      "name": "title",
+      "tips": ".hl-pic-text@text||.remarks@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/-------------.html?wd={{key}}",
+      "list": "a.hl-item-thumb",
+      "name": "title",
+      "tips": ".remarks@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": ".hl-dc-title@text||title@text"
+    },
+    "play": {
+      "list": ".hl-plays-list a",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺37电影网",
+    "api": "https://www.37dyw.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.37dyw.com/"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/vodtype/2-{{page}}.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodtype/3-{{page}}.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodtype/4-{{page}}.html"
+      },
+      {
+        "name": "纪录片",
+        "url": "/vodtype/20-{{page}}.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vodtype/23-{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/xiangqing/']",
+      "name": "title||img@alt||.module-poster-item-title@text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}-------------.html",
+      "list": "a[href*='/voddetail/'], a[href*='/xiangqing/']",
+      "name": "title||img@alt",
+      "tips": ".pic-text@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h3.title@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/']",
+      "name": "text",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺5X社区",
+    "api": "https://5xsq.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://5xsq.com/"
+    },
+    "categories": [
+      {
+        "name": "全部视频",
+        "url": "/videos"
+      },
+      {
+        "name": "国产AV",
+        "url": "/videos/homemade-selfie/"
+      },
+      {
+        "name": "日本无码",
+        "url": "/videos/Japan%20Uncensored/"
+      },
+      {
+        "name": "无码破解",
+        "url": "/videos/reducing-mosaic/"
+      },
+      {
+        "name": "主播福利",
+        "url": "/videos/chinese-anchor/"
+      },
+      {
+        "name": "探花大神",
+        "url": "/videos/tanhua-god/"
+      },
+      {
+        "name": "日本有码",
+        "url": "/videos/Japan%20Coded/"
+      },
+      {
+        "name": "欧美",
+        "url": "/videos/Europe%20and%20America/"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/videos/Chinese%20subtitle/"
+      },
+      {
+        "name": "成人动漫",
+        "url": "/videos/Adult%20Anime/"
+      }
+    ],
+    "list": {
+      "list": "body@js:function parse(html){var r=[],s={},parts=html.split('<div class=\"thumb\">');for(var i=1;i<parts.length;i++){var b=parts[i];var am=b.match(/<a href=\"(\\/video\\/\\d+\\/[^\"]+)\"[^>]*title=\"([^\"]+)\"/);if(!am)continue;var id=am[1];if(s[id])continue;s[id]=1;var pic=b.match(/<img[^>]+src=\"([^\"]+)\"/);r.push({name:am[2].trim().slice(0,100),detailUrl:id,coverUrl:pic?pic[1]:'',tips:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "coverUrl": "$.coverUrl",
+      "detailUrl": "$.detailUrl"
+    },
+    "search": {
+      "url": "/search/videos/{{key}}/",
+      "list": "body@js:function parse(html){var r=[],s={},parts=html.split('<div class=\"thumb\">');for(var i=1;i<parts.length;i++){var b=parts[i];var am=b.match(/<a href=\"(\\/video\\/\\d+\\/[^\"]+)\"[^>]*title=\"([^\"]+)\"/);if(!am)continue;var id=am[1];if(s[id])continue;s[id]=1;var pic=b.match(/<img[^>]+src=\"([^\"]+)\"/);r.push({name:am[2].trim().slice(0,100),detailUrl:id,coverUrl:pic?pic[1]:'',tips:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "detailUrl": "$.detailUrl"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/property=\"og:video:url\"\\s+content=\"([^\"]+)\"/);if(m&&m[1].indexOf('.m3u8')>=0)r.push({name:'直链',url:m[1]});if(!r.length){m=html.match(/https?:\\/\\/[^\\s\"'<>]+\\.m3u8[^\\s\"'<>]*/);if(m)r.push({name:'直链',url:m[0]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺少女印象",
+    "api": "https://app-1.ssnnav.cyou",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+      "Referer": "https://app-1.ssnnav.cyou/"
+    },
+    "categories": [
+      {
+        "name": "日韩无码",
+        "url": "/?fenlei=%E6%97%A5%E9%9F%A9%E6%97%A0%E7%A0%81"
+      },
+      {
+        "name": "国产精品",
+        "url": "/?fenlei=%E5%9B%BD%E4%BA%A7%E7%B2%BE%E5%93%81"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/?fenlei=%E6%97%A5%E9%9F%A9%E7%B2%BE%E5%93%81"
+      },
+      {
+        "name": "欧美精品",
+        "url": "/?fenlei=%E6%AC%A7%E7%BE%8E%E7%B2%BE%E5%93%81"
+      },
+      {
+        "name": "动漫精品",
+        "url": "/?fenlei=%E5%8A%A8%E6%BC%AB%E7%B2%BE%E5%93%81"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/?fenlei=%E4%B8%AD%E6%96%87%E5%AD%97%E5%B9%95"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/?fenlei=%E8%87%AA%E6%8B%8D"
+      },
+      {
+        "name": "伦理影片",
+        "url": "/?fenlei=%E4%BC%A6%E7%90%86%E5%BD%B1%E7%89%87"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/?fenlei=%E4%BA%BA%E5%A6%BB%E7%B3%BB%E5%88%97"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "/?fenlei=%E5%88%B6%E6%9C%8D%E8%AF%B1%E6%83%91"
+      },
+      {
+        "name": "巨乳系列",
+        "url": "/?fenlei=%E5%B7%A8%E4%B9%B3%E7%B3%BB%E5%88%97"
+      },
+      {
+        "name": "国产传媒",
+        "url": "/?fenlei=%E5%9B%BD%E4%BA%A7%E4%BC%A0%E5%AA%92"
+      },
+      {
+        "name": "探花实录",
+        "url": "/?fenlei=%E6%8E%A2%E8%8A%B1"
+      },
+      {
+        "name": "热播网红",
+        "url": "/?fenlei=%E7%BD%91%E7%BA%A2"
+      },
+      {
+        "name": "清纯少女",
+        "url": "/?fenlei=%E5%B0%91%E5%A5%B3"
+      }
+    ],
+    "list": {
+      "list": "body@js:function parse(html){var r=[],s={},parts=html.split('<div class=\"thumb\">');for(var i=1;i<parts.length;i++){var c=parts[i];var hm=c.match(/href=[\"']([^\"']*play-(\\d+)-1-\\.html)[\"']/i);if(!hm)continue;var vid=hm[2];if(s[vid])continue;s[vid]=1;var pm=c.match(/src=[\"']([^\"']+)[\"']/i);var tm=c.match(/alt=[\"']([^\"']+)[\"']/i);var prev=c.match(/data-preview=[\"']([^\"']+\\.m3u8[^\"']*)[\"']/i);r.push({name:tm?tm[1].trim():vid,detailUrl:'/?play-'+vid+'-1-.html',coverUrl:pm?pm[1]:'',tips:prev?prev[1]:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "coverUrl": "$.coverUrl",
+      "detailUrl": "$.detailUrl"
+    },
+    "search": {
+      "url": "/?search={{key}}",
+      "list": "body@js:function parse(html){var r=[],s={},parts=html.split('<div class=\"thumb\">');for(var i=1;i<parts.length;i++){var c=parts[i];var hm=c.match(/href=[\"']([^\"']*play-(\\d+)-1-\\.html)[\"']/i);if(!hm)continue;var vid=hm[2];if(s[vid])continue;s[vid]=1;var tm=c.match(/alt=[\"']([^\"']+)[\"']/i);r.push({name:tm?tm[1].trim():vid,detailUrl:'/?play-'+vid+'-1-.html',coverUrl:'',tips:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "detailUrl": "$.detailUrl"
+    },
+    "detail": {
+      "meta": "title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/data-preview=[\"']([^\"']+\\.m3u8[^\"']*)[\"']/i);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/https?:\\/\\/[^\\s\"'<>]+\\.m3u8[^\\s\"'<>]*/);if(m)r.push({name:'正片',url:m[0]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺X红颜",
+    "api": "https://xhongyan.com",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "Referer": "https://xhongyan.com/"
+    },
+    "categories": [
+      {
+        "name": "首页",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "业余自拍",
+        "url": "/index.php/vod/type/id/4.html",
+        "url2": "/index.php/vod/type/id/4.html"
+      },
+      {
+        "name": "OnlyFans",
+        "url": "/index.php/vod/type/id/1.html",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "网黄自制",
+        "url": "/index.php/vod/type/id/2.html",
+        "url2": "/index.php/vod/type/id/2.html"
+      },
+      {
+        "name": "传媒品牌",
+        "url": "/index.php/vod/type/id/3.html",
+        "url2": "/index.php/vod/type/id/3.html"
+      }
+    ],
+    "list": {
+      "list": "body@js:function parse(html){var r=[],s={},re=/<a[^>]*href=\"([^\"]*\\/vod\\/play\\/id\\/\\d+\\/sid\\/\\d+\\/nid\\/\\d+\\.html)\"[^>]*>[\\s\\S]*?<img[^>]+(?:data-original|src)=\"([^\"]+)\"[^>]*alt=\"([^\"]+)\"/g,m;while((m=re.exec(html))){var id=m[1];if(s[id])continue;s[id]=1;var url=id.indexOf('http')===0?id:'https://xhongyan.com'+id;r.push({name:m[3].trim().slice(0,60),detailUrl:url,coverUrl:m[2],tips:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "coverUrl": "$.coverUrl",
+      "detailUrl": "$.detailUrl"
+    },
+    "search": {
+      "url": "/index.php/vod/search/wd/{{key}}.html",
+      "list": "body@js:function parse(html){var r=[],s={},re=/<a[^>]*href=\"([^\"]*\\/vod\\/play\\/id\\/\\d+[^\"]*)\"[^>]*>[\\s\\S]*?alt=\"([^\"]+)\"/g,m;while((m=re.exec(html))){var id=m[1];if(s[id])continue;s[id]=1;r.push({name:m[2].trim(),detailUrl:id,coverUrl:'',tips:''});}return r.length?JSON.stringify(r):'[]';}parse(__result);",
+      "name": "$.name",
+      "detailUrl": "$.detailUrl"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/player_data\\s*=\\s*\\{[\\s\\S]*?\"url\"\\s*:\\s*\"([^\"]+)\"/);if(m){var u=m[1].replace(/\\\\\\//g,'/');if(u.charAt(0)==='/')u='https://xhongyan.com'+u;r.push({name:'正片',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺成人B站",
+    "api": "https://fqzy.me/api.php/provide/vod",
+    "type": 1,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    "categories": [
+      {
+        "name": "国产大制作",
+        "url": "?ac=videolist&t=7&pg={{page}}"
+      },
+      {
+        "name": "偷拍自拍",
+        "url": "?ac=videolist&t=6&pg={{page}}"
+      },
+      {
+        "name": "黑料网曝",
+        "url": "?ac=videolist&t=10&pg={{page}}"
+      },
+      {
+        "name": "会所技师",
+        "url": "?ac=videolist&t=29&pg={{page}}"
+      },
+      {
+        "name": "探花约炮",
+        "url": "?ac=videolist&t=31&pg={{page}}"
+      },
+      {
+        "name": "国产推荐",
+        "url": "?ac=videolist&t=30&pg={{page}}"
+      },
+      {
+        "name": "国产直播",
+        "url": "?ac=videolist&t=33&pg={{page}}"
+      },
+      {
+        "name": "淫妻绿帽",
+        "url": "?ac=videolist&t=34&pg={{page}}"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "?ac=videolist&t=35&pg={{page}}"
+      },
+      {
+        "name": "乱伦毁三观",
+        "url": "?ac=videolist&t=8&pg={{page}}"
+      },
+      {
+        "name": "主播女网红",
+        "url": "?ac=videolist&t=9&pg={{page}}"
+      },
+      {
+        "name": "欧美精品",
+        "url": "?ac=videolist&t=3&pg={{page}}"
+      },
+      {
+        "name": "高清无码",
+        "url": "?ac=videolist&t=13&pg={{page}}"
+      },
+      {
+        "name": "中文字幕",
+        "url": "?ac=videolist&t=14&pg={{page}}"
+      },
+      {
+        "name": "FC2",
+        "url": "?ac=videolist&t=28&pg={{page}}"
+      },
+      {
+        "name": "动漫精选",
+        "url": "?ac=videolist&t=22&pg={{page}}"
+      },
+      {
+        "name": "东京热",
+        "url": "?ac=videolist&t=37&pg={{page}}"
+      },
+      {
+        "name": "一本道",
+        "url": "?ac=videolist&t=38&pg={{page}}"
+      }
+    ]
+  },
+  {
+    "name": "📺91爱视频",
+    "api": "https://a2d.91aimf.fun",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://a2d.91aimf.fun/"
+    },
+    "categories": [
+      {
+        "name": "国产自拍",
+        "url": "/type/1-{{page}}.html",
+        "url2": "/type/1-.html"
+      },
+      {
+        "name": "主播诱惑",
+        "url": "/type/2-{{page}}.html",
+        "url2": "/type/2-.html"
+      },
+      {
+        "name": "探花约炮",
+        "url": "/type/3-{{page}}.html",
+        "url2": "/type/3-.html"
+      },
+      {
+        "name": "日韩无码",
+        "url": "/type/9-{{page}}.html",
+        "url2": "/type/9-.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/type/10-{{page}}.html",
+        "url2": "/type/10-.html"
+      },
+      {
+        "name": "欧美激情",
+        "url": "/type/15-{{page}}.html",
+        "url2": "/type/15-.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/type/18-{{page}}.html",
+        "url2": "/type/18-.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/play/']",
+      "name": "img@alt||title||text",
+      "tips": "p@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/-------------.html?wd={{key}}",
+      "list": "a[href*='/play/']",
+      "name": "img@alt||title",
+      "coverUrl": "img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/player_aaaa\\s*=\\s*(\\{[\\s\\S]*?\\})<\\/script>/);if(m){try{var j=JSON.parse(m[1].replace(/'/g,'\"'));if(j.url)r.push({name:'正片',url:j.url});}catch(e){}}if(!r.length){m=html.match(/https?:\\/\\/[^\\s\"']+\\.m3u8[^\\s\"']*/);if(m)r.push({name:'正片',url:m[0]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺玉女百科",
+    "api": "https://cqglgo.ynbk6.mom",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://cqglgo.ynbk6.mom/"
+    },
+    "categories": [
+      {
+        "name": "女神学生",
+        "url": "/vodtype/21.html",
+        "url2": "/vodtype/21-{{page}}.html"
+      },
+      {
+        "name": "美女直播",
+        "url": "/vodtype/22.html",
+        "url2": "/vodtype/22-{{page}}.html"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/vodtype/23.html",
+        "url2": "/vodtype/23-{{page}}.html"
+      },
+      {
+        "name": "国产视频",
+        "url": "/vodtype/29.html",
+        "url2": "/vodtype/29-{{page}}.html"
+      },
+      {
+        "name": "无码视频",
+        "url": "/vodtype/30.html",
+        "url2": "/vodtype/30-{{page}}.html"
+      },
+      {
+        "name": "有码视频",
+        "url": "/vodtype/31.html",
+        "url2": "/vodtype/31-{{page}}.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/vodtype/32.html",
+        "url2": "/vodtype/32-{{page}}.html"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/vodtype/33.html",
+        "url2": "/vodtype/33-{{page}}.html"
+      },
+      {
+        "name": "欧美精品",
+        "url": "/vodtype/34.html",
+        "url2": "/vodtype/34-{{page}}.html"
+      },
+      {
+        "name": "动漫精品",
+        "url": "/vodtype/35.html",
+        "url2": "/vodtype/35-{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": "a.videoBox",
+      "name": "h4.title@text||title",
+      "tips": ".videoBox-time@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:try{var m=__result.match(/const\\s+rawUrl\\s*=\\s*'([^']+)'/);m?JSON.stringify([{name:'正片',url:m[1]}]):'[]'}catch(e){'[]'}",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "search": {
+      "url": "/s/{{key}}.html",
+      "list": "a.videoBox",
+      "name": "h4.title@text||title",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "_note": "来自玉女百科.py",
+    "_js": "玉女百科.js"
+  },
+  {
+    "name": "📺精仙阁",
+    "api": "https://fuwtrv.jxg2.buzz",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://fuwtrv.jxg2.buzz/"
+    },
+    "categories": [
+      {
+        "name": "熟母少妇",
+        "url": "/vodtype/20.html",
+        "url2": "/vodtype/20-{{page}}.html"
+      },
+      {
+        "name": "网红直播",
+        "url": "/vodtype/21.html",
+        "url2": "/vodtype/21-{{page}}.html"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/vodtype/22.html",
+        "url2": "/vodtype/22-{{page}}.html"
+      },
+      {
+        "name": "高清国产",
+        "url": "/vodtype/24.html",
+        "url2": "/vodtype/24-{{page}}.html"
+      },
+      {
+        "name": "日本有码",
+        "url": "/vodtype/26.html",
+        "url2": "/vodtype/26-{{page}}.html"
+      },
+      {
+        "name": "日本无码",
+        "url": "/vodtype/27.html",
+        "url2": "/vodtype/27-{{page}}.html"
+      },
+      {
+        "name": "欧美情色",
+        "url": "/vodtype/28.html",
+        "url2": "/vodtype/28-{{page}}.html"
+      },
+      {
+        "name": "动漫卡通",
+        "url": "/vodtype/29.html",
+        "url2": "/vodtype/29-{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": ".feature-post, a[href$='.html']",
+      "name": "a@title||.post-title@text",
+      "tips": ".btn-l@text",
+      "coverUrl": "img@data-original||img@src",
+      "detailUrl": "a@href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:try{var m=__result.match(/const\\s+rawUrl\\s*=\\s*'([^']+)'/);JSON.stringify(m?[{name:'正片',url:m[1]}]:[]);}catch(e){'[]'}",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "search": {
+      "url": "/s/index.html?wd={{key}}",
+      "list": ".feature-post",
+      "name": "a@title",
+      "coverUrl": "img@data-original",
+      "detailUrl": "a@href"
+    }
+  },
+  {
+    "name": "📺小处女",
+    "api": "https://ukqfm.myacetweay.buzz",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://ukqfm.myacetweay.buzz/"
+    },
+    "categories": [
+      {
+        "name": "精品综合A",
+        "url": "/chu/vodtype/18.html",
+        "url2": "/chu/vodtype/18-{{page}}.html"
+      },
+      {
+        "name": "精品综合B",
+        "url": "/chu/vodtype/48.html"
+      },
+      {
+        "name": "成人动漫",
+        "url": "/chu/vodtype/160.html"
+      },
+      {
+        "name": "国产专区",
+        "url": "/chu/vodtype/1.html"
+      },
+      {
+        "name": "日本专区",
+        "url": "/chu/vodtype/2.html"
+      },
+      {
+        "name": "欧美专区",
+        "url": "/chu/vodtype/5.html"
+      },
+      {
+        "name": "传媒自拍",
+        "url": "/chu/vodtype/6.html"
+      }
+    ],
+    "list": {
+      "list": "li.item, li.col, div.item",
+      "name": "img@alt||title||a@text",
+      "tips": "small@text",
+      "coverUrl": "img@data-original||img@data-src||img@src",
+      "detailUrl": "a[href*='voddetail']@href||a@href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:try{var m=__result.match(/player_(?:data|aaaa)\\s*=\\s*(\\{[\\s\\S]*?\\})/);var u='';if(m){try{u=JSON.parse(m[1]).url||''}catch(e){var m2=m[1].match(/[\"']url[\"']\\s*:\\s*[\"']([^\"']+)/);u=m2?m2[1]:''}}u=String(u).replace(/\\\\\\//g,'/');if(!u){var m3=__result.match(/https?:\\\\/\\\\/[^\\\"'\\\\s]+\\\\.m3u8[^\\\"'\\\\s]*/);u=m3?m3[0]:'';JSON.stringify(u?[{name:'正片',url:u}]:[]);}catch(e){'[]'}",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "li.item, a[href*='voddetail']",
+      "name": "img@alt||title",
+      "coverUrl": "img@data-original||img@src",
+      "detailUrl": "href"
+    }
+  },
+  {
+    "name": "📺农民影视",
+    "api": "https://vip.wwgz.cn:5200",
+    "type": 2,
+    "searchable": true,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36",
+      "Referer": "https://vip.wwgz.cn:5200/"
+    },
+    "categories": [
+      {
+        "name": "国产剧",
+        "url": "/vod-list-id-12-pg-{{page}}.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vod-list-id-4-pg-{{page}}.html"
+      },
+      {
+        "name": "电影",
+        "url": "/vod-list-id-1-pg-{{page}}.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/vod-list-id-2-pg-{{page}}.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vod-list-id-3-pg-{{page}}.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vod-list-id-26-pg-{{page}}.html"
+      }
+    ],
+    "list": {
+      "list": ".globalPicList li",
+      "name": ".sTit.0@text",
+      "tips": ".sBottom.0@text",
+      "coverUrl": "img.0@data-echo||img.0@data-src||img.0@src",
+      "detailUrl": "a.0@href"
+    },
+    "search": {
+      "url": "/index.php?m=vod-search",
+      "list": "#data_list li",
+      "name": ".sTit.0@text",
+      "tips": ".sDes.0@text",
+      "coverUrl": ".lazyload.0@data-src",
+      "detailUrl": "a.0@href"
+    },
+    "detail": {
+      "meta": "h1.0@text"
+    },
+    "play": {
+      "list": "#leftTabBox .numList a",
+      "name": "text",
+      "url": "href"
+    },
+    "_note": "播放可能需二次解析 player js"
+  },
+  {
+    "name": "📺girigiri动漫",
+    "api": "https://bg.girigirilove.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://bg.girigirilove.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "日番",
+        "url": "/show/2--------{{page}}---/",
+        "url2": "/show/2--------1---/"
+      },
+      {
+        "name": "美番",
+        "url": "/show/3--------{{page}}---/",
+        "url2": "/show/3--------1---/"
+      },
+      {
+        "name": "劇場版",
+        "url": "/show/21--------{{page}}---/",
+        "url2": "/show/21--------1---/"
+      },
+      {
+        "name": "真人番劇",
+        "url": "/show/20--------{{page}}---/",
+        "url2": "/show/20--------1---/"
+      },
+      {
+        "name": "BD副音軌",
+        "url": "/show/24--------{{page}}---/",
+        "url2": "/show/24--------1---/"
+      }
+    ],
+    "list": {
+      "list": "a.public-list-exp, a[href*='/GV']",
+      "name": "img@alt||@title||text",
+      "tips": ".public-list-prb@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/-------------.html?wd={{key}}",
+      "list": "a.public-list-exp, a[href*='/GV']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "a[href*='/playGV'], video, source",
+      "name": "text||title||播放",
+      "url": "href||data-hls-src||data-fallback-src||src||data-src"
+    },
+    "toc": {
+      "list": "a[href*='/playGV'], video, source",
+      "name": "text||title||播放",
+      "url": "href||data-hls-src||data-fallback-src||src||data-src"
+    }
+  },
+  {
+    "name": "📺爱果短剧",
+    "api": "https://aigo.me",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://aigo.me/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "首页",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "热门",
+        "url": "/rank/hot-drama",
+        "url2": "/rank/hot-drama"
+      },
+      {
+        "name": "最新",
+        "url": "/rank/new-drama",
+        "url2": "/rank/new-drama"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/drama/']",
+      "name": "img@alt||@title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search?q={{key}}",
+      "list": "a[href*='/drama/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "a[href*='/play/'][href*='episodeId'], a[href*='/play/']",
+      "name": "text||title||播放",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/play/'][href*='episodeId'], a[href*='/play/']",
+      "name": "text||title||播放",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺橙果短剧",
+    "api": "https://chengguodj.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://chengguodj.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "全部",
+        "url": "/browse/page-{{page}}",
+        "url2": "/browse"
+      },
+      {
+        "name": "真人短剧",
+        "url": "/zhenren/page-{{page}}",
+        "url2": "/zhenren"
+      },
+      {
+        "name": "原创",
+        "url": "/yuanchuang/page-{{page}}",
+        "url2": "/yuanchuang"
+      },
+      {
+        "name": "魔改",
+        "url": "/mogai/page-{{page}}",
+        "url2": "/mogai"
+      },
+      {
+        "name": "漫剧",
+        "url": "/manju/page-{{page}}",
+        "url2": "/manju"
+      },
+      {
+        "name": "AI短剧",
+        "url": "/aiduanju/page-{{page}}",
+        "url2": "/aiduanju"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/drama/']",
+      "name": "img@alt||@title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/{{key}}",
+      "list": "a[href*='/drama/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "a[href*='/play/'], video",
+      "name": "text||title||播放",
+      "url": "href||data-hls-src||data-fallback-src||src||data-src"
+    },
+    "toc": {
+      "list": "a[href*='/play/'], video",
+      "name": "text||title||播放",
+      "url": "href||data-hls-src||data-fallback-src||src||data-src"
+    }
+  },
+  {
+    "name": "🍉69吃瓜网",
+    "api": "https://69cgua.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://69cgua.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "首页",
+        "url": "/page/{{page}}/",
+        "url2": "/"
+      },
+      {
+        "name": "黑料",
+        "url": "/category/heiliaomen/page/{{page}}/",
+        "url2": "/category/heiliaomen/"
+      },
+      {
+        "name": "热搜",
+        "url": "/category/resou/page/{{page}}/",
+        "url2": "/category/resou/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/archives/']",
+      "name": "img@alt||@title||h2@text||text",
+      "tips": "time@text||.date@text",
+      "coverUrl": "img@data-src||img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?s={{key}}",
+      "list": "a[href*='/archives/']",
+      "name": "img@alt||@title||h2@text||text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "video, source, a[href*='.m3u8'], a[href*='.mp4']",
+      "name": "播放",
+      "url": "data-hls-src||data-fallback-src||src||data-src||href"
+    },
+    "toc": {
+      "list": "video, source, a[href*='.m3u8'], a[href*='.mp4']",
+      "name": "播放",
+      "url": "data-hls-src||data-fallback-src||src||data-src||href"
+    }
+  },
+  {
+    "name": "📺XNXX",
+    "api": "https://www.xnxx.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://www.xnxx.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "今日精选",
+        "url": "/todays-selection/{{page}}",
+        "url2": "/todays-selection"
+      },
+      {
+        "name": "热门",
+        "url": "/hits/{{page}}",
+        "url2": "/hits"
+      },
+      {
+        "name": "本月最佳",
+        "url": "/best/{{page}}",
+        "url2": "/best"
+      },
+      {
+        "name": "中国",
+        "url": "/search/chinese/{{page}}",
+        "url2": "/search/chinese"
+      },
+      {
+        "name": "亚洲",
+        "url": "/search/asian/{{page}}",
+        "url2": "/search/asian"
+      },
+      {
+        "name": "日本",
+        "url": "/search/japanese/{{page}}",
+        "url2": "/search/japanese"
+      },
+      {
+        "name": "韩国",
+        "url": "/search/korean/{{page}}",
+        "url2": "/search/korean"
+      },
+      {
+        "name": "台湾",
+        "url": "/search/taiwan/{{page}}",
+        "url2": "/search/taiwan"
+      },
+      {
+        "name": "香港",
+        "url": "/search/hong_kong/{{page}}",
+        "url2": "/search/hong_kong"
+      },
+      {
+        "name": "素人",
+        "url": "/search/amateur/{{page}}",
+        "url2": "/search/amateur"
+      },
+      {
+        "name": "自拍",
+        "url": "/search/homemade/{{page}}",
+        "url2": "/search/homemade"
+      },
+      {
+        "name": "丝袜",
+        "url": "/search/stockings/{{page}}",
+        "url2": "/search/stockings"
+      },
+      {
+        "name": "按摩",
+        "url": "/search/massage/{{page}}",
+        "url2": "/search/massage"
+      }
+    ],
+    "list": {
+      "list": ".thumb-block, div[id^='video_']",
+      "name": "a[href*='/video-']@title||img@alt||a@text",
+      "tips": ".metadata@text||.duration@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a[href*='/video-']@href"
+    },
+    "search": {
+      "url": "/search/{{key}}/{{page}}",
+      "list": ".thumb-block, div[id^='video_']",
+      "name": "a[href*='/video-']@title||img@alt",
+      "tips": ".metadata@text||.duration@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "a[href*='/video-']@href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "video, source, a[href*='.m3u8'], a[href*='.mp4']",
+      "name": "播放",
+      "url": "src||data-src||href"
+    },
+    "toc": {
+      "list": "video, source, a[href*='.m3u8'], a[href*='.mp4']",
+      "name": "播放",
+      "url": "src||data-src||href"
+    }
+  },
+  {
+    "name": "📺172MixDJ",
+    "api": "https://www.172mixdj.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://www.172mixdj.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "中文MV舞曲",
+        "url": "/categories/zwmv?page={{page}}",
+        "url2": "/categories/zwmv"
+      },
+      {
+        "name": "英文MV舞曲",
+        "url": "/categories/ywmv?page={{page}}",
+        "url2": "/categories/ywmv"
+      },
+      {
+        "name": "中文MV串烧",
+        "url": "/categories/zwcs?page={{page}}",
+        "url2": "/categories/zwcs"
+      },
+      {
+        "name": "英文MV串烧",
+        "url": "/categories/ywcs?page={{page}}",
+        "url2": "/categories/ywcs"
+      },
+      {
+        "name": "视频专辑",
+        "url": "/albums?page={{page}}",
+        "url2": "/albums"
+      },
+      {
+        "name": "排行榜单",
+        "url": "/ranks",
+        "url2": "/ranks"
+      },
+      {
+        "name": "最新上传",
+        "url": "/",
+        "url2": "/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/videos/'], a.post-permalink",
+      "name": "title||img@alt||h2@text||text",
+      "tips": ".video-length@text||.badge@text||.post-meta__views@text",
+      "coverUrl": "img@data-src||img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/searches?s={{key}}",
+      "list": "a[href*='/videos/'], a.post-permalink",
+      "name": "title||img@alt||h2@text||text",
+      "tips": ".video-length@text||.badge@text",
+      "coverUrl": "img@data-src||img@data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/url:\\s*[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m)r.push({name:'正片',url:m[1]});}if(!r.length){m=html.match(/(https?:\\/\\/djmp4\\.172mix\\.com\\/[^\"'\\s<>]+\\.mp4)/i);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/url:\\s*[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/src=[\"'](https?:\\/\\/[^\"']+\\.mp4[^\"']*)[\"']/i);if(m)r.push({name:'正片',url:m[1]});}if(!r.length){m=html.match(/(https?:\\/\\/djmp4\\.172mix\\.com\\/[^\"'\\s<>]+\\.mp4)/i);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_note": "172Mix DJ舞曲MV视频网，来自172mixdj.js / 172mixdj.py",
+    "_js": "172mixdj.js"
+  },
+  {
+    "name": "📺黄桃短剧",
+    "api": "https://aihuangdou.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://aihuangdou.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "AI短剧",
+        "url": "/ai-duanju/{{page}}/",
+        "url2": "/ai-duanju/"
+      },
+      {
+        "name": "AI漫剧",
+        "url": "/ai-manju/{{page}}/",
+        "url2": "/ai-manju/"
+      },
+      {
+        "name": "AI魔改",
+        "url": "/ai-mogai/{{page}}/",
+        "url2": "/ai-mogai/"
+      },
+      {
+        "name": "AI美女",
+        "url": "/ai-meinv/{{page}}/",
+        "url2": "/ai-meinv/"
+      }
+    ],
+    "list": {
+      "list": "article.drama-card, a[href*='/drama/']",
+      "name": "h3@text||img@alt||@title||text",
+      "tips": "text:contains(集)||.episode@text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href||a@href"
+    },
+    "search": {
+      "url": "/search/video/{{key}}/",
+      "list": "article.drama-card, a[href*='/drama/']",
+      "name": "h3@text||img@alt||@title||text",
+      "coverUrl": "img@data-src||img@src",
+      "detailUrl": "href||a@href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text||.description@text"
+    },
+    "play": {
+      "list": "a[href*='/video/'], video",
+      "name": "text||title||第{{index}}集",
+      "url": "href||data-hls-src||data-src||src"
+    },
+    "toc": {
+      "list": "a[href*='/video/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_js": "aihuangdou.js",
+    "_note": "黄桃短剧，对应 aihuangdou.js / spider.py"
+  },
+  {
+    "name": "📺6chua",
+    "api": "https://www.6chua.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://www.6chua.com/",
+      "Accept-Language": "en-US,en;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "亚洲",
+        "url": "/asian/?page={{page}}",
+        "url2": "/asian/"
+      },
+      {
+        "name": "业余",
+        "url": "/amateur/?page={{page}}",
+        "url2": "/amateur/"
+      },
+      {
+        "name": "肛交",
+        "url": "/anal/?page={{page}}",
+        "url2": "/anal/"
+      },
+      {
+        "name": "大胸",
+        "url": "/big-tits/?page={{page}}",
+        "url2": "/big-tits/"
+      },
+      {
+        "name": "口交",
+        "url": "/blowjob/?page={{page}}",
+        "url2": "/blowjob/"
+      },
+      {
+        "name": "内射",
+        "url": "/creampie/?page={{page}}",
+        "url2": "/creampie/"
+      },
+      {
+        "name": "女同",
+        "url": "/lesbian/?page={{page}}",
+        "url2": "/lesbian/"
+      },
+      {
+        "name": "熟女",
+        "url": "/milf/?page={{page}}",
+        "url2": "/milf/"
+      },
+      {
+        "name": "自拍",
+        "url": "/homemade/?page={{page}}",
+        "url2": "/homemade/"
+      },
+      {
+        "name": "丝袜",
+        "url": "/stockings/?page={{page}}",
+        "url2": "/stockings/"
+      },
+      {
+        "name": "三人",
+        "url": "/threesome/?page={{page}}",
+        "url2": "/threesome/"
+      },
+      {
+        "name": "制服",
+        "url": "/uniform/?page={{page}}",
+        "url2": "/uniform/"
+      },
+      {
+        "name": "人妻",
+        "url": "/wife/?page={{page}}",
+        "url2": "/wife/"
+      },
+      {
+        "name": "硬核",
+        "url": "/hardcore/?page={{page}}",
+        "url2": "/hardcore/"
+      },
+      {
+        "name": "群交",
+        "url": "/gangbang/?page={{page}}",
+        "url2": "/gangbang/"
+      },
+      {
+        "name": "主观视角",
+        "url": "/pov/?page={{page}}",
+        "url2": "/pov/"
+      },
+      {
+        "name": "青少年",
+        "url": "/teen/?page={{page}}",
+        "url2": "/teen/"
+      },
+      {
+        "name": "摄像头",
+        "url": "/webcam/?page={{page}}",
+        "url2": "/webcam/"
+      }
+    ],
+    "list": {
+      "list": "div[class=ugu], div.ugu",
+      "name": "div[class=shv]@text||div.shv@text||img@alt||@title",
+      "tips": "span[class=twh] div@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "a@href"
+    },
+    "search": {
+      "url": "/?search={{key}}&page={{page}}",
+      "list": "div[class=ugu], div.ugu",
+      "name": "div[class=shv]@text||div.shv@text||img@alt||@title",
+      "tips": "span[class=twh] div@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "a@href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}if(!r.length){re=/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}if(!r.length){re=/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_js": "6chua.js",
+    "_note": "站点 class 无引号(class=ugu)。list 必须挂卡片容器；标题在 a 的兄弟节点 div.shv，不能把 list 设在 a 上"
+  },
+  {
+    "name": "📺91三级片",
+    "api": "https://91sanji.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+      "Referer": "https://91sanji.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "国产三级",
+        "url": "/category/chinese-sex-movies/{{page}}/",
+        "url2": "/category/chinese-sex-movies/"
+      },
+      {
+        "name": "香港三级",
+        "url": "/category/hong-kong-sex-movies/{{page}}/",
+        "url2": "/category/hong-kong-sex-movies/"
+      },
+      {
+        "name": "日本三级",
+        "url": "/category/japanese-sex-movies/{{page}}/",
+        "url2": "/category/japanese-sex-movies/"
+      },
+      {
+        "name": "韩国三级",
+        "url": "/category/korean-sex-movies/{{page}}/",
+        "url2": "/category/korean-sex-movies/"
+      },
+      {
+        "name": "欧美三级",
+        "url": "/category/western-sex-movies/{{page}}/",
+        "url2": "/category/western-sex-movies/"
+      },
+      {
+        "name": "东南亚三级",
+        "url": "/category/southeast-asian-sex-movies/{{page}}/",
+        "url2": "/category/southeast-asian-sex-movies/"
+      },
+      {
+        "name": "AI短剧",
+        "url": "/ai/drama/{{page}}/",
+        "url2": "/ai/drama/"
+      },
+      {
+        "name": "AI漫剧",
+        "url": "/ai/comic/{{page}}/",
+        "url2": "/ai/comic/"
+      },
+      {
+        "name": "最新上映",
+        "url": "/category/new/{{page}}/",
+        "url2": "/category/new/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/video/']",
+      "name": "img@alt||@title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||img@data-original",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search?keyword={{key}}",
+      "list": "a[href*='/video/']",
+      "name": "img@alt||@title||text",
+      "coverUrl": "img@src||img@data-src||img@data-original",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'正片',url:m[1].replace(/&amp;/g,'&')});}}if(!r.length){re=/https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*/gi;while((m=re.exec(html))){if(!s[m[0]]){s[m[0]]=1;r.push({name:'正片',url:m[0].replace(/&amp;/g,'&')});}}}if(!r.length){m=html.match(/\\/video\\/(\\d+)/);if(m){r.push({name:'正片',url:'https://91sanji.com/videos/embed/'+m[1]});}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){if(!s[m[1]]){s[m[1]]=1;r.push({name:'正片',url:m[1].replace(/&amp;/g,'&')});}}if(!r.length){re=/https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*/gi;while((m=re.exec(html))){if(!s[m[0]]){s[m[0]]=1;r.push({name:'正片',url:m[0].replace(/&amp;/g,'&')});}}}if(!r.length){m=html.match(/\\/video\\/(\\d+)/);if(m){r.push({name:'正片',url:'https://91sanji.com/videos/embed/'+m[1]});}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    }
+  },
+  {
+    "name": "📺大米爱剧",
+    "api": "https://amj37.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 12; SM-G9750) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://amj37.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "Accept-Encoding": "identity"
+    },
+    "categories": [
+      {
+        "name": "今日更新",
+        "url": "/label/today/page/{{page}}.html",
+        "url2": "/label/today/page/1.html"
+      },
+      {
+        "name": "电影",
+        "url": "/vodshow/1-----------{{page}}---.html",
+        "url2": "/vodshow/1-----------.html"
+      },
+      {
+        "name": "连续剧",
+        "url": "/vodshow/2-----------{{page}}---.html",
+        "url2": "/vodshow/2-----------.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vodshow/126-----------{{page}}---.html",
+        "url2": "/vodshow/126-----------.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodshow/4-----------{{page}}---.html",
+        "url2": "/vodshow/4-----------.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodshow/3-----------{{page}}---.html",
+        "url2": "/vodshow/3-----------.html"
+      }
+    ],
+    "list": {
+      "list": "article.film-card a[href*='/voddetail/'], a[href*='/voddetail/']",
+      "name": "h3@text||img@alt||title||text",
+      "tips": ".film-state@text||span@text",
+      "coverUrl": "img@src||img@data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "article.film-card a[href*='/voddetail/'], a[href*='/voddetail/']",
+      "name": "h3@text||img@alt||title||text",
+      "tips": ".film-state@text",
+      "coverUrl": "img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a.module-play-list-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.module-play-list-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    }
+  },
+  {
+    "name": "📺金牌影院",
+    "api": "https://www.lwdys.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://www.lwdys.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "喜剧片",
+        "url": "/vod/show/id/1/class/喜剧/page/{{page}}",
+        "url2": "/vod/show/id/1/class/喜剧"
+      },
+      {
+        "name": "动作片",
+        "url": "/vod/show/id/1/class/动作/page/{{page}}",
+        "url2": "/vod/show/id/1/class/动作"
+      },
+      {
+        "name": "爱情片",
+        "url": "/vod/show/id/1/class/爱情/page/{{page}}",
+        "url2": "/vod/show/id/1/class/爱情"
+      },
+      {
+        "name": "科幻片",
+        "url": "/vod/show/id/1/class/科幻/page/{{page}}",
+        "url2": "/vod/show/id/1/class/科幻"
+      },
+      {
+        "name": "悬疑片",
+        "url": "/vod/show/id/1/class/悬疑/page/{{page}}",
+        "url2": "/vod/show/id/1/class/悬疑"
+      },
+      {
+        "name": "奇幻片",
+        "url": "/vod/show/id/1/class/奇幻/page/{{page}}",
+        "url2": "/vod/show/id/1/class/奇幻"
+      },
+      {
+        "name": "恐怖片",
+        "url": "/vod/show/id/1/class/恐怖/page/{{page}}",
+        "url2": "/vod/show/id/1/class/恐怖"
+      },
+      {
+        "name": "剧情片",
+        "url": "/vod/show/id/1/class/剧情/page/{{page}}",
+        "url2": "/vod/show/id/1/class/剧情"
+      },
+      {
+        "name": "犯罪片",
+        "url": "/vod/show/id/1/class/犯罪/page/{{page}}",
+        "url2": "/vod/show/id/1/class/犯罪"
+      },
+      {
+        "name": "动画片",
+        "url": "/vod/show/id/1/class/动画/page/{{page}}",
+        "url2": "/vod/show/id/1/class/动画"
+      },
+      {
+        "name": "国产剧",
+        "url": "/vod/show/id/2/type/14/page/{{page}}",
+        "url2": "/vod/show/id/2/type/14"
+      },
+      {
+        "name": "欧美剧",
+        "url": "/vod/show/id/2/type/15/page/{{page}}",
+        "url2": "/vod/show/id/2/type/15"
+      },
+      {
+        "name": "港台剧",
+        "url": "/vod/show/id/2/type/16/page/{{page}}",
+        "url2": "/vod/show/id/2/type/16"
+      },
+      {
+        "name": "日韩剧",
+        "url": "/vod/show/id/2/type/62/page/{{page}}",
+        "url2": "/vod/show/id/2/type/62"
+      },
+      {
+        "name": "国产综艺",
+        "url": "/vod/show/id/3/type/69/page/{{page}}",
+        "url2": "/vod/show/id/3/type/69"
+      },
+      {
+        "name": "国产动漫",
+        "url": "/vod/show/id/4/type/75/page/{{page}}",
+        "url2": "/vod/show/id/4/type/75"
+      },
+      {
+        "name": "日韩动漫",
+        "url": "/vod/show/id/4/type/76/page/{{page}}",
+        "url2": "/vod/show/id/4/type/76"
+      },
+      {
+        "name": "喜剧短剧",
+        "url": "/vod/show/id/88/type/100/page/{{page}}",
+        "url2": "/vod/show/id/88/type/100"
+      },
+      {
+        "name": "古装短剧",
+        "url": "/vod/show/id/88/type/96/page/{{page}}",
+        "url2": "/vod/show/id/88/type/96"
+      },
+      {
+        "name": "爱情短剧",
+        "url": "/vod/show/id/88/type/95/page/{{page}}",
+        "url2": "/vod/show/id/88/type/95"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/detail/'], .module-item, .module-poster-item, .vodlist a, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vod/search/page/1/wd/{{key}}",
+      "list": "a[href*='/detail/'], .module-item, .module-poster-item",
+      "name": "title||img@alt||.title@text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.module-info-introduction@html||.stui-content__detail@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/play/'], .module-play-list a, .module-play-list-link, .stui-content__playlist a",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/play/'], .module-play-list a, .module-play-list-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "金牌影院.js",
+    "_note": "老僧酿酒/lwdys.com，签名 API 源，完整能力见 金牌影院.js（CatVod type3）"
+  },
+  {
+    "name": "📺多站合集",
+    "api": "https://www.homejavp.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://www.homejavp.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "HJAVP·最新",
+        "url": "https://www.homejavp.com/zh/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/"
+      },
+      {
+        "name": "HJAVP·亚洲",
+        "url": "https://www.homejavp.com/zh/asian/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/asian/"
+      },
+      {
+        "name": "HJAVP·业余",
+        "url": "https://www.homejavp.com/zh/amateur/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/amateur/"
+      },
+      {
+        "name": "HJAVP·熟女",
+        "url": "https://www.homejavp.com/zh/milf/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/milf/"
+      },
+      {
+        "name": "HJAVP·自拍",
+        "url": "https://www.homejavp.com/zh/homemade/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/homemade/"
+      },
+      {
+        "name": "HJAVP·丝袜",
+        "url": "https://www.homejavp.com/zh/stockings/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/stockings/"
+      },
+      {
+        "name": "HJAVP·口交",
+        "url": "https://www.homejavp.com/zh/blowjob/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/blowjob/"
+      },
+      {
+        "name": "HJAVP·内射",
+        "url": "https://www.homejavp.com/zh/creampie/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/creampie/"
+      },
+      {
+        "name": "HJAVP·女同",
+        "url": "https://www.homejavp.com/zh/lesbian/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/lesbian/"
+      },
+      {
+        "name": "HJAVP·三人",
+        "url": "https://www.homejavp.com/zh/threesome/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/threesome/"
+      },
+      {
+        "name": "HJAVP·制服",
+        "url": "https://www.homejavp.com/zh/uniform/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/uniform/"
+      },
+      {
+        "name": "HJAVP·人妻",
+        "url": "https://www.homejavp.com/zh/wife/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/wife/"
+      },
+      {
+        "name": "HJAVP·硬核",
+        "url": "https://www.homejavp.com/zh/hardcore/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/hardcore/"
+      },
+      {
+        "name": "HJAVP·群交",
+        "url": "https://www.homejavp.com/zh/gangbang/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/gangbang/"
+      },
+      {
+        "name": "HJAVP·大胸",
+        "url": "https://www.homejavp.com/zh/big-tits/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/big-tits/"
+      },
+      {
+        "name": "HJAVP·主观视角",
+        "url": "https://www.homejavp.com/zh/pov/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/pov/"
+      },
+      {
+        "name": "HJAVP·按摩",
+        "url": "https://www.homejavp.com/zh/massage/?page={{page}}",
+        "url2": "https://www.homejavp.com/zh/massage/"
+      },
+      {
+        "name": "JJJ·亚洲",
+        "url": "https://www.jiajianjian.com/zh/asian/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/asian/"
+      },
+      {
+        "name": "JJJ·熟女",
+        "url": "https://www.jiajianjian.com/zh/milf/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/milf/"
+      },
+      {
+        "name": "JJJ·自拍",
+        "url": "https://www.jiajianjian.com/zh/homemade/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/homemade/"
+      },
+      {
+        "name": "JJJ·丝袜",
+        "url": "https://www.jiajianjian.com/zh/stockings/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/stockings/"
+      },
+      {
+        "name": "JJJ·口交",
+        "url": "https://www.jiajianjian.com/zh/blowjob/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/blowjob/"
+      },
+      {
+        "name": "JJJ·三人",
+        "url": "https://www.jiajianjian.com/zh/threesome/?page={{page}}",
+        "url2": "https://www.jiajianjian.com/zh/threesome/"
+      },
+      {
+        "name": "MEGA·亚洲",
+        "url": "https://www.megapsite.com/zh/asian/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/asian/"
+      },
+      {
+        "name": "MEGA·熟女",
+        "url": "https://www.megapsite.com/zh/milf/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/milf/"
+      },
+      {
+        "name": "MEGA·素人",
+        "url": "https://www.megapsite.com/zh/amateur/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/amateur/"
+      },
+      {
+        "name": "MEGA·丝袜",
+        "url": "https://www.megapsite.com/zh/stockings/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/stockings/"
+      },
+      {
+        "name": "MEGA·口交",
+        "url": "https://www.megapsite.com/zh/blowjob/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/blowjob/"
+      },
+      {
+        "name": "MEGA·女优",
+        "url": "https://www.megapsite.com/zh/pornstar/?page={{page}}",
+        "url2": "https://www.megapsite.com/zh/pornstar/"
+      }
+    ],
+    "list": {
+      "list": "div[class=uos], div.uos, div[class=yc], div.yc, div[class=xjy], div.xjy",
+      "name": "div[class=bix]@text||div.bix@text||div[class=dci]@text||div.dci@text||div[class=jvb]@text||div.jvb@text||img@alt||@title",
+      "tips": "div@text||span@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "a@href"
+    },
+    "search": {
+      "url": "/zh/?k={{key}}&page={{page}}",
+      "list": "div[class=uos], div.uos",
+      "name": "div[class=bix]@text||div.bix@text||img@alt||@title",
+      "tips": "div@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "a@href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}if(!r.length){re=/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re;re=/<source[^>]+src=[\\\"'](https?:\\/\\/[^\\\"']+\\.m3u8[^\\\"']*)[\\\"']/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}if(!r.length){re=/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/gi;while((m=re.exec(html))){var u=m[1].replace(/&amp;/g,'&');if(!s[u]){s[u]=1;r.push({name:'正片',url:u});}}}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_js": "多站合集.js",
+    "_note": "已去掉6chua，改用 HJAVP/JJJ/MEGA 中文版。newasiantube 当前403不可用。分类为绝对URL跨站；完整五站请用多站合集.js"
+  },
+  {
+    "name": "📺花千骨AV",
+    "api": "https://ekdr5.hqgav11.lat",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://ekdr5.hqgav11.lat/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "国产自拍",
+        "url": "/channel/j2kccf/{{page}}",
+        "url2": "/channel/j2kccf"
+      },
+      {
+        "name": "AI短剧",
+        "url": "/channel/195e9uu/{{page}}",
+        "url2": "/channel/195e9uu"
+      },
+      {
+        "name": "日本无码",
+        "url": "/channel/nm349n/{{page}}",
+        "url2": "/channel/nm349n"
+      },
+      {
+        "name": "欧美",
+        "url": "/channel/1qja874/{{page}}",
+        "url2": "/channel/1qja874"
+      },
+      {
+        "name": "主播",
+        "url": "/channel/14zz2lx/{{page}}",
+        "url2": "/channel/14zz2lx"
+      }
+    ],
+    "list": {
+      "list": "a.card[href*='/shipin/']",
+      "name": "title||img@alt||.tt@text",
+      "tips": ".tag@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/ss?q={{key}}",
+      "list": "a.card[href*='/shipin/']",
+      "name": "title||img@alt||.tt@text",
+      "coverUrl": "img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/data-src=\\\"(https?:\\/\\/[^\\\"]+\\.m3u8[^\\\"]*)\\\"/);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": ".ep-list a",
+      "name": "text",
+      "url": "href"
+    },
+    "_js": "花千骨AV.js",
+    "_note": "域名可能轮换；列表用 a.card；播放取 video data-src / m3u8"
+  },
+  {
+    "name": "📺汤头条",
+    "api": "https://cyb.ttt5.best",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://cyb.ttt5.best/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "国产自拍",
+        "url": "/vodtype/20-{{page}}.html",
+        "url2": "/vodtype/20-1.html"
+      },
+      {
+        "name": "制服丝袜",
+        "url": "/vodtype/21-{{page}}.html",
+        "url2": "/vodtype/21-1.html"
+      },
+      {
+        "name": "强奸乱伦",
+        "url": "/vodtype/22-{{page}}.html",
+        "url2": "/vodtype/22-1.html"
+      },
+      {
+        "name": "教师学生",
+        "url": "/vodtype/23-{{page}}.html",
+        "url2": "/vodtype/23-1.html"
+      },
+      {
+        "name": "素人系列",
+        "url": "/vodtype/24-{{page}}.html",
+        "url2": "/vodtype/24-1.html"
+      },
+      {
+        "name": "人妻熟女",
+        "url": "/vodtype/25-{{page}}.html",
+        "url2": "/vodtype/25-1.html"
+      },
+      {
+        "name": "日韩无码",
+        "url": "/vodtype/26-{{page}}.html",
+        "url2": "/vodtype/26-1.html"
+      },
+      {
+        "name": "日韩有码",
+        "url": "/vodtype/27-{{page}}.html",
+        "url2": "/vodtype/27-1.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/vodtype/28-{{page}}.html",
+        "url2": "/vodtype/28-1.html"
+      },
+      {
+        "name": "欧美风情",
+        "url": "/vodtype/29-{{page}}.html",
+        "url2": "/vodtype/29-1.html"
+      },
+      {
+        "name": "经典伦理",
+        "url": "/vodtype/30-{{page}}.html",
+        "url2": "/vodtype/30-1.html"
+      },
+      {
+        "name": "卡通动漫",
+        "url": "/vodtype/31-{{page}}.html",
+        "url2": "/vodtype/31-1.html"
+      }
+    ],
+    "list": {
+      "list": "a.video-pic, a[class*='video-pic']",
+      "name": "title||img@alt||text",
+      "tips": "",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/s/{{key}}.html",
+      "list": "a.video-pic, a[class*='video-pic']",
+      "name": "title||img@alt||text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/const\\s+rawUrl\\s*=\\s*['\\\"]([^'\\\"]+)['\\\"]/);if(m)r.push({name:'正片',url:m[1]});return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/const\\s+rawUrl\\s*=\\s*['\\\"]([^'\\\"]+)['\\\"]/);if(m)r.push({name:'正片',url:m[1]});return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_note": "镜像可能轮换；播放取页面 rawUrl 明文 m3u8"
+  },
+  {
+    "name": "📺百万视频网",
+    "api": "https://7hs.bwsp.fun",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://7hs.bwsp.fun/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], a[href*='/video/'], a[href*='/play/']",
+      "name": "img@alt||title||text",
+      "tips": ".pic-text@text||.badge@text",
+      "coverUrl": "img@data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/']",
+      "name": "img@alt||title||text",
+      "tips": ".pic-text@text",
+      "coverUrl": "img@data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||og:image"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "成人源；域名会轮换"
+  },
+  {
+    "name": "📺奇迹人生",
+    "api": "https://qjrs4.xyz",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://qjrs4.xyz/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "国产精品",
+        "url": "/?m=vod-type-id-16-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-16.html"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/?m=vod-type-id-17-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-17.html"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/?m=vod-type-id-18-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-18.html"
+      },
+      {
+        "name": "日韩无码",
+        "url": "/?m=vod-type-id-19-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-19.html"
+      },
+      {
+        "name": "欧美精品",
+        "url": "/?m=vod-type-id-20-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-20.html"
+      },
+      {
+        "name": "动漫精品",
+        "url": "/?m=vod-type-id-21-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-21.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/?m=vod-type-id-22-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-22.html"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/?m=vod-type-id-23-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-23.html"
+      },
+      {
+        "name": "伦理影片",
+        "url": "/?m=vod-type-id-24-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-24.html"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "/?m=vod-type-id-25-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-25.html"
+      },
+      {
+        "name": "精品探花",
+        "url": "/?m=vod-type-id-34-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-34.html"
+      },
+      {
+        "name": "精品网红",
+        "url": "/?m=vod-type-id-35-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-35.html"
+      },
+      {
+        "name": "国产传媒",
+        "url": "/?m=vod-type-id-38-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-38.html"
+      }
+    ],
+    "list": {
+      "list": "a.video-pic, .video-pic, a[href*='vod-detail-id']",
+      "name": "h5 a@title||title||img@alt||text",
+      "tips": "span@text||.font-size@text",
+      "coverUrl": "data-original||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?m=vod-search-pg-1-wd-{{key}}.html",
+      "list": "a.video-pic, a[href*='vod-detail-id']",
+      "name": "h5 a@title||title||img@alt||text",
+      "tips": "span@text",
+      "coverUrl": "data-original||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h3 a@text||h1@text||title@text||.intro@text"
+    },
+    "play": {
+      "list": "a[href*='vod-play-id'], .play-btn a, a.btn",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='vod-play-id']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "MacCMS ?m= 形态。播放页 mac_url=unescape 直链；完整逻辑见 奇迹人生.js"
+  },
+  {
+    "name": "📺zu45足控",
+    "api": "https://zu45.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://zu45.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/page/{{page}}/",
+        "url2": "/"
+      },
+      {
+        "name": "直播视频",
+        "url": "/zhiboshipin/page/{{page}}/",
+        "url2": "/zhiboshipin/"
+      },
+      {
+        "name": "艾彩系列",
+        "url": "/aicaixilie/page/{{page}}/",
+        "url2": "/aicaixilie/"
+      },
+      {
+        "name": "机构系列",
+        "url": "/jigou/page/{{page}}/",
+        "url2": "/jigou/"
+      },
+      {
+        "name": "绳艺精品",
+        "url": "/shengyijingpin/page/{{page}}/",
+        "url2": "/shengyijingpin/"
+      },
+      {
+        "name": "TK系列",
+        "url": "/tkxilie/page/{{page}}/",
+        "url2": "/tkxilie/"
+      },
+      {
+        "name": "网友原创",
+        "url": "/wangyouyuanchuang/page/{{page}}/",
+        "url2": "/wangyouyuanchuang/"
+      },
+      {
+        "name": "黄金",
+        "url": "/?s=%E9%BB%84%E9%87%91",
+        "url2": "/?s=%E9%BB%84%E9%87%91"
+      },
+      {
+        "name": "圣水",
+        "url": "/?s=%E5%9C%A3%E6%B0%B4",
+        "url2": "/?s=%E5%9C%A3%E6%B0%B4"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/archives/']",
+      "name": "title||img@alt||text",
+      "tips": "",
+      "coverUrl": "data-bg||data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?s={{key}}",
+      "list": "a[href*='/archives/']",
+      "name": "title||img@alt||text",
+      "coverUrl": "data-bg||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/https?:\\/\\/[^\\\"'\\s]*meijao123\\.com\\/video\\/m3u8\\/[^\\\"'\\s]*\\/vod\\.gif/);if(m){var u=m[0].replace('/vod.gif','/index.m3u8');r.push({name:'正片',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/https?:\\/\\/[^\\\"'\\s]*meijao123\\.com\\/video\\/m3u8\\/[^\\\"'\\s]*\\/vod\\.gif/);if(m){var u=m[0].replace('/vod.gif','/index.m3u8');r.push({name:'正片',url:u});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_note": "备用域名 www.zukong8.com；分块代理完整能力见 zu45.js"
+  },
+  {
+    "name": "📺全能短剧",
+    "api": "https://www.semtong.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.semtong.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "重生",
+        "url": "/quanneng/1_{{page}}.html",
+        "url2": "/quanneng/1.html"
+      },
+      {
+        "name": "穿越",
+        "url": "/quanneng/2_{{page}}.html",
+        "url2": "/quanneng/2.html"
+      },
+      {
+        "name": "爽剧",
+        "url": "/quanneng/3_{{page}}.html",
+        "url2": "/quanneng/3.html"
+      },
+      {
+        "name": "言情",
+        "url": "/quanneng/4_{{page}}.html",
+        "url2": "/quanneng/4.html"
+      },
+      {
+        "name": "都市",
+        "url": "/quanneng/5_{{page}}.html",
+        "url2": "/quanneng/5.html"
+      },
+      {
+        "name": "古装",
+        "url": "/quanneng/6_{{page}}.html",
+        "url2": "/quanneng/6.html"
+      },
+      {
+        "name": "悬疑",
+        "url": "/quanneng/7_{{page}}.html",
+        "url2": "/quanneng/7.html"
+      },
+      {
+        "name": "剧情",
+        "url": "/quanneng/8_{{page}}.html",
+        "url2": "/quanneng/8.html"
+      }
+    ],
+    "list": {
+      "list": "li.fed-list-item, a.fed-list-pics[href*='/duanju/']",
+      "name": "title||a@title||img@alt||text",
+      "tips": ".fed-list-remarks@text",
+      "coverUrl": "data-original||img@src||src",
+      "detailUrl": "a@href||href"
+    },
+    "search": {
+      "url": "/search.php?searchword={{key}}",
+      "list": "li.fed-list-item, a.fed-list-pics[href*='/duanju/']",
+      "name": "title||a@title||text",
+      "tips": ".fed-list-remarks@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "a@href||href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/play/'], .fed-play-list a, .fed-tabs-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/play/'], .fed-play-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "海洋CMS。播放页优先 var now，完整版见全能短剧.js"
+  },
+  {
+    "name": "📺短剧巴士",
+    "api": "https://www.duanju84.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.duanju84.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "短剧",
+        "url": "/show/27--------{{page}}---.html",
+        "url2": "/list/27.html"
+      },
+      {
+        "name": "男频爽剧",
+        "url": "/label/boy/page/{{page}}.html",
+        "url2": "/label/boy.html"
+      },
+      {
+        "name": "女频爽剧",
+        "url": "/label/girl/page/{{page}}.html",
+        "url2": "/label/girl.html"
+      },
+      {
+        "name": "热门推荐",
+        "url": "/label/hot/page/{{page}}.html",
+        "url2": "/label/hot.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/duanju/']",
+      "name": "title||img@alt||.txt-ov@text||text",
+      "tips": ".pic-text@text||.txt-ov@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/{{key}}----------1---.html",
+      "list": "a[href*='/duanju/']",
+      "name": "title||img@alt||text",
+      "tips": ".pic-text@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.detail-title@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/djplay/'], .video_list a, .module-play-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/djplay/'], .video_list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "规则简化版，完整多线路+筛选见短剧巴士.js"
+  },
+  {
+    "name": "📺55短剧",
+    "api": "https://www.duanju55.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.duanju55.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "短剧",
+        "url": "/index.php/vod/type/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "男频",
+        "url": "/index.php/vod/show/class/%E7%94%B7%E9%A2%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E7%94%B7%E9%A2%91/id/1.html"
+      },
+      {
+        "name": "女频",
+        "url": "/index.php/vod/show/class/%E5%A5%B3%E9%A2%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A5%B3%E9%A2%91/id/1.html"
+      },
+      {
+        "name": "都市",
+        "url": "/index.php/vod/show/class/%E9%83%BD%E5%B8%82/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E9%83%BD%E5%B8%82/id/1.html"
+      },
+      {
+        "name": "虐渣",
+        "url": "/index.php/vod/show/class/%E8%99%90%E6%B8%A3/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E8%99%90%E6%B8%A3/id/1.html"
+      },
+      {
+        "name": "励志",
+        "url": "/index.php/vod/show/class/%E5%8A%B1%E5%BF%97/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%8A%B1%E5%BF%97/id/1.html"
+      },
+      {
+        "name": "逆袭",
+        "url": "/index.php/vod/show/class/%E9%80%86%E8%A2%AD/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E9%80%86%E8%A2%AD/id/1.html"
+      },
+      {
+        "name": "古风",
+        "url": "/index.php/vod/show/class/%E5%8F%A4%E9%A3%8E/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%8F%A4%E9%A3%8E/id/1.html"
+      },
+      {
+        "name": "复仇",
+        "url": "/index.php/vod/show/class/%E5%A4%8D%E4%BB%87/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A4%8D%E4%BB%87/id/1.html"
+      },
+      {
+        "name": "家庭",
+        "url": "/index.php/vod/show/class/%E5%AE%B6%E5%BA%AD/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%AE%B6%E5%BA%AD/id/1.html"
+      },
+      {
+        "name": "悬疑",
+        "url": "/index.php/vod/show/class/%E6%82%AC%E7%96%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E6%82%AC%E7%96%91/id/1.html"
+      },
+      {
+        "name": "奇幻",
+        "url": "/index.php/vod/show/class/%E5%A5%87%E5%B9%BB/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A5%87%E5%B9%BB/id/1.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/vod/detail/id/'], .SecondList_bookName, .BrowseList_bookName, .TagBookList_bookName",
+      "name": "title||img@alt||span@text||text",
+      "tips": ".SecondList_totalChapterNum@text||.BrowseList_totalChapterNum@text||.TagBookList_totalChapterNum@text",
+      "coverUrl": "img@src||data-original||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/index.php/vod/search/wd/{{key}}.html",
+      "list": "a[href*='/vod/detail/id/'], .TagBookList_bookName",
+      "name": "title||img@alt||text",
+      "tips": ".TagBookList_totalChapterNum@text",
+      "coverUrl": "img@src||data-original||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||.DramaDetail_bookCover@alt"
+    },
+    "play": {
+      "list": "a.pcDrama_catalogItem, a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.pcDrama_catalogItem, a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "规则版。播放页 player_xxxx 直链更稳，完整版见原PY"
+  },
+  {
+    "name": "📺EPORNER",
+    "api": "https://www.eporner.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.eporner.com/",
+      "Accept-Language": "en-US,en;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "首页推荐",
+        "url": "/",
+        "url2": "/"
+      },
+      {
+        "name": "最佳视频",
+        "url": "/best-videos/{{page}}/",
+        "url2": "/best-videos/"
+      },
+      {
+        "name": "最高评分",
+        "url": "/top-rated/{{page}}/",
+        "url2": "/top-rated/"
+      },
+      {
+        "name": "4K",
+        "url": "/cat/4k-porn/{{page}}/",
+        "url2": "/cat/4k-porn/"
+      },
+      {
+        "name": "1080p",
+        "url": "/cat/hd-1080p/{{page}}/",
+        "url2": "/cat/hd-1080p/"
+      },
+      {
+        "name": "60FPS",
+        "url": "/cat/60fps/{{page}}/",
+        "url2": "/cat/60fps/"
+      },
+      {
+        "name": "VR",
+        "url": "/cat/vr-porn/{{page}}/",
+        "url2": "/cat/vr-porn/"
+      },
+      {
+        "name": "Amateur",
+        "url": "/cat/amateur/{{page}}/",
+        "url2": "/cat/amateur/"
+      },
+      {
+        "name": "Anal",
+        "url": "/cat/anal/{{page}}/",
+        "url2": "/cat/anal/"
+      },
+      {
+        "name": "Asian",
+        "url": "/cat/asian/{{page}}/",
+        "url2": "/cat/asian/"
+      },
+      {
+        "name": "Big Tits",
+        "url": "/cat/big-tits/{{page}}/",
+        "url2": "/cat/big-tits/"
+      },
+      {
+        "name": "Blonde",
+        "url": "/cat/blonde/{{page}}/",
+        "url2": "/cat/blonde/"
+      },
+      {
+        "name": "Lesbian",
+        "url": "/cat/lesbian/{{page}}/",
+        "url2": "/cat/lesbian/"
+      },
+      {
+        "name": "MILF",
+        "url": "/cat/milf/{{page}}/",
+        "url2": "/cat/milf/"
+      },
+      {
+        "name": "Teen",
+        "url": "/cat/teen/{{page}}/",
+        "url2": "/cat/teen/"
+      }
+    ],
+    "list": {
+      "list": "div.mb a[href*='/video-'], div.hdy a[href*='/video-'], a[href*='/video-']",
+      "name": "img@alt||title||text",
+      "tips": ".mvhdico span@text||.mbtim@text",
+      "coverUrl": "img@data-src||img@src||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/?search={{key}}",
+      "list": "div.mb a[href*='/video-'], a[href*='/video-']",
+      "name": "img@alt||title||text",
+      "tips": ".mvhdico span@text||.mbtim@text",
+      "coverUrl": "img@data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||og:title"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/dload\\/([A-Za-z0-9]+)\\/(\\d+)\\/(\\d+)-(\\d+)p\\.mp4/g;while((m=re.exec(html))){var q=parseInt(m[4],10);if(s[q])continue;s[q]=1;var u='https://www.eporner.com/dload/'+m[1]+'/'+m[2]+'/'+m[3]+'-'+m[4]+'p.mp4';r.push({name:q+'p',url:u,q:q});}r.sort(function(a,b){return b.q-a.q;});return r.length?JSON.stringify(r.map(function(x){return{name:x.name,url:x.url};})):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": "body@js:function getPlay(html){var r=[],s={},m,re=/dload\\/([A-Za-z0-9]+)\\/(\\d+)\\/(\\d+)-(\\d+)p\\.mp4/g;while((m=re.exec(html))){var q=parseInt(m[4],10);if(s[q])continue;s[q]=1;var u='https://www.eporner.com/dload/'+m[1]+'/'+m[2]+'/'+m[3]+'-'+m[4]+'p.mp4';r.push({name:q+'p',url:u,q:q});}r.sort(function(a,b){return b.q-a.q;});return r.length?JSON.stringify(r.map(function(x){return{name:x.name,url:x.url};})):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "_js": "EPORNER.js",
+    "_note": "匿名最高约720p；更高画质需登录 Cookie，完整类别/女优两级见 EPORNER.js"
+  },
+  {
+    "name": "📺杏色吧",
+    "api": "https://xingseba7.mom",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://xingseba7.mom/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "日韩无码",
+        "url": "/index.php/vod/type/id/151.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/151.html"
+      },
+      {
+        "name": "国产主播",
+        "url": "/index.php/vod/type/id/152.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/152.html"
+      },
+      {
+        "name": "成人动漫",
+        "url": "/index.php/vod/type/id/155.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/155.html"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "/index.php/vod/type/id/160.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/160.html"
+      },
+      {
+        "name": "AV明星",
+        "url": "/index.php/vod/type/id/162.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/162.html"
+      },
+      {
+        "name": "自慰系列",
+        "url": "/index.php/vod/type/id/167.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/167.html"
+      },
+      {
+        "name": "教师学生",
+        "url": "/index.php/vod/type/id/168.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/168.html"
+      },
+      {
+        "name": "SM调教",
+        "url": "/index.php/vod/type/id/181.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/181.html"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/index.php/vod/type/id/153.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/153.html"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/index.php/vod/type/id/156.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/156.html"
+      },
+      {
+        "name": "口交视频",
+        "url": "/index.php/vod/type/id/166.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/166.html"
+      },
+      {
+        "name": "国产传媒",
+        "url": "/index.php/vod/type/id/179.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/179.html"
+      },
+      {
+        "name": "学生空姐",
+        "url": "/index.php/vod/type/id/184.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/184.html"
+      },
+      {
+        "name": "偷情少妇",
+        "url": "/index.php/vod/type/id/186.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/186.html"
+      },
+      {
+        "name": "欧美劲爆",
+        "url": "/index.php/vod/type/id/154.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/154.html"
+      },
+      {
+        "name": "伦理影片",
+        "url": "/index.php/vod/type/id/157.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/157.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/index.php/vod/type/id/158.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/158.html"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/index.php/vod/type/id/159.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/159.html"
+      },
+      {
+        "name": "AI换脸",
+        "url": "/index.php/vod/type/id/170.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/170.html"
+      },
+      {
+        "name": "吃瓜黑料",
+        "url": "/index.php/vod/type/id/172.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/172.html"
+      },
+      {
+        "name": "酒店探花",
+        "url": "/index.php/vod/type/id/173.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/173.html"
+      },
+      {
+        "name": "直播裸聊",
+        "url": "/index.php/vod/type/id/174.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/174.html"
+      },
+      {
+        "name": "熟女少妇",
+        "url": "/index.php/vod/type/id/177.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/177.html"
+      },
+      {
+        "name": "撸管必看",
+        "url": "/index.php/vod/type/id/185.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/185.html"
+      }
+    ],
+    "list": {
+      "list": "article.gclm-card, a.gclm-card-link",
+      "name": "h2@text||img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||data-original||src",
+      "detailUrl": "a.gclm-card-link@href||href"
+    },
+    "search": {
+      "url": "/index.php/vod/search.html?wd={{key}}",
+      "list": "article.gclm-card, a.gclm-card-link",
+      "name": "h2@text||img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||src",
+      "detailUrl": "a.gclm-card-link@href||href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "div.gclm-playline a[href*='/vod/play/'], a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "div.gclm-playline a[href*='/vod/play/'], a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "MacCMS。播放页 player_aaaa 直链，完整JS见 杏色吧.js"
+  },
+  {
+    "name": "📺天美影院",
+    "api": "https://www.tianmei.one",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.tianmei.one/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "麻豆视频",
+        "url": "/index.php/vod/type/id/1/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "91制片厂",
+        "url": "/index.php/vod/type/id/2/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/2.html"
+      },
+      {
+        "name": "天美影院",
+        "url": "/index.php/vod/type/id/3/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/3.html"
+      },
+      {
+        "name": "蜜桃传媒",
+        "url": "/index.php/vod/type/id/4/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/4.html"
+      },
+      {
+        "name": "皇家华人",
+        "url": "/index.php/vod/type/id/5/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/5.html"
+      },
+      {
+        "name": "星空传媒",
+        "url": "/index.php/vod/type/id/6/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/6.html"
+      },
+      {
+        "name": "精东影业",
+        "url": "/index.php/vod/type/id/7/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/7.html"
+      },
+      {
+        "name": "性视界传媒",
+        "url": "/index.php/vod/type/id/8/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/8.html"
+      },
+      {
+        "name": "草莓原创",
+        "url": "/index.php/vod/type/id/9/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/9.html"
+      },
+      {
+        "name": "萝莉社",
+        "url": "/index.php/vod/type/id/10/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/10.html"
+      },
+      {
+        "name": "兔子先生",
+        "url": "/index.php/vod/type/id/11/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/11.html"
+      },
+      {
+        "name": "杏吧原创",
+        "url": "/index.php/vod/type/id/12/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/12.html"
+      },
+      {
+        "name": "HongKongDoll",
+        "url": "/index.php/vod/type/id/13/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/13.html"
+      },
+      {
+        "name": "糖心Vlog",
+        "url": "/index.php/vod/type/id/14/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/14.html"
+      },
+      {
+        "name": "猛料原创",
+        "url": "/index.php/vod/type/id/15/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/15.html"
+      },
+      {
+        "name": "其它传媒",
+        "url": "/index.php/vod/type/id/16/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/16.html"
+      },
+      {
+        "name": "SA国际传媒",
+        "url": "/index.php/vod/type/id/17/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/17.html"
+      }
+    ],
+    "list": {
+      "list": "div.box-item, a.item-link",
+      "name": "a.item-link@title||img@alt||title||text",
+      "tips": "span@text||.pic-text@text",
+      "coverUrl": "img@src||img@data-src||data-original||src",
+      "detailUrl": "a.item-link@href||href"
+    },
+    "search": {
+      "url": "/index.php/vod/search/wd/{{key}}.html",
+      "list": "div.box-item, a.item-link",
+      "name": "a.item-link@title||img@alt||title||text",
+      "tips": "span@text",
+      "coverUrl": "img@src||data-original||src",
+      "detailUrl": "a.item-link@href||href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "备用域名 www.94hs.me / www.94mt.me。播放页 player_aaaa，完整JS见 天美影院.js"
+  },
+  {
+    "name": "📺咕噜电影",
+    "api": "https://kekegui.xyz",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://kekegui.xyz/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/index.php?s=/vod-show-id-1-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/index.php?s=/vod-show-id-2-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-2.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/index.php?s=/vod-show-id-3-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-3.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/index.php?s=/vod-show-id-4-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/index.php?s=/vod-show-id-10-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-10.html"
+      }
+    ],
+    "list": {
+      "list": "li.vbox, a.vbox_t",
+      "name": "title||h4 a@text||a@title||text",
+      "tips": "span@text||.vbox_t span@text",
+      "coverUrl": "style||data-original||img@src||src",
+      "detailUrl": "a.vbox_t@href||href"
+    },
+    "search": {
+      "url": "/index.php?s=vod-search&wd={{key}}",
+      "list": "li.vbox, a.vbox_t, a[href*='vod-read-id']",
+      "name": "title||h4 a@text||a@title||text",
+      "tips": "span@text",
+      "coverUrl": "style||data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='vod-play-id'], .list_block a, .tabs_block a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='vod-play-id'], .list_block a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "原域 guludyw.com 已跳转 kekegui.xyz。封面在 style background-image；播放页 iframe mu= base64。完整JS见 咕噜电影.js"
+  },
+  {
+    "name": "📺剧迷",
+    "api": "https://www.gi-my.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www.gi-my.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodtype/3-{{page}}.html",
+        "url2": "/vodtype/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodtype/4-{{page}}.html",
+        "url2": "/vodtype/4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vodtype/5-{{page}}.html",
+        "url2": "/vodtype/5.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/']",
+      "name": "img@alt||p.text-base@text||title||text",
+      "tips": "p.text-sm@text||.text-white\\/60@text",
+      "coverUrl": "img@data-original||img@src||data-original||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/']",
+      "name": "img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a.episode-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.episode-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_js": "剧迷.js",
+    "_note": "播放经 /jiexi/ 取 vkey 更稳，纯JSON仅能拿到播放页；完整见 剧迷.js"
+  },
+  {
+    "name": "📺爱小草",
+    "api": "https://www.axcao.rest",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www.axcao.rest/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱小草.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺爱情动作",
+    "api": "https://jiuza.lol",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://jiuza.lol/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱情动作.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺爱的秘密",
+    "api": "https://www100.cfd",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www100.cfd/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱的秘密.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺白虎校花",
+    "api": "https://bhxh6.life",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://bhxh6.life/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "白虎校花.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  }
+]
