@@ -25,10 +25,17 @@
 https://raw.githubusercontent.com/nzsm/mir/main/dist/urls.json
 ```
 
+**要顺一点就填这个**（只留近 90 天上游还在提交的仓，死了一年多的仓不进，全量一个没删）：
+
+```
+https://raw.githubusercontent.com/nzsm/mir/main/dist/urls_active.json
+```
+
 纯文本版：
 
 ```
 https://raw.githubusercontent.com/nzsm/mir/main/dist/urls.txt
+https://raw.githubusercontent.com/nzsm/mir/main/dist/urls_active.txt
 ```
 
 单份配置直接可用（相对路径已经修好，带引擎和规则）：
@@ -68,7 +75,17 @@ https://raw.githubusercontent.com/nzsm/mir/main/mirror/rrzt__homeday/fuli18.json
 ### 第三段：生成修正版配置
 
 15. 把配置里那些相对路径逐个替换成**本仓绝对 raw 地址**（`fixed/` 下），其余字节一个不动；
-16. `dist/urls.json` 里该配置的 `url` 直接给修正版，`raw_url` 保留原文备查——你不需要自己挑哪个地址。
+16. **`;md5;` 校准**：spider/ext 后面的 md5 换成本仓落地文件的真实 md5。实测上游配置里的 md5 大面积过期，连上游自己给的 jar 都对不上，播放器严格校验就拒载引擎、整份配置里 jar 类站点全废——校准后 499 处 md5 校验全部对上（jar 内容一个字节没改）；
+17. `dist/urls.json` 里该配置的 `url` 直接给修正版，`raw_url` 保留原文备查——你不需要自己挑哪个地址；
+18. `dist/urls_active.json` 只留近 90 天上游仍在提交的仓的线路（死了一年多的仓不进，全量不删）。
+
+## 加密不加密，分清三种
+
+| 形态 | 是什么 | 怎么处理 |
+|---|---|---|
+| `ext` 里的 base64 | 多数是**协议格式**（播放器/引擎按这个格式取参），不是锁 | 原样保留。能解出接口+key/iv 的已解出可供对照，改了反而解不出来 |
+| 631 条 AES 密文 | 密钥硬在 jar 里面 | 不解。改 jar 等于自己重写引擎，改了必废 |
+| `aes.js` 挑战页 | 服务端要求执行 JS 换 cookie 的真锁 | 不搬、不执行，这类站不进线路 |
 
 ## 当前规模（2026-12-27）
 

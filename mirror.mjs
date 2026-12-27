@@ -188,6 +188,7 @@ async function main() {
   // 阶段二要用：每个仓这轮的完整文件树、默认分支、仓库级原始地址
   const repoTrees = new Map();   // repo -> Map(path -> {sha,size})
   const repoBranch = new Map();  // repo -> branch
+  const repoPushed = new Map();  // repo -> 上游最后一次提交时间（用来挑"活的仓"，见流畅版地址列表）
 
   console.log("开始同步 " + repos.length + " 个上游仓，单文件上限 " + Math.round(maxBytes / 1024) + "KB");
 
@@ -225,6 +226,7 @@ async function main() {
 
     // 记下整棵树（含 js/jar/py），阶段二要用它判断"被引用的文件是否存在、多大、sha 是什么"
     repoBranch.set(repo, branch);
+    repoPushed.set(repo, info.pushed_at || "");
     repoTrees.set(repo, new Map(tree.tree.filter((x) => x.type === "blob").map((x) => [x.path, { sha: x.sha, size: x.size || 0 }])));
 
     // 先决定哪些要下载：新文件、sha 变了、或者本地文件丢了
@@ -661,6 +663,24 @@ async function main() {
   const wroteUrls = await writeIfChanged(path.join(outDir, "urls.json"), JSON.stringify({ urls, failed: [] }, null, 2) + "\n");
   await writeIfChanged(path.join(outDir, "urls.txt"), urls.map((x) => x.url).join("\n") + "\n");
 
+  /*
+   * 流畅版地址列表：主流只吃"近 90 天上游还在提交"的仓。
+   * 理由：停更一年多的仓，配置里的站点域名基本都死了，播放器加载要靠一个个超时熬过去——不是配置写坏了，是站没了。
+   * 全量列表照旧保留在 urls.json，一个都没删。
+   */
+  const ALIVE_DAYS = 90;
+  const aliveCut = Date.now() - ALIVE_DAYS * 24 * 3600 * 1000;
+  const aliveRepos = new Set([...repoPushed].filter(([, t]) => t && Date.parse(t) > aliveCut).map(([r]) => r));
+  const activeUrls = urls.filter((x) => {
+    const it = usable.find((u) => (fixedMap.get(u.key) || u.url) === x.url);
+    return it ? aliveRepos.has(it.repo) : false;
+  });
+  await writeIfChanged(path.join(outDir, "urls_active.json"), JSON.stringify({
+    note: "只含近 " + ALIVE_DAYS + " 天上游仍有提交的仓（" + [...aliveRepos].join(", ") + "）；全量见 urls.json",
+    urls: activeUrls, failed: [],
+  }, null, 2) + "\n");
+  await writeIfChanged(path.join(outDir, "urls_active.txt"), activeUrls.map((x) => x.url).join("\n") + "\n");
+
   const deleted = items.filter((it) => it.status === "deleted" && it.role !== "dep").map((it) => ({
     name: it.name + "（删除项）", repo: it.repo, path: it.path,
     url: fixedMap.get(it.key) || it.url,
@@ -678,7 +698,8 @@ async function main() {
   console.log("依赖：需要 " + depStats.needed + " 个，就位 " + depOk.size +
     "，本轮下载 " + depStats.downloaded + "，失败 " + depStats.failed);
   console.log("修正版配置：" + fixedMap.size + " 份，本轮新写 " + fixedNew + "，md5 纠正 " + md5Fixed + " 处 → " + CONFIG.FIXED_DIR + "/");
-  console.log("地址列表：" + urls.length + " 条 → " + CONFIG.OUT_DIR + "/urls.json");
+  console.log("地址列表：" + urls.length + " 条 → " + CONFIG.OUT_DIR + "/urls.json；活仓版 " +
+    activeUrls.length + " 条（" + aliveRepos.size + " 个仓）→ " + CONFIG.OUT_DIR + "/urls_active.json");
 }
 
 main().catch((e) => {
