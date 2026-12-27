@@ -1,0 +1,875 @@
+{
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/wen9180__ziyong/fengdou/fengdou2.jar;md5;9050826c9076be92d297c30d00d4801b",
+ "lives": [
+  {
+   "name": "直播一线",
+   "type": "0",
+   "pass": true,
+   "url": "./lib/tv.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "直播二线（在线更新）",
+   "type": "1",
+   "pass": true,
+   "url": "./lib/zb.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "直播三线（港澳完美，其他看缘分）",
+   "type": "0",
+   "pass": true,
+   "url": "https://tv.iill.top/m3u/Gather",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "各大游戏平台直播",
+   "api": "https://tv.iill.top/m3u/Live",
+   "type": 3,
+   "pass": true,
+   "url": "./lib/IPTV.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "直播一线",
+   "type": "0",
+   "pass": true,
+   "url": "http://xn--oev29b.top/files/tv.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "直播二线（在线更新）",
+   "type": "1",
+   "pass": true,
+   "url": "http://47.120.41.246:8899/zb.txt",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  }
+ ],
+ "sites": [
+  {
+   "key": "PTT",
+   "name": "PTT",
+   "type": 3,
+   "api": "csp_PTT",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Local",
+   "name": "Local",
+   "type": 3,
+   "api": "csp_Local",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "KuaKeS",
+   "name": "KuaKeS",
+   "type": 3,
+   "api": "csp_KuaKeS",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Notice",
+   "name": "进群享受更多",
+   "type": 3,
+   "api": "csp_Douban",
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/wen9180__ziyong/fengdou/lib/douban.json"
+  },
+  {
+   "key": "csp_Config",
+   "name": "配置🍁中心",
+   "type": 3,
+   "api": "csp_Config",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Yqk",
+   "name": "一起🍁短剧",
+   "type": 3,
+   "api": "csp_Yqk",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Aqi",
+   "name": "异果🍁世界",
+   "type": 3,
+   "api": "csp_Aqi",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "DadaGui",
+   "name": "乌龟🍁影视",
+   "type": 3,
+   "api": "csp_DadaGui",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "YqkAPP",
+   "name": "看看🍁影视",
+   "type": 3,
+   "api": "csp_YqkAPP",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "WangWang",
+   "name": "汪汪🍁弹幕",
+   "type": 3,
+   "api": "csp_WangWang",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Hctd",
+   "name": "火车🍁弹幕",
+   "type": 3,
+   "api": "csp_Hctd",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "SuBaiBai",
+   "name": "白白🍁弹幕",
+   "type": 3,
+   "api": "csp_SuBaiBai",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "glod",
+   "name": "金牌🍁弹幕",
+   "type": 3,
+   "api": "csp_Glod",
+   "playerType": 1,
+   "searchable": 1,
+   "changeable": 1,
+   "ext": []
+  },
+  {
+   "key": "FreeOk",
+   "name": "OK🍁弹幕",
+   "type": 3,
+   "api": "csp_FreeOk",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "XiaoHys",
+   "name": "小红🍁秒播",
+   "type": 3,
+   "api": "csp_XiaoHys",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Qiyou",
+   "name": "奇优🍁秒播",
+   "type": 3,
+   "api": "csp_Qiyou",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "csp_Apphip",
+   "name": "哈皮🍁APP",
+   "type": 3,
+   "api": "csp_Apphip",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "GuangShu",
+   "name": "超速🍁秒播",
+   "type": 3,
+   "api": "csp_GuangShu",
+   "playerType": 1,
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "HkTv",
+   "name": "云播🍁秒播",
+   "type": 3,
+   "api": "csp_HkTv",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Zxzj",
+   "name": "在线🍁秒播",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "searchable": 1,
+   "filterable": "🍁",
+   "changeable": 1,
+   "ext": []
+  },
+  {
+   "key": "MovieCow",
+   "name": "电影🐂秒播",
+   "type": 3,
+   "api": "csp_MovieCow",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "FourKTV",
+   "name": "4k影🍁秒播",
+   "type": 3,
+   "api": "csp_FourKTV",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Dyds",
+   "name": "电影🍁秒播",
+   "type": 3,
+   "api": "csp_Dyds",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "FuJvTv",
+   "name": "腐剧🍁秒播",
+   "type": 3,
+   "api": "csp_FuJvTv",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Jianpian",
+   "name": "荐片🍁秒播",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Xlys",
+   "name": "修罗🍁影视",
+   "type": 3,
+   "api": "csp_Xlys",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Siren",
+   "name": "追剧🍁影视",
+   "type": 3,
+   "api": "csp_Siren",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Tv天堂Dy",
+   "name": "天堂🍁影视",
+   "type": 3,
+   "api": "csp_TvDy",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "One39",
+   "name": "139🍁影视",
+   "type": 3,
+   "api": "csp_One39",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "ChangZhang",
+   "name": "厂长🍁影视",
+   "type": 3,
+   "api": "csp_ChangZhang",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "XuanFeng",
+   "name": "旋风🍁影视",
+   "type": 3,
+   "api": "csp_XuanFeng",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": []
+  },
+  {
+   "key": "DaGongRen",
+   "name": "打工🍁影视",
+   "type": 3,
+   "api": "csp_DaGongRen",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "ikanbot",
+   "name": "机器🍁搜索",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "searchable": 1,
+   "playerType": 2,
+   "filterable": 0,
+   "ext": "{\"box\":\"TVBox\",\"danmu\":false}"
+  },
+  {
+   "key": "Bili",
+   "name": "哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": {
+    "type": "AI绘世#DeepSeek#豆包#‌ChatGPT#Kimi#腾讯元宝#秘塔AI#睡前故事#儿童#小灯塔百科#小灯塔地理#小灯塔国学#小灯塔科学#小灯塔人文#儿童口才#儿童拼音#儿童英语#儿童思维#儿童识字#小灯塔百科#彩调#京剧#少儿教育#美女#小姐姐#小学课堂#初中课堂#高中课堂#搭讪#搭配#外语#MTV#美食#幼儿乐园#幼儿启蒙#幼小衔接#中华命理#中华文化#中华文化#中华武术#中华医学#歌舞#短剧#猫影视#tvbox#吞噬星空#全民转职#全民觉醒#全球进化#SSS级天赋#汪汪队#动画片#声律启蒙#鬼畜#沙雕动漫#动漫#日本动漫#动漫合集#动漫合辑#电影#电视剧#软件教程#Windows#解说合集#鬼畜#解说#演讲#说案#戏曲#相声#小品#国产动漫#演唱会#科幻片#知名UP主#广场舞#纪录片#综艺#音乐#歌曲#影视#户外#MV#4K#8K",
+    "cookie": "i-wanna-go-back=-1; buvid_fp_plain=undefined; DedeUserID=478180530; DedeUserID__ckMd5=5a17664f2928ee52; CURRENT_PID=c4058970-cd48-11ed-aced-73b3be32a7d1; FEED_LIVE_VERSION=V8; LIVE_BUVID=AUTO2416818085516679; hit-new-style-dyn=1; buvid3=8844974D-7607-AB71-D7CB-D6E2348D76F386916infoc; b_nut=1691283886; _uuid=6F312895-AC8B-C29C-BA57-414B10CA1DE8362943infoc; b_ut=5; buvid4=DB73880F-3A34-BBA2-378A-2E4A2AF5DE1A57570-022080609-cABoSJjJ1wOrHk0uSjaqIN6xh09U8%2F1PixLX7T8Ps8WYIbYWdgNygA%3D%3D; enable_web_push=DISABLE; header_theme_version=CLOSE; is-2022-channel=1; CURRENT_QUALITY=80; rpdid=0zbfvRWVXD|14p7j3lyk|2N|3w1RhEJN; fingerprint=4345b53c4198e545925156bacc2a6551; buvid_fp=4345b53c4198e545925156bacc2a6551; CURRENT_FNVAL=4048; PVID=2; SESSDATA=482eb259%2C1726126475%2Cdede1%2A31CjCd2urT2b_iWY19GhWIcBH8RzjNoIPT-mrZK7vUuw4tTPjaUV9sMl3I2h3Q7HXIEQMSVmtYMlpQM2padHlwX2dxZzAzeEpGUzY3V2VSSFh0cTZsYjFwbFFmRVo5ZHVsdFlQNXhnY2t6TWphQjQyZEFkVWNWX1RDd2VsM2lMZ2ZHMklqc2JBaENnIIEC; bili_jct=5274f857b71ea036cb1c018bd25b9e19; b_lsid=B9CE10CA9_18E4A14E74E; bp_video_offset_478180530=909660681607839745; home_feed_column=5; browser_resolution=1872-932; sid=4umjjnj6; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTA4OTkyNzQsImlhdCI6MTcxMDY0MDAxNCwicGx0IjotMX0.q5af7Y2NPG7Oq4JedXOjJxtfxPD9cmV7lTcmE6PyimQ; bili_ticket_expires=1710899214; buvid_fp=94a4e8bd362a778053e35b54ef57f288; SESSDATA=bb88cd4e%2C1728486293%2C46d70%2A41CjCW64w0Sz3"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.333
+   }
+  },
+  {
+   "key": "Xb6v",
+   "name": "6V🍁磁力",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Living",
+   "name": "游戏🍁直播",
+   "type": 3,
+   "api": "csp_Living",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "AppXY",
+   "name": "枫斗🍁短剧",
+   "type": 3,
+   "api": "csp_AppXY",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "YHDM",
+   "name": "颐和🍁动漫",
+   "type": 3,
+   "api": "csp_YHDM",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Dm84",
+   "name": "巴士🍁动漫",
+   "type": 3,
+   "api": "csp_Dm84",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Anime",
+   "name": "心动🍁动漫",
+   "type": 3,
+   "api": "csp_Anime",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "AGE",
+   "name": "AGE🍁动漫",
+   "type": 3,
+   "api": "csp_AGE",
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Ysj",
+   "name": "异世🍁动漫",
+   "type": 3,
+   "api": "csp_Ysj",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "高效化影视",
+   "name": "笑花🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "数组": "shadow&&</li>",
+    "图片": "src=\"&&\"[替换:amp;>>空]",
+    "线路数组": "more text-muted&&</div>",
+    "线路标题": "title\">&&</",
+    "播放数组": "stui-content__playlist&&</ul>",
+    "播放列表": "<a&&a>",
+    "播放链接": "href='&&'",
+    "播放标题": ">&&</",
+    "分类": "电影$2#电视剧$3#动漫$4#综艺$5#体育$6#",
+    "分类url": "http://www.ysbky.com/vodshow/{cateId}-{area}---{lang}-{letter}---{catePg}---{year}.html",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "茶杯狐",
+   "name": "茶杯🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "数组": "class=\"stui-vodlist__box\"&&</div>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "分类url": "https://www.bnjxjd.com/movie/{cateId}/page/{catePg}.html",
+    "分类": "电影$dianying#电视剧$dsj#综艺$zongyi#动漫$dongman",
+    "简介": "🍁枫斗提示🍁水印广告勿信，谨防诈骗🍁"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "csp_xBPQ睛天影视",
+   "name": "睛天🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "站名": "睛天🍁影视",
+    "主页url": "https://www.lhysyllh.com/",
+    "副标题": "高清线路HD",
+    "导演": "导演：&&</div>",
+    "主演": "主演：&&</div>",
+    "影片状态": "备注：&&</div>",
+    "线路数组": "<h3&&</h3>",
+    "线路标题": "枫斗👉+>&&",
+    "分类url": "https://www.lhysyllh.com/type/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/page/{catePg}/year/{year}.html;;ax",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "大师兄",
+   "name": "大师🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "副标题": "高清线路HD",
+    "分类url": "https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html",
+    "分类": "电视剧$2#电影$1#动漫$4#综艺$3"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "88影视",
+   "name": "88🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://m.libracarbon.com/",
+    "数组": "class=\"ewave-vodlist__box\"&&</div>",
+    "图片": "data-original=\"&&\"",
+    "副标题": "text-right=\"&&\"",
+    "链接": "href=\"&&\"",
+    "分类url": "https://m.libracarbon.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$31#动漫片$25",
+    "简介": "枫斗提示：视频中广告勿信，守护好钱袋子!"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "88视",
+   "name": "奈飞🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://www.naifei.wiki/",
+    "数组": "class=\"stui-vodlist__box\"&&</div>",
+    "图片": "data-original=\"&&\"",
+    "标题": "title=\"&&\"",
+    "链接": "href=\"&&\"",
+    "副标题": "text-right=\"&&\"",
+    "分类url": "https://www.naifei.wiki/vodtype/{cateId}-{catePg}.html",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5",
+    "简介": "枫斗提示：视频中广告勿信，守护好钱袋子!"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "5视",
+   "name": "单5🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://www.5.movie/",
+    "数组": "class=\"pic\"&&</li>",
+    "图片": "data-original=\"&&\"[替换:amp;>>空]",
+    "副标题": "text-overflow\">&&</",
+    "链接": "href=\"&&\"",
+    "分类url": "https://www.5.movie/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html",
+    "分类": "电影$20#剧集$21#短剧$24#动漫$22#综艺$23",
+    "简介": "枫斗提示：视频中广告勿信，守护好钱袋子!"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "5视02",
+   "name": "四K🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://www.4k4k.live/",
+    "图片": "data-original=\"&&\"[替换:amp;>>空]",
+    "链接": "href=\"&&\"",
+    "分类url": "https://www.4k4k.live/vodshow/{cateId}-{area}-{by}--{lang}----{catePg}---{year}",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4",
+    "简介": "枫斗提示：视频中广告勿信，守护好钱袋子!"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "大看看你",
+   "name": "看看🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://www.kanying.pro",
+    "数组": "class=\"myui-vodlist__box\"&&</a>",
+    "图片": "data-original=\"&&\"",
+    "分类url": "https://www.kanying.pro/so/{cateId}/{area}---{lang}----{catePg}---{year}",
+    "链接": "href=\"&&\"",
+    "分类": "电影$movie#电视剧$tv#综艺$variety#动漫$anime",
+    "简介": "枫斗提示：视频中广告勿信，守护好钱袋子!"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "哈哈屋",
+   "name": "玛法🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://www.sm06.com",
+    "数组": "/voddetail/&&</li>",
+    "标题": "/voddetail/*>&&<",
+    "图片": " data-original=\"&&\"",
+    "副标题": "text-center\">&&</",
+    "链接": "href=\"&&\"",
+    "分类url": "https://www.sm06.com/vodshow/{cateId}-{area}-{by}--{lang}-------{year}.html",
+    "分类": "电影$20#电视剧$37#动漫$43#综艺$45#体育$47#短剧$54",
+    "类型": "动作片$21#喜剧片$22#爱情片$23#科幻片$24#恐怖片$25#剧情片$26#战争片$27#惊悚片$28#犯罪片$29#动画片$31#悬疑片$32#武侠片$33#纪录片$35#其他片$36#电影解说$55||国产剧$38#港台剧$39#欧美剧$40#日韩剧$41#其他剧$42||欧美动漫$52#日韩动漫$53#国产动漫$44||港台综艺$56#欧美综艺$57#日韩综艺$58#大陆综艺$46||足球$48#篮球$49#斯诺克$50||空",
+    "简介": "枫斗提示：水印广告勿信，谨防诈骗🍊"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "1honghu视",
+   "name": "红狐🌸影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "数组": "class=\"item-con\"&&</div>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "链接": "href=\"&&\"",
+    "分类url": "https://honghuli.com/show/{cateId}-{area}-{by}--{lang}----{catePg}---{year}.html",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "1hong",
+   "name": "脾牛🌸影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类url": "https://www.papiniu.com/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/page/{catePg}/year/{year}.html",
+    "分类": "电视剧$1#电影$2#动漫$3#综艺$4#短剧$41",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "1h七看ng",
+   "name": "奇酷🌸影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类url": "https://qkys.xyz/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "7点影视",
+   "name": "七点🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "数组": "col-xs-4&&</li>",
+    "图片": "data-original=\"&&\"[替换:amp;>>空]",
+    "链接": "href=\"&&\"",
+    "分类": "电影$20#剧集$21#短剧$24#动漫$22#综艺$23",
+    "分类url": "https://www.7.movie/vodshow/{cateId}-{area}---{lang}----{catePg}---{year}.html",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "高视",
+   "name": "面包🍁影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类url": "https://v.aiwule.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+    "分类": "电影$20#电视剧$21#动漫$23#综艺$22#短剧$47",
+    "简介": "枫斗提示：请不要相信视频中的广告，以免上当受骗！"
+   },
+   "spider": "https://raw.githubusercontent.com/nzsm/mir/main/jar/xbpq.jar"
+  },
+  {
+   "key": "lzzy",
+   "name": "量子🎦采集",
+   "type": 1,
+   "api": "http:/23.224.101.30/api.php/provide/vod/from/lzm3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playUrl": "https://mzm3u8jx.com/aliplayer.html?url=",
+   "categories": []
+  },
+  {
+   "key": "ffzy",
+   "name": "非凡🎦采集",
+   "type": 1,
+   "api": "http:/www.ffzy.tv/api.php/provide/vod/from/ffm3u8",
+   "categories": []
+  },
+  {
+   "key": "🚑",
+   "name": "急救🍁知识",
+   "type": 3,
+   "api": "csp_FirstAid",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Wexpan",
+   "name": "二小🍁网盘",
+   "type": 3,
+   "api": "csp_Wexpan",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "SixV",
+   "name": "六V🍁网盘",
+   "type": 3,
+   "api": "csp_SixV",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "PanTa",
+   "name": "盘她🍁网盘",
+   "type": 3,
+   "api": "csp_PanTa",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Libvio",
+   "name": "立播🍁网盘",
+   "type": 3,
+   "api": "csp_Libvio",
+   "searchable": 1,
+   "filterable": 0,
+   "ext": {
+    "site": [
+     "https://www.libvio.app"
+    ]
+   }
+  },
+  {
+   "key": "ShanDian",
+   "name": "闪电🍁网盘",
+   "type": 3,
+   "api": "csp_ShanDian",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "DuoDuo",
+   "name": "多多🍁网盘",
+   "type": 3,
+   "api": "csp_DuoDuo",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "TeXiaFan",
+   "name": "下饭🍁网盘",
+   "type": 3,
+   "api": "csp_TeXiaFan",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Mogg",
+   "name": "木偶🍁网盘",
+   "type": 3,
+   "api": "csp_Mogg",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "Duopan",
+   "name": "至臻🍁网盘",
+   "type": 3,
+   "api": "csp_Duopan",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "玩偶",
+   "name": "玩偶🍁网盘",
+   "type": 3,
+   "api": "csp_Wogg",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": "{\"site\":[\"https://www.wogg.net/\",\"https://wogg.xxooo.cf/\"]}",
+   "filterable": 1
+  },
+  {
+   "key": "Lgyy",
+   "name": "流光🍁网盘",
+   "type": 3,
+   "api": "csp_Lgyy",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "YunPanZiYuan",
+   "name": "搜4k🍁网盘",
+   "type": 3,
+   "api": "csp_YunPanZiYuan",
+   "searchable": 1
+  },
+  {
+   "key": "KuaKeBa",
+   "name": "夸克🍁网盘",
+   "type": 3,
+   "api": "csp_KuaKeBa",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": []
+  },
+  {
+   "key": "DianYingYunJi",
+   "name": "云集🍁网盘",
+   "type": 3,
+   "api": "csp_DianYingYunJi",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": []
+  },
+  {
+   "key": "YunPanBa",
+   "name": "云盘🍁网盘",
+   "type": 3,
+   "api": "csp_YunPanBa",
+   "searchable": 1,
+   "timeout": 3
+  },
+  {
+   "key": "PanSearch",
+   "name": "盘搜🍁搜索",
+   "type": 3,
+   "api": "csp_PanSearch",
+   "searchable": 1,
+   "timeout": 3
+  }
+ ]
+}

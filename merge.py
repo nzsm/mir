@@ -23,6 +23,14 @@ INDEX = os.path.join(ROOT, "dist", "index.json")
 LIB = os.path.join(ROOT, "lib")
 OUT = os.path.join(ROOT, "dist")
 BASE = "https://raw.githubusercontent.com/nzsm/mir/main"
+HEALTH = os.path.join("fixed_health", "lib")   # health.py 产出的修复版；存在则优先用
+
+
+def lib_url(d, fn):
+    """仓文件地址：有体检修复版就指修复版，否则指原件"""
+    if os.path.isfile(os.path.join(HEALTH, d, fn)):
+        return f"{BASE}/fixed_health/lib/{d}/{fn}"
+    return f"{BASE}/lib/{d}/{fn}"
 PAGE = 1200          # 单份配置最多多少站（多了播放器搜索会明显变慢）
 MIN_GROUP = 1        # 一组至少几个站才出配置
 
@@ -180,7 +188,7 @@ def main():
                 total_files += 1
                 total_sites += len(page)
                 label = b["name"] + ("" if len(pages) == 1 else f" {n}/{len(pages)}")
-                rows.append({"name": label, "url": f"{BASE}/lib/{d}/{fn}", "count": len(page)})
+                rows.append({"name": label, "url": lib_url(d, fn), "count": len(page)})
         rows.sort(key=lambda r: -r["count"])
         if not rows:
             continue
@@ -192,7 +200,7 @@ def main():
             "url": rows[0]["url"],
             "repo": repo, "engines": len(rows),
             "sites": sum(r["count"] for r in rows),
-            "index": f"{BASE}/lib/{d}/index.json",
+            "index": lib_url(d, "index.json"),
         })
         multi_full.extend({"name": f"{short} · {r['name']}", "url": r["url"], "repo": repo} for r in rows)
 

@@ -9,6 +9,7 @@ on:
       - "upstream.json"
       - "mirror.mjs"
       - "merge.py"
+      - "health.py"
       - "gen_engine_map.py"
       - "guard_map.py"
       - ".github/workflows/mirror.yml"
@@ -38,6 +39,9 @@ jobs:
           MIR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node mirror.mjs
 
+      - name: 全库体检 + 修复（缺类补引擎、相对规则内联、打 no-target 标）
+        run: python3 health.py
+
       - name: 合成多层库
         run: python3 merge.py
 
@@ -51,7 +55,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A mirror dist fixed lib 2>/dev/null || true
+          git add -A mirror dist fixed fixed_health lib 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "本轮没有变化"
             exit 0
