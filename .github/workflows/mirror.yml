@@ -40,7 +40,7 @@ jobs:
         run: node mirror.mjs
 
       - name: 全库体检 + 修复（缺类补引擎、相对规则内联、打 no-target 标）
-        run: python3 health.py
+        run: python3 health.py --probe
 
       - name: 合成多层库
         run: python3 merge.py

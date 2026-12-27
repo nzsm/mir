@@ -1,0 +1,457 @@
+{
+ "generated_at": "2026-12-27T14:20:36Z",
+ "counts": {
+  "no-class": 868,
+  "ok": 18716,
+  "needs-ext": 2302,
+  "no-rule": 1282,
+  "unknown": 8593,
+  "no-target": 44
+ },
+ "configs": 211,
+ "sites": 28179,
+ "fixed_files": 17,
+ "groups": {
+  "no-class": {
+   "total": 868,
+   "by_api": {
+    "csp_XBPQ": 288,
+    "csp_XYQHiker": 15,
+    "csp_HBPQ": 14,
+    "csp_Config": 10,
+    "csp_AppV7Amns": 10,
+    "csp_Wobg": 9,
+    "csp_GM": 9,
+    "csp_Douban": 8,
+    "csp_XPath": 7,
+    "csp_XMVideo": 7,
+    "csp_AppGet2": 7,
+    "csp_AppDrama": 7,
+    "csp_Kuaikan": 6,
+    "csp_Ikanbot": 6,
+    "csp_LiteApple": 5
+   },
+   "sample": [
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "爱KTV",
+     "fix": "该站单独改指 jar/xbpq.jar（不动同配置其他站）",
+     "why": "jar 内无 XBPQ"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "🎦┃短剧┃葡萄",
+     "fix": "该站单独改指 jar/xbpq.jar（不动同配置其他站）",
+     "why": "jar 内无 XBPQ"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/pg-2a88fc2a-1.json",
+     "name": "✨85PO✨",
+     "fix": "该站单独改指 jar/xbpq.jar（不动同配置其他站）",
+     "why": "jar 内无 XBPQ"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/pg-2a88fc2a-1.json",
+     "name": "✨FC2官网✨",
+     "fix": "该站单独改指 jar/xbpq.jar（不动同配置其他站）",
+     "why": "jar 内无 XBPQ"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/pg-2a88fc2a-1.json",
+     "name": "✨黑猫AV✨",
+     "fix": "该站单独改指 jar/xbpq.jar（不动同配置其他站）",
+     "why": "jar 内无 XBPQ"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "🇨🇳»短剧网[影视]香雅情_HK",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "📀JOJO",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "🎺 DJ呦呦音乐 ",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/pg-2a88fc2a-1.json",
+     "name": "✨Pornhub✨",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/fish-1151215-322eb74e-1.json",
+     "name": "[動漫]動漫巴士",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
+     "name": "短剧网｜短剧",
+     "why": "jar 内无 HBPQ"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
+     "name": "可可｜影视",
+     "why": "jar 内无 HBPQ"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
+     "name": "海纳｜影视",
+     "why": "jar 内无 HBPQ"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
+     "name": "雪糕｜影视",
+     "why": "jar 内无 HBPQ"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
+     "name": "骚火｜影视",
+     "why": "jar 内无 HBPQ"
+    }
+   ]
+  },
+  "no-rule": {
+   "total": 1282,
+   "by_api": {
+    "./libs/drpy2.min.js": 634,
+    "csp_Wobg": 54,
+    "csp_PushShare": 26,
+    "csp_XBPQ": 24,
+    "csp_XYQHiker": 16,
+    "csp_AliShare": 16,
+    "./lib/drpy2.min.js": 16,
+    "csp_HBPQ": 14,
+    "csp_PikPakShare": 12,
+    "./js/drpy2.min.js": 11,
+    "csp_Config": 11,
+    "csp_Panta": 11,
+    "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/dr/libs/drpy2.min.js": 10,
+    "csp_Push": 9,
+    "csp_Bili": 9
+   },
+   "sample": [
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/pg-f8707e96-1.json",
+     "name": "☯豆瓣推荐[DR]",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/pg-f8707e96-1.json",
+     "name": "🍒可可影视[影][DR]",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/pg-f8707e96-1.json",
+     "name": "🍒南瓜影视[影][DR]",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/pg-f8707e96-1.json",
+     "name": "🍒LIBVIO[影][DR]",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/pg-f8707e96-1.json",
+     "name": "🍒荐片[磁][DR]",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "玩你老哥|网盘",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "蜡笔|网盘",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "木偶哥哥|网盘",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "大玩偶|网盘",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "百家|网盘",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "我的资源分享",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "PG┃🔞我的资源分享HD",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "PG┃🔞我的资源分享a",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "PG┃🔞我的资源分享b",
+     "why": "ext 指向的规则文件不存在"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/pg-7840d0b6-1.json",
+     "name": "PG┃🔞我的资源分享c",
+     "why": "ext 指向的规则文件不存在"
+    }
+   ]
+  },
+  "no-target": {
+   "total": 44,
+   "by_api": {
+    "csp_XBiubiu": 41,
+    "csp_XBPQ": 2,
+    "csp_XPathMacFilter": 1
+   },
+   "sample": [
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "搜狗影院",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "voflix",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "um影院",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
+     "name": "ysgc",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
+     "name": "LIBVIO影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "dist/gwr.json",
+     "name": "在线之家",
+     "why": "目标 www.zxzj.run 不可达"
+    },
+    {
+     "cfg": "dist/zxzjhd.json",
+     "name": "在线之家",
+     "why": "目标 www.zxzj.run 不可达"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "工人影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    }
+   ]
+  },
+  "needs-ext": {
+   "total": 2302,
+   "by_api": {
+    "csp_XBPQ": 1767,
+    "csp_AppGet": 352,
+    "csp_XYQHiker": 113,
+    "csp_Config": 38,
+    "csp_Wogg": 27,
+    "csp_XBiubiu": 3,
+    "csp_AppYsV2": 2
+   },
+   "sample": [
+    {
+     "cfg": "lib/asdjkl66__TVbox/xyqxbpq-fd3cefc7-1.json",
+     "name": "✨水晶影视✨乐哥甄选✨",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/asdjkl66__TVbox/xyqxbpq-fd3cefc7-1.json",
+     "name": "✨2水晶影视✨乐哥甄选✨",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/asdjkl66__TVbox/xyqxbpq-fd3cefc7-1.json",
+     "name": "✨观影台✨乐哥甄选✨",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/asdjkl66__TVbox/xyqxbpq-fd3cefc7-1.json",
+     "name": "✨电影天堂✨乐哥甄选✨",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/asdjkl66__TVbox/xyqxbpq-fd3cefc7-1.json",
+     "name": "✨影视大全✨乐哥甄选✨",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-12309c60-1.json",
+     "name": "🍎王子🔹APP",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-12309c60-1.json",
+     "name": "🍎方舟🔹动漫",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-12309c60-1.json",
+     "name": "🍎曼波🔹动漫",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-12309c60-1.json",
+     "name": "🍎咕咕🔹动漫",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/aabe9ebea7695ee766e0bf50-35b53b20-1.json",
+     "name": "👖裤佬丨中国丨直播",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
+     "name": "🇨🇳»短剧网[影视]香雅情_HK",
+     "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
+     "why": "jar 内无 XYQHiker"
+    },
+    {
+     "cfg": "lib/rrzt__homeday/wzx-0e04a767-1.json",
+     "name": "🌲森林影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/XBQH-3e253628-1.json",
+     "name": "XYQH┃剧圈圈┃1920",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/XBQH-3e253628-1.json",
+     "name": "XYQH┃Vidhub视频库┃1920",
+     "why": "规则型站点但没有 ext"
+    },
+    {
+     "cfg": "lib/wen9180__ziyong/XBQH-3e253628-1.json",
+     "name": "XYQH┃歪片星球",
+     "why": "规则型站点但没有 ext"
+    }
+   ]
+  },
+  "unknown": {
+   "total": 8593,
+   "by_api": {
+    "csp_XBPQ": 1350,
+    "csp_AppYsV2": 550,
+    "csp_XBiubiu": 484,
+    "csp_XYQHiker": 360,
+    "csp_Bili": 293,
+    "csp_xBPQ": 223,
+    "csp_XPath": 175,
+    "csp_AppGet": 174,
+    "csp_XPathMacFilter": 114,
+    "csp_BiliGuard": 97,
+    "csp_AppYs": 77,
+    "csp_XPathFilter": 74,
+    "csp_XYQBiu": 70,
+    "csp_Wobg": 67,
+    "csp_ColaCat": 67
+   },
+   "sample": [
+    {
+     "cfg": "lib/franksun1211__TVBOX/Yoursmile-f58c28be-1.json",
+     "name": "✨爱你影视✨",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/Yoursmile-f58c28be-1.json",
+     "name": "✨影视大全✨",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/avatar6ae40899-d083-45dd-307bc686-1.json",
+     "name": "✨爱你影视✨",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/avatar6ae40899-d083-45dd-307bc686-1.json",
+     "name": "✨影视大全✨",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/spider-e104bbae-1.json",
+     "name": "✨爱你影视✨",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/XC0913-1e20391d-1.json",
+     "name": "9️⃣9E03",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/custom_spider-T3-40dd5968-1.json",
+     "name": "9E03",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "独优影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "未来影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
+     "name": "绿色影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-78ccc06c-1.json",
+     "name": "🥒风车动漫(XB)",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-78ccc06c-1.json",
+     "name": "💿特狗影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-78ccc06c-1.json",
+     "name": "💿干饭影视",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-78ccc06c-1.json",
+     "name": "💿去看动漫",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TVBOX/1-78ccc06c-1.json",
+     "name": "💿风车动漫",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    }
+   ]
+  }
+ }
+}

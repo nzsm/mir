@@ -356,7 +356,28 @@ def main():
     for k, v in stat.most_common():
         print(f"  {k:12s} {v}")
     print("修复文件", len(out_files), "份 → fixed_health/")
-    print("status.json →", os.path.relpath(os.path.join(ROOT, "dist", "status.json"), ROOT))
+    # 摘要版：只列异常站点，手机上看不卡
+    brief = {"generated_at": summary["generated_at"], "counts": summary["counts"],
+             "configs": summary["configs"], "sites": summary["sites"],
+             "fixed_files": summary["fixed_files"], "groups": {}}
+    for tag in ("no-class", "no-rule", "no-target", "needs-ext", "unknown"):
+        g = {}
+        for k, v in status.items():
+            if tag in v["status"]:
+                g.setdefault(v["api"] or "(空)", []).append(
+                    {"cfg": v["cfg"], "name": v["name"],
+                     **({"fix": v["fix"]} if v.get("fix") else {}),
+                     **({"why": v.get("why") or v.get("why2") or v.get("why3")}
+                        if (v.get("why") or v.get("why2") or v.get("why3")) else {})})
+        brief["groups"][tag] = {
+            "total": sum(len(x) for x in g.values()),
+            "by_api": {a: len(x) for a, x in sorted(g.items(), key=lambda t: -len(t[1]))[:15]},
+            "sample": [x for a, x in sorted(g.items(), key=lambda t: -len(t[1]))[:3] for x in x[:5]],
+        }
+    json.dump(brief, open(os.path.join(ROOT, "dist", "status_summary.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print("status.json →", os.path.relpath(os.path.join(ROOT, "dist", "status.json"), ROOT),
+          "/ 摘要 status_summary.json")
 
 
 if __name__ == "__main__":
