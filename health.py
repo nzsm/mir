@@ -188,7 +188,13 @@ def main():
                     break
 
         jar = local_path_of(spider)
-        classes = engines.get(os.path.relpath(jar, ROOT), set()) if jar else set()
+        if jar:
+            k = os.path.relpath(jar, ROOT)
+            if k not in engines:                 # 非 .jar 后缀的引擎包（.txt/.jpg/.png）现场解析
+                engines[k] = jar_classes(jar)
+            classes = engines[k]
+        else:
+            classes = set()
 
         for s in sites:
             key = s.get("key") or s.get("name") or "?"

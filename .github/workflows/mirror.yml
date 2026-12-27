@@ -61,9 +61,13 @@ jobs:
             exit 0
           fi
           git commit -m "chore: 同步上游配置 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          # 有人同时推了东西：生成物（dist/fixed_health/lib/mirror）以本次结果为准，
+          # 用 -X theirs 自动解冲突，避免 status.json 这类生成文件把整轮同步卡死
           for i in 1 2 3; do
             if git push; then exit 0; fi
-            git pull --rebase --autostash || true
+            git rebase --abort 2>/dev/null || true
+            git fetch origin || true
+            git rebase -X theirs origin/main || { git rebase --abort 2>/dev/null || true; }
             sleep $((i * 5))
           done
           echo "push 失败" >&2
