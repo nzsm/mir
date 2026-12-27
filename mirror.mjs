@@ -621,7 +621,18 @@ async function main() {
     return writeIfChanged(p, probe.split(GEN_TOKEN).join(now));
   }
 
-  const indexPayload = { generated: "", max_bytes: maxBytes, stats, items };
+  // 索引里只放"稳定"的统计：本轮下载了几个、取不到几个这种每轮都变的数字不写进去，
+  // 否则索引会因为一个数字翻来覆去地被重写、又变成每轮一个提交
+  const stableStats = {
+    repos: stats.repos,
+    files: stats.files,
+    oversize: stats.oversize,
+    deleted: stats.deleted,
+    deps: stats.deps,
+    depsOk: stats.depsOk,
+    fixed: stats.fixed,
+  };
+  const indexPayload = { generated: "", max_bytes: maxBytes, stats: stableStats, items };
   const wroteIndex = await stableJson(indexPath, indexPayload);
 
   const wroteDeps = await stableJson(depsPath, {
