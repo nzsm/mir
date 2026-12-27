@@ -321,6 +321,14 @@ async function main() {
   items.sort((a, b) => (a.repo + a.path).localeCompare(b.repo + b.path, "zh"));
   stats.files = items.length;
 
+  // 没有任何实质变化时，不重写索引/地址列表——否则每 6 小时提交一次 5MB 索引，仓很快就膨胀
+  const changed = stats.downloaded > 0 || stats.deleted > 0 || stats.masked > 0 ||
+    items.some((it) => !prevMap.has(it.key));
+  if (!changed && existsSync(indexPath)) {
+    console.log("上游没有新变化，索引与地址列表保持原样，不提交。");
+    return;
+  }
+
   const indexPayload = {
     generated: now,
     max_bytes: maxBytes,
