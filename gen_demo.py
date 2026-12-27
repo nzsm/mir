@@ -10,6 +10,7 @@ SPIDER = f"{BASE}/mirror/asdjkl66__TVbox/TV/jar/XBPQ.jar;md5;4145467d49e0437dc43
 
 DEMOS = [
     {"file": "zxzjhd.json", "key": "zxzjhd", "name": "在线之家", "rule_url": f"{BASE}/rules/zxzjhd.json"},
+    {"file": "au325.json", "key": "au325", "name": "奥特影视", "rule_url": f"{BASE}/rules/au325.json"},
 ]
 
 
