@@ -212,7 +212,9 @@ def main():
                     row["why"] = f"jar 内无 {api[4:]}"
                     alt = prefer.get(api)
                     if alt:
-                        fixes[rel]["sites"][key] = {"api": api, "spider_to": RAW + alt}
+                        url = RAW + (alt.replace("jar/xbpq.jar", "jar/xbpq.txt")
+                                       .replace("jar/mq.jar", "jar/mq.txt"))
+                        fixes[rel]["sites"][key] = {"api": api, "spider_to": url}
                         row["fix"] = f"该站单独改指 {alt}（不动同配置其他站）"
                 else:
                     verdicts.append("ok")

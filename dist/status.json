@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-27T14:20:36Z",
+ "generated_at": "2026-12-27T14:22:18Z",
  "configs": 211,
  "sites": 28179,
  "engines": 405,
  "counts": {
-  "no-class": 868,
-  "ok": 18716,
+  "no-class": 873,
+  "ok": 18713,
   "needs-ext": 2302,
   "no-rule": 1282,
   "unknown": 8593,
-  "no-target": 44
+  "no-target": 46
  },
  "fixed_files": 17,
  "sites_detail": {
@@ -22739,8 +22739,10 @@
    "api": "csp_XBiubiu",
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
-    "unknown"
-   ]
+    "unknown",
+    "no-target"
+   ],
+   "why3": "目标 www.555dy.fun 不可达"
   },
   "lib/franksun1211__TXT/0526B-683bc6be-1.json::csp_biubiu_lezhu": {
    "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
@@ -23005,8 +23007,10 @@
    "api": "csp_XBiubiu",
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
-    "unknown"
-   ]
+    "unknown",
+    "no-target"
+   ],
+   "why3": "目标 www.555dy.fun 不可达"
   },
   "lib/franksun1211__TXT/0608-ac082ccc-1.json::v2_团夕": {
    "cfg": "lib/franksun1211__TXT/0608-ac082ccc-1.json",
@@ -242418,7 +242422,9 @@
    "cfg": "dist/gwr.json",
    "name": "在线之家",
    "api": "csp_XBPQ",
+   "why": "引擎包内无该类且无可用替代",
    "status": [
+    "no-class",
     "no-target"
    ],
    "why3": "目标 www.zxzj.run 不可达"
@@ -242427,23 +242433,27 @@
    "cfg": "dist/gwr.json",
    "name": "奥特影视",
    "api": "csp_XBPQ",
+   "why": "引擎包内无该类且无可用替代",
    "status": [
-    "ok"
+    "no-class"
    ]
   },
   "dist/mqtv.json::mqtv": {
    "cfg": "dist/mqtv.json",
    "name": "麻雀",
    "api": "csp_Mqtv",
+   "why": "引擎包内无该类且无可用替代",
    "status": [
-    "ok"
+    "no-class"
    ]
   },
   "dist/zxzjhd.json::zxzjhd": {
    "cfg": "dist/zxzjhd.json",
    "name": "在线之家",
    "api": "csp_XBPQ",
+   "why": "引擎包内无该类且无可用替代",
    "status": [
+    "no-class",
     "no-target"
    ],
    "why3": "目标 www.zxzj.run 不可达"
@@ -242452,8 +242462,9 @@
    "cfg": "dist/au325.json",
    "name": "奥特影视",
    "api": "csp_XBPQ",
+   "why": "引擎包内无该类且无可用替代",
    "status": [
-    "ok"
+    "no-class"
    ]
   }
  }

@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-27T14:20:36Z",
+ "generated_at": "2026-12-27T14:22:18Z",
  "counts": {
-  "no-class": 868,
-  "ok": 18716,
+  "no-class": 873,
+  "ok": 18713,
   "needs-ext": 2302,
   "no-rule": 1282,
   "unknown": 8593,
-  "no-target": 44
+  "no-target": 46
  },
  "configs": 211,
  "sites": 28179,
  "fixed_files": 17,
  "groups": {
   "no-class": {
-   "total": 868,
+   "total": 873,
    "by_api": {
-    "csp_XBPQ": 288,
+    "csp_XBPQ": 292,
     "csp_XYQHiker": 15,
     "csp_HBPQ": 14,
     "csp_Config": 10,
@@ -217,9 +217,9 @@
    ]
   },
   "no-target": {
-   "total": 44,
+   "total": 46,
    "by_api": {
-    "csp_XBiubiu": 41,
+    "csp_XBiubiu": 43,
     "csp_XBPQ": 2,
     "csp_XPathMacFilter": 1
    },
@@ -252,12 +252,12 @@
     {
      "cfg": "dist/gwr.json",
      "name": "在线之家",
-     "why": "目标 www.zxzj.run 不可达"
+     "why": "引擎包内无该类且无可用替代"
     },
     {
      "cfg": "dist/zxzjhd.json",
      "name": "在线之家",
-     "why": "目标 www.zxzj.run 不可达"
+     "why": "引擎包内无该类且无可用替代"
     },
     {
      "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
