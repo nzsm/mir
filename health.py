@@ -158,6 +158,12 @@ def main():
         prefer[api] = cands[0][0] if cands else None
         print(f"  {api:14s} 可用引擎 {len(cands):3d} 个 → 首选 {prefer[api]}")
 
+    # 每轮重来：清掉上一轮的修复版，避免上游已变、修复版还停在上次
+    import shutil as _sh
+    _fh = os.path.join(ROOT, "fixed_health")
+    if os.path.isdir(_fh):
+        _sh.rmtree(_fh)
+
     cfgs = sorted(glob.glob(os.path.join(ROOT, "lib", "*", "*.json")))
     cfgs += [os.path.join(ROOT, "dist", n) for n in
              ("gwr.json", "mqtv.json", "zxzjhd.json", "au325.json")
@@ -343,8 +349,7 @@ def main():
         os.makedirs(dst_dir, exist_ok=True)
         for f in glob.glob(os.path.join(src_dir, "*.json")):
             dst = os.path.join(dst_dir, os.path.basename(f))
-            if not os.path.isfile(dst):
-                shutil.copy2(f, dst)
+            shutil.copy2(f, dst)          # 无条件覆盖：以本轮 lib 为准
     print(f"整仓带过去 {len(touched)} 个仓 → fixed_health/")
 
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
