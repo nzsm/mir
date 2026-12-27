@@ -1,0 +1,54 @@
+{
+ "note": "加固站旧域名 → 新域名跟随表；新旧都实测过（本机国内出口 + GitHub Actions 美国出口）。",
+ "checked": "2026-12-27",
+ "items": {
+  "www.xb6v.com": {
+   "new": "",
+   "状态": "首页200，接口路径404（站活，接口无）"
+  },
+  "fishapi.wya6.com": {
+   "new": "",
+   "状态": "DNS 无解析（域名死）"
+  },
+  "yunpan6.com": {
+   "new": "",
+   "状态": "503，两边都不通"
+  },
+  "ysso.cc": {
+   "new": "laileme.xzys.fun",
+   "状态": "302 跳新域名，新域名首页200，无JSON接口"
+  },
+  "www.czzymovie.com": {
+   "new": "www.4kcz.com",
+   "状态": "301 跳新域名，新域名403(Cloudflare)"
+  },
+  "www.tjrongze.com": {
+   "new": "",
+   "状态": "http 302 到 221.130.39.3，HTTPS 断连"
+  },
+  "www.mqtv.cc": {
+   "new": "www.mqtv.one",
+   "状态": "301 跳新域名，新域名200但为4.6KB空壳"
+  },
+  "app.365ting.com": {
+   "new": "",
+   "状态": "500，站自身故障"
+  },
+  "m.ting15.com": {
+   "new": "",
+   "状态": "首页200，Actions侧断连（不稳）"
+  },
+  "auete.com": {
+   "new": "au325.com",
+   "状态": "301 跳新域名，新域名200，自建模板无采集接口"
+  },
+  "www.wwgz.cn": {
+   "new": "",
+   "状态": "DNS 无解析（域名死）"
+  },
+  "www.subaibai.com": {
+   "new": "",
+   "状态": "503，两边都不通"
+  }
+ }
+}
