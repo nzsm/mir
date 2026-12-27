@@ -8,6 +8,8 @@ on:
     paths:
       - "upstream.json"
       - "mirror.mjs"
+      - "merge.py"
+      - "gen_engine_map.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -37,6 +39,9 @@ jobs:
 
       - name: 合成多层库
         run: python3 merge.py
+
+      - name: 生成引擎对照表（站点类 → 本地包）
+        run: python3 gen_engine_map.py
 
       - name: 提交变化
         run: |
