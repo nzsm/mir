@@ -83,6 +83,28 @@ async function fetchBlob(repo, sha) {
   return null;
 }
 
+/**
+ * 脱敏：上游配置里偶尔夹带别人的 Token/密钥，直接搬到公开仓会被 GitHub 密钥扫描拦死。
+ * 只把"令牌本身"替换成占位符，文件其余内容一个字节都不动。
+ */
+const SECRET_PATTERNS = [
+  /\bgh[pousr]_[A-Za-z0-9]{30,}\b/g,          // GitHub 各类 token
+  /\bgithub_pat_[A-Za-z0-9_]{20,}\b/g,        // GitHub 细粒度 token
+  /\bAKIA[0-9A-Z]{16}\b/g,                    // AWS
+  /\bsk-[A-Za-z0-9]{32,}\b/g,                 // OpenAI 风格
+];
+const SECRET_MASK = "***已脱敏***";
+
+/** 返回 {buf, hit}：hit=true 表示这个文件里有令牌被屏蔽过 */
+function sanitize(buf) {
+  if (!buf || buf.length > 4 * 1024 * 1024) return { buf, hit: false };
+  let t = buf.toString("utf8");
+  const before = t;
+  for (const re of SECRET_PATTERNS) t = t.replace(re, SECRET_MASK);
+  if (t === before) return { buf, hit: false };
+  return { buf: Buffer.from(t, "utf8"), hit: true };
+}
+
 /** 读文件前 64KB，用来判断这份配置是什么类型（只看结构，不判断好坏） */
 function sniffKind(file) {
   try {
@@ -155,7 +177,7 @@ async function main() {
 
   const now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   const items = [];
-  const stats = { repos: repos.length, files: 0, downloaded: 0, unchanged: 0, oversize: 0, failed: 0, deleted: 0 };
+  const stats = { repos: repos.length, files: 0, downloaded: 0, unchanged: 0, oversize: 0, failed: 0, deleted: 0, masked: 0 };
 
   console.log("开始同步 " + repos.length + " 个上游仓，单文件上限 " + Math.round(maxBytes / 1024) + "KB");
 
@@ -263,6 +285,9 @@ async function main() {
         return;
       }
 
+      const clean = sanitize(buf);
+      if (clean.hit) { stats.masked++; console.log("  ⚠ 脱敏：" + b.path); }
+      buf = clean.buf;
       await mkdir(path.dirname(localFile), { recursive: true });
       await writeFile(localFile, buf);
       stats.downloaded++;
@@ -326,7 +351,7 @@ async function main() {
 
   console.log("完成：登记 " + items.length + " 个文件；新下载 " + stats.downloaded +
     "，未变 " + stats.unchanged + "，超大只登记 " + stats.oversize +
-    "，取不到 " + stats.failed + "，删除项 " + stats.deleted);
+    "，取不到 " + stats.failed + "，删除项 " + stats.deleted + "，脱敏 " + stats.masked);
   console.log("地址列表：" + urls.length + " 条 → " + CONFIG.OUT_DIR + "/urls.json");
 }
 
