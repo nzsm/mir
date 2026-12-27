@@ -33,6 +33,11 @@ const CONFIG = {
   CONCURRENCY: 6,                 // 下载并发
   API: "https://api.github.com",
   RAW: "https://raw.githubusercontent.com",
+  // 依赖文件（配置里 spider/ext/jar/js 引用的规则与引擎）单独一套上限：
+  // 配置本体是文本，规则/引擎是"配置能不能跑"的前提，所以上限放宽一点
+  DEP_MAX_CODE: 300 * 1024,       // .js/.json/.py 这类规则单文件上限 300KB
+  DEP_MAX_JAR: 8 * 1024 * 1024,   // 引擎 jar 单文件上限 8MB
+  FIXED_DIR: "fixed",             // 修正版配置（相对路径已换成绝对地址）落地目录
 };
 
 const TOKEN = process.env.MIR_TOKEN || process.env.GITHUB_TOKEN || "";
@@ -179,6 +184,10 @@ async function main() {
   const items = [];
   const stats = { repos: repos.length, files: 0, downloaded: 0, unchanged: 0, oversize: 0, failed: 0, deleted: 0, masked: 0 };
 
+  // 阶段二要用：每个仓这轮的完整文件树、默认分支、仓库级原始地址
+  const repoTrees = new Map();   // repo -> Map(path -> {sha,size})
+  const repoBranch = new Map();  // repo -> branch
+
   console.log("开始同步 " + repos.length + " 个上游仓，单文件上限 " + Math.round(maxBytes / 1024) + "KB");
 
   for (const entry of repos) {
@@ -212,6 +221,10 @@ async function main() {
 
     const blobs = tree.tree.filter((x) => x.type === "blob" && EXT_OK.test(x.path));
     const seen = new Set();
+
+    // 记下整棵树（含 js/jar/py），阶段二要用它判断"被引用的文件是否存在、多大、sha 是什么"
+    repoBranch.set(repo, branch);
+    repoTrees.set(repo, new Map(tree.tree.filter((x) => x.type === "blob").map((x) => [x.path, { sha: x.sha, size: x.size || 0 }])));
 
     // 先决定哪些要下载：新文件、sha 变了、或者本地文件丢了
     const toFetch = [];
@@ -318,16 +331,234 @@ async function main() {
     console.log("  ✓ " + repo + " → 登记 " + mine.length + " 个文件");
   }
 
+  /* ---------- 阶段二：把配置里引用的规则/引擎文件也搬下来 ---------- */
+  /*
+   * 为什么必须做：上游配置里大量写成 "spider":"./pg.jar"、"ext":"./js/xxx.js" 这种相对路径。
+   * 配置搬到本仓以后，相对路径是按"配置文件所在目录"找的，本仓同目录没有那个 jar/js → 404 → 整站不可用。
+   * 所以把这些被引用的文件按需搬下来（只搬被引用的，不搬全部 8387 个 js / 964 个 jar），
+   * 再把配置里的相对路径改成本仓绝对地址（阶段三），配置才是"搬过来就能跑"的。
+   */
+
+  const FIELD_RE = /"(spider|ext|jar|js)"\s*:\s*"([^"]{1,400})"/gi;
+
+  /** 拆出"路径部分"和"后面的参数"："./js/a.js;md5;xxx" → ["./js/a.js", ";md5;xxx"]；drpy 的 $$$ 参数同理 */
+  function splitRef(v) {
+    const si = v.indexOf(";");
+    const di = v.indexOf("$$$");
+    let cut = -1;
+    if (si >= 0) cut = si;
+    if (di >= 0 && (cut < 0 || di < cut)) cut = di;
+    return cut < 0 ? [v, ""] : [v.slice(0, cut), v.slice(cut)];
+  }
+
+  /** 相对路径按配置文件所在目录解析成仓内路径；不是文件引用就返回 null */
+  function resolveRef(cfgPath, head) {
+    const h = (head || "").trim();
+    if (!h || h.includes("://") || h.includes("?")) return null;
+    if (!/\.(js|jar|py|json)$/i.test(h)) return null;
+    const dir = path.posix.dirname(cfgPath);
+    const joined = path.posix.normalize(path.posix.join(dir === "." ? "" : dir, h));
+    return joined.replace(/^\/+/, "");
+  }
+
+  const depNeeded = new Map();  // "repo\u0000path" -> {repo,path,size,sha,usedBy}
+  const cfgRefMap = new Map();  // 配置 key -> 该配置里的引用列表
+
+  for (const it of items) {
+    if (it.role === "dep") continue;
+    if (it.status !== "active") continue;
+    if (it.kind !== "main" && it.kind !== "list") continue;
+    const dirName = it.repo.replace("/", "__");
+    const fp = path.join(mirrorRoot, dirName, it.path);
+    if (!existsSync(fp)) continue;
+    let text = "";
+    try { text = await readFile(fp, "utf8"); } catch (_) { continue; }
+    if (!/"(spider|ext|jar|js)"\s*:/i.test(text)) continue;
+
+    const refs = [];
+    for (const m of text.matchAll(FIELD_RE)) {
+      const field = m[1].toLowerCase();
+      const value = m[2];
+      const [head, tail] = splitRef(value);
+      const tgt = resolveRef(it.path, head);
+      if (!tgt) continue;
+      const tree = repoTrees.get(it.repo);
+      const t = tree && tree.get(tgt);
+      if (!t) continue; // 仓里根本没这个文件 → 不是本地文件引用，原样不动
+      const depKey = it.repo + "\u0000" + tgt;
+      const limit = /\.jar$/i.test(tgt) ? CONFIG.DEP_MAX_JAR : CONFIG.DEP_MAX_CODE;
+      const localizable = t.size > 0 && t.size <= limit;
+      refs.push({ field, value, head, tail, tgt, depKey, localizable, size: t.size });
+      if (localizable) {
+        const d = depNeeded.get(depKey) || { repo: it.repo, path: tgt, size: t.size, sha: t.sha, usedBy: new Set() };
+        d.usedBy.add(it.key);
+        depNeeded.set(depKey, d);
+      }
+    }
+    if (refs.length) cfgRefMap.set(it.key, refs);
+  }
+
+  // 上一轮的依赖清单，用来做增量（sha 没变、本地文件在 → 不重下）
+  const depsPath = path.join(outDir, "deps.json");
+  let prevDeps = { items: [] };
+  if (existsSync(depsPath)) {
+    try { prevDeps = JSON.parse(await readFile(depsPath, "utf8")) || { items: [] }; } catch (_) { prevDeps = { items: [] }; }
+  }
+  const prevDepMap = new Map((prevDeps.items || []).map((d) => [d.key, d]));
+
+  const depItems = [];
+  const depFetch = [];
+  for (const [depKey, d] of depNeeded) {
+    const dirName = d.repo.replace("/", "__");
+    const localFile = path.join(mirrorRoot, dirName, d.path);
+    const old = prevDepMap.get(depKey);
+    if (old && old.sha === d.sha && existsSync(localFile)) {
+      depItems.push({ ...old, usedBy: d.usedBy.size, lastSeen: now });
+      continue;
+    }
+    depFetch.push(d);
+  }
+
+  const depStats = { needed: depNeeded.size, downloaded: 0, unchanged: depItems.length, failed: 0, skipped: 0, masked: 0 };
+  const depOk = new Set(depItems.map((d) => d.key));
+
+  if (depFetch.length) console.log("依赖文件：需要下载 " + depFetch.length + " 个（规则/引擎）");
+
+  // 某个仓要取的依赖超过阈值 → 克隆一次再复制，比几千次 API 请求省配额也快
+  const depClones = new Map(); // repo -> cloneDir
+  const depGroup = new Map();
+  for (const d of depFetch) {
+    if (!depGroup.has(d.repo)) depGroup.set(d.repo, []);
+    depGroup.get(d.repo).push(d);
+  }
+  for (const [repo, ds] of depGroup) {
+    if (ds.length <= CONFIG.CLONE_THRESHOLD) continue;
+    const dirName = repo.replace("/", "__");
+    const cloneDir = path.join("/tmp", "depclone-" + dirName);
+    try {
+      await rm(cloneDir, { recursive: true, force: true });
+      execFileSync("git", ["clone", "--depth", "1", "--branch", repoBranch.get(repo) || "main", "--single-branch",
+        `https://github.com/${repo}.git`, cloneDir], { stdio: "ignore", timeout: 20 * 60 * 1000 });
+      depClones.set(repo, cloneDir);
+      console.log("  ⇣ " + repo + " 克隆完成，待取依赖 " + ds.length + " 个");
+    } catch (e) {
+      console.log("  ! " + repo + " 克隆失败，改为逐个下载：" + String(e.message || e).slice(0, 80));
+    }
+  }
+
+  await pool(depFetch, CONFIG.CONCURRENCY, async (d) => {
+    const dirName = d.repo.replace("/", "__");
+    const localFile = path.join(mirrorRoot, dirName, d.path);
+    let buf = null;
+    const cloneDir = depClones.get(d.repo);
+    if (cloneDir) {
+      const srcFile = path.join(cloneDir, d.path);
+      if (existsSync(srcFile)) { try { buf = await readFile(srcFile); } catch (_) { buf = null; } }
+    }
+    if (!buf) buf = await fetchBlob(d.repo, d.sha);
+    if (!buf) {
+      depStats.failed++;
+      // 取不到就沿用上次内容（如果有），没有就让配置指向上游原文
+      if (existsSync(localFile)) {
+        depOk.add(d.repo + "\u0000" + d.path); // 本地有旧版本 → 仍然算可用，配置继续指本仓
+        depItems.push({
+          key: d.repo + "\u0000" + d.path, repo: d.repo, path: d.path, size: d.size, sha: "",
+          usedBy: d.usedBy.size, status: "failed", note: "本轮未取到，沿用上次内容", lastSeen: now,
+        });
+      }
+      return;
+    }
+    const clean = sanitize(buf);
+    if (clean.hit) { depStats.masked++; console.log("  ⚠ 脱敏(规则)：" + d.path); }
+    buf = clean.buf;
+    await mkdir(path.dirname(localFile), { recursive: true });
+    await writeFile(localFile, buf);
+    depStats.downloaded++;
+    const depKey = d.repo + "\u0000" + d.path;
+    depOk.add(depKey);
+    depItems.push({
+      key: depKey, repo: d.repo, path: d.path, size: buf.length, sha: d.sha,
+      usedBy: d.usedBy.size, status: "active", lastSeen: now,
+    });
+  });
+
+  for (const dir of depClones.values()) await rm(dir, { recursive: true, force: true });
+
+  // 依赖也进索引（role=dep，不参与地址列表），这样"仓里到底有什么"一目了然
+  for (const d of depItems) {
+    const dirName = d.repo.replace("/", "__");
+    if (items.some((x) => x.key === d.repo + "/" + d.path && x.role !== "dep")) continue; // 同一份文件已作为配置登记
+    items.push({
+      key: d.repo + "/" + d.path, repo: d.repo, path: d.path, role: "dep",
+      url: `https://raw.githubusercontent.com/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${dirName}/${encodeURI(d.path)}`,
+      name: shortRepo(d.repo) + " · " + baseName(d.path) + "（规则/引擎）",
+      size: d.size, sha: d.sha, kind: "dep", status: d.status === "failed" ? "failed" : "active",
+      local: true, usedBy: d.usedBy, lastSeen: d.lastSeen,
+      upstream: `https://github.com/${d.repo}/blob/${repoBranch.get(d.repo) || "main"}/${d.path}`,
+    });
+  }
+
+  /* ---------- 阶段三：生成修正版配置（相对路径 → 本仓绝对地址） ---------- */
+
+  const fixedRoot = path.join(root, CONFIG.FIXED_DIR);
+  await mkdir(fixedRoot, { recursive: true });
+  const fixedMap = new Map();  // 配置 key -> fixed 地址
+  let fixedNew = 0;
+
+  for (const [cfgKey, refs] of cfgRefMap) {
+    const cfg = items.find((x) => x.key === cfgKey && x.role !== "dep");
+    if (!cfg) continue;
+    const dirName = cfg.repo.replace("/", "__");
+    const src = path.join(mirrorRoot, dirName, cfg.path);
+    let text = "";
+    try { text = await readFile(src, "utf8"); } catch (_) { continue; }
+
+    let hits = 0;
+    const out = text.replace(FIELD_RE, (whole, field, value) => {
+      const [head, tail] = splitRef(value);
+      const tgt = resolveRef(cfg.path, head);
+      if (!tgt) return whole;
+      const ref = refs.find((r) => r.tgt === tgt);
+      if (!ref) return whole;
+      const depKey = cfg.repo + "\u0000" + tgt;
+      let abs;
+      if (ref.localizable && depOk.has(depKey)) {
+        // 指本仓：上游删了、改了，这里照样能用
+        abs = `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${dirName}/${encodeURI(tgt)}`;
+      } else {
+        // 太大 / 取不到 → 指上游原文，至少现在能跑
+        abs = `${CONFIG.RAW}/${cfg.repo}/${repoBranch.get(cfg.repo) || "main"}/${encodeURI(tgt)}`;
+      }
+      hits++;
+      return `"${field}":"${abs}${tail}"`;
+    });
+
+    if (!hits) continue;
+    const dest = path.join(fixedRoot, dirName, cfg.path);
+    await mkdir(path.dirname(dest), { recursive: true });
+    let same = false;
+    if (existsSync(dest)) {
+      try { same = (await readFile(dest, "utf8")) === out; } catch (_) { same = false; }
+    }
+    if (!same) { await writeFile(dest, out, "utf8"); fixedNew++; }
+    fixedMap.set(cfgKey, `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.FIXED_DIR}/${dirName}/${encodeURI(cfg.path)}`);
+  }
+
   /* ---------- 生成索引与地址列表 ---------- */
 
   items.sort((a, b) => (a.repo + a.path).localeCompare(b.repo + b.path, "zh"));
   stats.files = items.length;
+  stats.deps = depStats.needed;
+  stats.depsOk = depOk.size;
+  stats.fixed = fixedMap.size;
 
   // 没有任何实质变化时，不重写索引/地址列表——否则每 6 小时提交一次 5MB 索引，仓很快就膨胀
   const changed = stats.downloaded > 0 || stats.deleted > 0 || stats.masked > 0 ||
+    depStats.downloaded > 0 || fixedNew > 0 ||
     items.some((it) => !prevMap.has(it.key));
   if (!changed && existsSync(indexPath)) {
     console.log("上游没有新变化，索引与地址列表保持原样，不提交。");
+    console.log("（依赖 " + depStats.needed + " 个已就位，修正版配置 " + fixedMap.size + " 份）");
     return;
   }
 
@@ -339,22 +570,36 @@ async function main() {
   };
   await writeFile(path.join(outDir, "index.json"), JSON.stringify(indexPayload, null, 1) + "\n", "utf8");
 
-  // 能当线路用的：整份配置(main) / 地址列表(list) / m3u 直播(playlist)
+  await writeFile(depsPath, JSON.stringify({
+    generated: now,
+    limits: { code: CONFIG.DEP_MAX_CODE, jar: CONFIG.DEP_MAX_JAR },
+    stats: depStats,
+    items: depItems.sort((a, b) => (a.key < b.key ? -1 : 1)),
+  }, null, 1) + "\n", "utf8");
+
+  // 能当线路用的：整份配置(main) / 地址列表(list) / m3u 直播(playlist)；规则/引擎不算线路
   const usable = items.filter((it) =>
+    it.role !== "dep" &&
     (it.status === "active" || it.status === "deleted") &&
     (it.kind === "main" || it.kind === "list" || it.kind === "playlist")
   );
 
-  const urls = usable.map((it) => ({
-    name: it.name + (it.status === "deleted" ? "（删除项）" : ""),
-    url: it.url,
-  }));
+  // 有修正版的就用修正版（相对路径已绝对化，填进播放器直接能跑），没有的用原文
+  const urls = usable.map((it) => {
+    const f = fixedMap.get(it.key);
+    return {
+      name: it.name + (it.status === "deleted" ? "（删除项）" : ""),
+      url: f || it.url,
+      ...(f ? { raw_url: it.url } : {}),
+    };
+  });
 
   await writeFile(path.join(outDir, "urls.json"), JSON.stringify({ urls, failed: [] }, null, 2) + "\n", "utf8");
   await writeFile(path.join(outDir, "urls.txt"), urls.map((x) => x.url).join("\n") + "\n", "utf8");
 
-  const deleted = items.filter((it) => it.status === "deleted").map((it) => ({
-    name: it.name + "（删除项）", repo: it.repo, path: it.path, url: it.url,
+  const deleted = items.filter((it) => it.status === "deleted" && it.role !== "dep").map((it) => ({
+    name: it.name + "（删除项）", repo: it.repo, path: it.path,
+    url: fixedMap.get(it.key) || it.url,
     lastSeen: it.lastSeen, note: it.note || "",
   }));
   await writeFile(path.join(outDir, "deleted.json"), JSON.stringify({ count: deleted.length, items: deleted }, null, 2) + "\n", "utf8");
@@ -362,6 +607,9 @@ async function main() {
   console.log("完成：登记 " + items.length + " 个文件；新下载 " + stats.downloaded +
     "，未变 " + stats.unchanged + "，超大只登记 " + stats.oversize +
     "，取不到 " + stats.failed + "，删除项 " + stats.deleted + "，脱敏 " + stats.masked);
+  console.log("依赖：需要 " + depStats.needed + " 个，就位 " + depOk.size +
+    "，本轮下载 " + depStats.downloaded + "，失败 " + depStats.failed);
+  console.log("修正版配置：" + fixedMap.size + " 份，本轮新写 " + fixedNew + " → " + CONFIG.FIXED_DIR + "/");
   console.log("地址列表：" + urls.length + " 条 → " + CONFIG.OUT_DIR + "/urls.json");
 }
 
