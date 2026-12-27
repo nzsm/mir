@@ -196,12 +196,19 @@ def main():
         })
         multi_full.extend({"name": f"{short} · {r['name']}", "url": r["url"], "repo": repo} for r in rows)
 
+    # 自己重写的独立站（不在上游镜像里），作为两个仓挂到总库最前面
+    extra_barns = [
+        {"name": "加固重写（2 站）", "url": f"{BASE}/dist/gwr.json"},
+        {"name": "麻雀（1 站）", "url": f"{BASE}/dist/mqtv.json"},
+    ]
+    multi_urls = extra_barns + [{"name": m["name"], "url": m["url"]} for m in multi]
+
     with open(os.path.join(OUT, "multi.json"), "w", encoding="utf-8") as f:
-        json.dump({"urls": [{"name": m["name"], "url": m["url"]} for m in multi]}, f, ensure_ascii=False, indent=1)
+        json.dump({"urls": multi_urls}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "multi_full.json"), "w", encoding="utf-8") as f:
         json.dump({"urls": [{"name": m["name"], "url": m["url"]} for m in multi_full]}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "multi.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(m["url"] for m in multi) + "\n")
+        f.write("\n".join(x["url"] for x in multi_urls) + "\n")
     with open(os.path.join(OUT, "multi_stat.json"), "w", encoding="utf-8") as f:
         json.dump({"barns": len(multi), "configs": total_files, "sites": total_sites,
                    "parsed": parsed, "unparsable": failed, "dropped_nospider": skipped_nospider,
