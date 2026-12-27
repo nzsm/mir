@@ -21,6 +21,7 @@ import { mkdir, writeFile, readFile, rm, readdir, stat } from "node:fs/promises"
 import { existsSync } from "node:fs";
 import { openSync, readSync, closeSync } from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 
 /* ============================== 配置 ============================== */
@@ -507,6 +508,40 @@ async function main() {
   await mkdir(fixedRoot, { recursive: true });
   const fixedMap = new Map();  // 配置 key -> fixed 地址
   let fixedNew = 0;
+  let md5Fixed = 0;
+
+  /*
+   * 修正版还顺手干一件"能用"关键的事：把 spider/ext 后面的 ;md5;<hash> 换成本仓落地文件的真实 md5。
+   * 原因（实测）：上游配置里的 md5 常常是旧引擎的，上游自己给的 jar 都对不上，
+   * 播放器严格校验 md5 → 引擎不加载 → 整份配置里 jar 类站点全废。
+   * 上游自己用也废，不是搬坏的；把 md5 换成落地文件的真实值，校验必然通过，站才是活的。
+   * 只改 md5 这 32 位，jar/js 内容一个字节不动。
+   */
+  const md5Cache = new Map(); // depKey -> md5
+  async function md5Of(repo, relPath) {
+    const depKey = repo + "\u0000" + relPath;
+    if (md5Cache.has(depKey)) return md5Cache.get(depKey);
+    let v = "";
+    try {
+      const buf = await readFile(path.join(mirrorRoot, repo.replace("/", "__"), relPath));
+      v = createHash("md5").update(buf).digest("hex");
+    } catch (_) { v = ""; }
+    md5Cache.set(depKey, v);
+    return v;
+  }
+
+  // 先扫一遍哪些引用带 md5，把真实 md5 预先算好（replace 回调里不能 await）
+  for (const [cfgKey, refs] of cfgRefMap) {
+    const cfg = items.find((x) => x.key === cfgKey && x.role !== "dep");
+    if (!cfg) continue;
+    for (const r of refs) {
+      r.repo = cfg.repo;
+      if (!/;md5;[0-9a-fA-F]{32}/i.test(r.tail)) continue;
+      if (!r.localizable) continue;
+      if (!depOk.has(cfg.repo + "\u0000" + r.tgt)) continue;
+      await md5Of(cfg.repo, r.tgt);
+    }
+  }
 
   for (const [cfgKey, refs] of cfgRefMap) {
     const cfg = items.find((x) => x.key === cfgKey && x.role !== "dep");
@@ -532,8 +567,16 @@ async function main() {
         // 太大 / 取不到 → 指上游原文，至少现在能跑
         abs = `${CONFIG.RAW}/${cfg.repo}/${repoBranch.get(cfg.repo) || "main"}/${encodeURI(tgt)}`;
       }
+      // ;md5; 换成本仓文件的真实值；本仓没有这个文件就保留原值
+      let tailOut = tail;
+      const mm = tail.match(/;md5;([0-9a-fA-F]{32})/i);
+      const realMd5 = md5Cache.get(depKey);
+      if (mm && realMd5 && realMd5.toLowerCase() !== mm[1].toLowerCase()) {
+        tailOut = tail.replace(mm[0], ";md5;" + realMd5);
+        md5Fixed++;
+      }
       hits++;
-      return `"${field}":"${abs}${tail}"`;
+      return `"${field}":"${abs}${tailOut}"`;
     });
 
     if (!hits) continue;
@@ -623,7 +666,7 @@ async function main() {
     "，取不到 " + stats.failed + "，删除项 " + stats.deleted + "，脱敏 " + stats.masked);
   console.log("依赖：需要 " + depStats.needed + " 个，就位 " + depOk.size +
     "，本轮下载 " + depStats.downloaded + "，失败 " + depStats.failed);
-  console.log("修正版配置：" + fixedMap.size + " 份，本轮新写 " + fixedNew + " → " + CONFIG.FIXED_DIR + "/");
+  console.log("修正版配置：" + fixedMap.size + " 份，本轮新写 " + fixedNew + "，md5 纠正 " + md5Fixed + " 处 → " + CONFIG.FIXED_DIR + "/");
   console.log("地址列表：" + urls.length + " 条 → " + CONFIG.OUT_DIR + "/urls.json");
 }
 
