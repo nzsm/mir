@@ -35,11 +35,14 @@ jobs:
           MIR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node mirror.mjs
 
+      - name: 合成多层库
+        run: python3 merge.py
+
       - name: 提交变化
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A mirror dist fixed 2>/dev/null || true
+          git add -A mirror dist fixed lib 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "本轮没有变化"
             exit 0

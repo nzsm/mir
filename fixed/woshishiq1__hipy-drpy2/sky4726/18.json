@@ -1,0 +1,424 @@
+{
+    "spider": "https://tencentcdna.production.link3.cc/user_create_images/link3_1759462406321/picsingle/1759828181215",
+    "wallpaper": "http://饭太硬.top/深色壁纸/api.php",
+    "sites": [
+        {
+            "key": "红果短剧py",
+            "name": "红果短剧py",
+            "type": 3,
+            "api": "https://tvv.tw/https://raw.githubusercontent.com/sky4726/sk/refs/heads/master/19/红果短剧最终版.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "黄果优化py",
+            "name": "黄果优化py",
+            "type": 3,
+            "api": "https://tvv.tw/https://raw.githubusercontent.com/sky4726/sk/refs/heads/master/19/黄果优化1.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "橘汁视频py",
+            "name": "橘汁视频py",
+            "type": 3,
+            "api": "https://tvv.tw/https://raw.githubusercontent.com/sky4726/sk/refs/heads/master/19/橘汁视频_(0).py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "色花堂视频py",
+            "name": "色花堂视频py",
+            "type": 3,
+            "api": "https://tvv.tw/https://raw.githubusercontent.com/sky4726/sk/refs/heads/master/19/色花堂视频.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "推特py",
+            "name": "推特py",
+            "type": 3,
+            "api": "https://tvv.tw/https://raw.githubusercontent.com/sky4726/sk/refs/heads/master/19/推特.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "性吧资源",
+            "name": "性吧资源",
+            "type": 1,
+            "api": "https://json.xingba222.com/api.php/provide/vod/",
+            "searchable": 1,
+            "style": {
+                "type": "rect",
+                "ratio": 1.33
+            },
+            "changeable": 1
+        },
+        {
+            "key": "花都2",
+            "name": "花都2",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "作者": "Aries",
+                "发布地址": "https://b.hdfby.com/",
+                "站名": "https://c3.hdys00.com/",
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "主页url": "https://c3.hdys00.com",
+                "首页": "120",
+                "起始页": "1",
+                "分类url": "https://c3.hdys00.com/vodtype/{cateId}.html",
+                "分类": "有码$1#无码$2#国产$3#欧美$4#动漫$5#",
+                "二次截取": "",
+                "数组": "class=\"stui-vodlist__box\">&&</span>",
+                "标题": "title=\"&&\"",
+                "图片": "data-original=\"&&\"",
+                "副标题": "🌹+>&&</span>",
+                "链接": "href=\"&&\"",
+                "线路二次截取": "",
+                "线路数组": "",
+                "线路标题": "",
+                "播放二次截取": "",
+                "播放数组": "<h5>&&</h5>",
+                "倒序": "0",
+                "播放列表": "class=\"btn btn-primary\"&&</a>",
+                "播放标题": "😍+>&&<",
+                "播放链接": "href=\"&&\"",
+                "跳转播放链接": "urlDecode(Base64(var player_*url\":\"&&\"))"
+            }
+        },
+        {
+            "key": "花都1",
+            "name": "花都1",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "发布地址": "1:https://b.hdfby.com/,2:https://b.hdfby.org/",
+                "数组": "stui-vodlist__thumb&&</a",
+                "标题": "title=\"&&\"",
+                "图片": "data-original=\"&&\"",
+                "副标题": "pic-tag-b*>&&<",
+                "链接": "href=\"&&\"[替换:voddetail>>vodplay#.html>>-1-1.html]",
+                "嗅探词": ".mp4#.m3u8#.flv",
+                "分类url": "https://aa.huaduziyuan.net/vodshow/{cateId}--------{catePg}---.html;;z",
+                "跳转播放链接": "urlDecode(Base64(var player_*url\":\"&&\"))",
+                "搜索url": "https://aa.huaduziyuan.net/vodsearch/{wd}----------{pg}---.html",
+                "分类": "有码$1#无码$2#国产$3#欧美$4#动漫$5#中字有码$6#骑兵有码$7#中字无码$8#步兵无码$9#糖心Vlog$13#国产传媒$11#国产精品$10#欧美中字$12#中字动漫$14#3D动漫$15"
+              }
+        },
+        {
+            "key": "花都",
+            "name": "花都",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "主页url": "https://c3.huadudm.org/",
+                "副标题": "</i>花都影视</span>",
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "线路二次截取": "class=\"module-tab-items-box&&lass=\"swiper[替换:</div>>></a>]",
+                "线路数组": "class=\"module-tab-item tab-item&&</a>",
+                "线路标题": "<span>&&</span>",
+                "链接": "href=\"&&\"[替换:voddetail>>vodplay#.html>>-1-1.html]",
+                "直接播放": "1",
+                "分类url": "https://c3.huadudm.org/vodshow/{cateId}--------{catePg}---.html",
+                "分类": "有码$1#无码$2#国产$3#欧美$4#中字动漫$14"
+            }
+        },
+        {
+            "key": "XJCJ",
+            "name": "香蕉采集",
+            "type": 1,
+            "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/?ac=list",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "categories": [
+                "欧美精品",
+                "卡通动漫",
+                "乱伦中出",
+                "传媒原创",
+                "口爆颜射",
+                "岛国女优",
+                "萝莉少女",
+                "国产直播",
+                "岛国群交",
+                "中文字幕",
+                "岛国素人",
+                "吃瓜爆料",
+                "淫娃自慰",
+                "公开漏出",
+                "户外打野",
+                "高潮喷水",
+                "AI换脸",
+                "AV解说",
+                "伦理三级",
+                "韩国直播"
+            ]
+        },
+        {
+            "key": "AVXXX",
+            "name": "AVXXX",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "主页url": "https://avxxx.avxxx17.xyz/avxxx/",
+                "播放数组": "thumbnail\"&&</p",
+                "链接": "href=\"&&\"[替换:detail>>play#.html>>/sid/1/nid/1.html]",
+                "直接播放": "1",
+                "分类url": "https://avxxx.avxxx17.xyz/avxxx/index.php/vod/type/id/{cateId}/page/{catePg}.html",
+                "分类二次截取": "<div class=\"first\">&&</a",
+                "分类数组": "<a&&/a>",
+                "分类标题": ">&&<",
+                "分类ID": "/avxxx/index.php/vod/type/id/&&.html"
+            }
+        },
+        { 
+           "key": "乱姐黑料",
+           "name": "乱姐黑料",
+           "type": 3,
+           "api": "csp_XBPQ",
+           "searchable": 1,
+           "quickSearch": 1,
+           "filterable": 0,
+           "ext": {
+           "分类url": "https://seyo26.xyz/yy/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z",
+           "分类":"强奸乱伦$253#明星换脸$254#调教视频$258#女同性恋$259#电影解说$247#欧美视频$248#网曝事件$249#中文字幕$240#无码视频$241#明星淫梦$244#日韩专区$245#伦理三级$239#性感主播$238#国产视频$234#动漫视频$246#国产传媒$236#萝莉少女$263#口交颜射$246#乱伦中文$265#探花约炮$266#极品学妹$267#强奸中文$269#制服诱惑$270#调教中文$271"
+            }
+        },
+        {
+            "key": "美女刺刺",
+            "name": "美女刺刺",
+            "type": 0,
+            "api": "https://api.niuniuzy.me/api.php/provide/vod/at/xml",
+            "searchable": 1,
+            "quickSearch": 1,
+            "categories": [
+                "动作片",
+                "喜剧片",
+                "爱情片",
+                "科幻片",
+                "恐怖片",
+                "剧情片",
+                "战争片",
+                "动画片",
+                "纪录片",
+                "预告片",
+                "邵氏电影",
+                "4K电影",
+                "国产剧",
+                "欧美剧",
+                "韩剧",
+                "日剧",
+                "港剧",
+                "台剧",
+                "泰剧",
+                "海外剧",
+                "国产动漫",
+                "日韩动漫",
+                "欧美动漫",
+                "港台动漫",
+                "海外动漫",
+                "影视解说",
+                "爽文短剧",
+                "伦理",
+                "港台三级",
+                "韩国伦理",
+                "西方伦理",
+                "日本伦理",
+                "两性课堂",
+                "写真热舞",
+                "有声动漫",
+                "女频恋爱",
+                "反转爽剧",
+                "古装仙侠",
+                "年代穿越",
+                "脑洞悬疑",
+                "现代都市",
+                "演唱会",
+                "大陆综艺",
+                "日韩综艺",
+                "港台综艺",
+                "欧美综艺",
+                "篮球",
+                "足球"
+            ]
+        },
+        { 
+           "key": "姐姐",
+           "name": "姐姐",
+           "type": 3,
+           "api": "csp_XBPQ",
+           "searchable": 1,
+           "quickSearch": 1,
+           "filterable": 0,
+           "ext": {
+           "分类url": "https://jiejie.jiejieb31.fun/jiejie/vod/type/id/{cateId}/page/{catePg}.html;;z",
+           "分类":"国产视频$1#网曝吃瓜$2#日本无码$3#日本有码$4#无码中字$5#有码中字$6#欧美视频$7#成人动漫$8"
+            }
+        },
+        {
+            "key": "大奶子资源",
+            "name": "大奶子资源",
+            "type": 1,
+            "api": "https://apidanaizi.com/api.php/provide/vod",
+            "searchable": 1,
+            "style": {
+                "type": "rect",
+                "ratio": 1.33
+            },
+            "changeable": 1
+        },
+        {
+            "key": "花影视",
+            "name": "花影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+                "数组": "col-6 col-sm-4 col-lg-3\">&&</div></div>",
+                "图片": "data-original=\"&&\"",
+                "标题": "<h6 class=\"title\"><a href=*>&&</a>",
+                "播放数组": "class=\"item line\">&&</div>",
+                "线路数组": "class=\"item line\">&&</div>",
+                "分类url": "https://11gaokk.com/typegaokk/{cateId}_{catePg}.html[https://11gaokk.com/typegaokk/{cateId}.html]",
+                "分类": "日韩$2#巨乳$7#中文$4#口交$8#制服$9#无码$11#女优$18#人妻$19#独家$22#潮吹$24#三级$12"
+            }
+        },
+        {
+            "key": "8002", 
+            "name": "悦妠资源", 
+            "type": 1, 
+            "api": "https://vnzyz.com/api.php/provide/vod/at/json/", 
+            "searchable": 1, 
+            "quickSearch": 1, 
+            "filterable": 1
+        }, 
+        {
+            "key": "8008", 
+            "name": "CK资源", 
+            "type": 1, 
+            "api": "https://ckzy.me/api.php/provide/vod/?ac=list", 
+            "searchable": 1, 
+            "quickSearch": 1, 
+            "filterable": 1
+        },
+        {
+          "key": "8022",
+          "name": "香奶儿资源",
+          "type": 0,
+          "api": "https://www.gdlsp.com/api/xml.php",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        {
+            "key": "乐播",
+            "name": "乐播|采集",
+            "type": 1,
+            "style": {
+                "type": "rect",
+                "ratio": 1.6
+            },
+            "api": "https://lbapi9.com/api.php/provide/vod"
+        },
+        {
+            "key": "森林",
+            "name": "森林|采集",
+            "type": 1,
+            "style": {
+                "type": "rect",
+                "ratio": 1.6
+            },
+            "api": "https://slapibf.com/api.php/provide/vod"
+        },
+        {
+            "key": "大地",
+            "name": "大地|采集",
+            "type": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 1.6
+            },
+            "api": "https://dadiapi.com/api.php"
+        },
+        {
+            "key": "老色",
+            "name": "老色|采集",
+            "type": 1,
+            "style": {
+                "type": "rect",
+                "ratio": 1.6
+            },
+            "api": "https://apilsbzy1.com/api.php/provide/vod"
+        },
+        {
+            "key": "zp059",
+            "name": "番号资源",
+            "type": 0,
+            "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
+            "key": "pwd_袜子",
+            "name": "美少女",
+            "type": 0,
+            "api": "https://www.msnii.com/api/xml.php",
+            "searchable": 0,
+            "quickSearch": 0
+        },
+        {
+            "key": "*AIvin",
+            "name": "AIvin",
+            "type": 0,
+            "api": "http://lbapiby.com/api.php/provide/vod/at/xml"
+        },
+        {
+            "key": "*白嫖资源",
+            "name": "白嫖资源",
+            "type": 0,
+            "api": "https://www.kxgav.com/api/xml.php",
+            "searchable": 0,
+            "quickSearch": 0
+        }
+    ],
+    "lives": [
+        {
+            "name": "bizhangjie",
+            "type": 0,
+            "url": "https://tvv.tw/https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/sjdy.txt",
+            "playerType": 1,
+            "ua": "okhttp/3.15",
+            "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+            "logo": "https://epg.112114.xyz/logo/{name}.png"
+        },
+        {
+            "name": "adultiptv",
+            "type": 0,
+            "url": "http://adultiptv.net/chs.m3u",
+            "playerType": 2,
+            "ua": "okhttp/3.15",
+            "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+            "logo": "https://epg.112114.xyz/logo/{name}.png"
+        }
+    ]
+}

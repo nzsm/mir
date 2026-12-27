@@ -172,6 +172,28 @@ async function main() {
   const outDir = path.join(root, CONFIG.OUT_DIR);
   await mkdir(mirrorRoot, { recursive: true });
   await mkdir(outDir, { recursive: true });
+  /* 产物落盘统一是"内容变了才写"：一轮什么都没变，就一个字节都不改，也就不会产生提交 */
+  const GEN_TOKEN = "@@generated@@";
+  const writeIfChanged = async (p, text) => {
+    if (existsSync(p)) {
+      try { if ((await readFile(p, "utf8")) === text) return false; } catch (_) { /* 写下去 */ }
+    }
+    await writeFile(p, text, "utf8");
+    return true;
+  };
+  const stableJson = async (p, payload) => {
+    let prevGen = "";
+    if (existsSync(p)) {
+      try { prevGen = (JSON.parse(await readFile(p, "utf8")) || {}).generated || ""; } catch (_) { prevGen = ""; }
+    }
+    const probe = JSON.stringify({ ...payload, generated: GEN_TOKEN }, null, 1) + "\n";
+    if (prevGen) {
+      const oldText = await readFile(p, "utf8");
+      if (oldText === probe.split(GEN_TOKEN).join(prevGen)) return false;
+    }
+    return writeIfChanged(p, probe.split(GEN_TOKEN).join(now));
+  };
+
 
   // 读上一轮的索引：key = "repo/path"
   const indexPath = path.join(outDir, "index.json");
@@ -504,35 +526,168 @@ async function main() {
     });
   }
 
-  /* ---------- 阶段三：生成修正版配置（相对路径 → 本仓绝对地址） ---------- */
+  /* ---------- 阶段 2.5：把挂在别人服务器上的引擎也搬进本仓 ---------- */
+  /*
+   * 上游大量配置的 spider 直接写外链（agit.ai / gitee / github / gh-proxy 套娃…）。
+   * 这类写法上游一删、代理一失效，整份配置的引擎就没了——那就不叫"归自己"。
+   * 这里把两类外链搬进本仓：
+   *   1) spider 字段里的外链引擎：全搬（一份配置能不能跑就看它）
+   *   2) ext/jar/js 里的外链规则：被引用 ≥ ENGINE_REF_MIN 次的才搬（剩下的只死一个站，不值得占体积）
+   * 按"内容 md5"存成一份，多个 URL 同一份内容只落一份盘。
+   */
+  const ENGINE_REF_MIN = 10;
+  const ENGINE_MAX_BYTES = 6 * 1024 * 1024;
+  const ENGINE_BUDGET = 300 * 1024 * 1024;   // 这一阶段最多占多少体积，超了按引用次数从高到低截断
+  const engineDir = path.join(mirrorRoot, "_engines");
+
+  /** 去掉中转前缀、github blob→raw、去 query，让同一个引擎的不同写法归一 */
+  function normEngineUrl(u) {
+    let s = (u || "").trim();
+    for (let i = 0; i < 3; i++) {
+      const p = s.indexOf("://");
+      if (p < 0) break;
+      const inner = s.indexOf("http", p + 3);
+      if (inner <= 0) break;
+      if (!/^https?:\/\/[^/]+\/$/i.test(s.slice(0, inner))) break;
+      s = s.slice(inner);
+    }
+    s = s.replace(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)\/(blob|raw)\//i,
+      "https://raw.githubusercontent.com/$1/$2/");
+    s = s.split("?")[0];
+    if (s.startsWith("raw.githubusercontent.com/")) s = "https://" + s;
+    return s;
+  }
+
+  const engineNeed = new Map(); // 归一 URL -> {count, spider}
+  for (const it of items) {
+    if (it.role === "dep" || it.status !== "active") continue;
+    if (it.kind !== "main" && it.kind !== "list") continue;
+    const fp = path.join(mirrorRoot, it.repo.replace("/", "__"), it.path);
+    if (!existsSync(fp)) continue;
+    let text = "";
+    try { text = await readFile(fp, "utf8"); } catch (_) { continue; }
+    const sm = text.match(/"spider"\s*:\s*"([^"]{0,600})"/i);
+    if (sm) {
+      const u = sm[1].split(";")[0].trim();
+      if (/^https?:\/\//i.test(u) && !u.includes("/main/mirror/")) {
+        const n = normEngineUrl(u);
+        const e = engineNeed.get(n) || { count: 0, spider: false };
+        e.count++; e.spider = true;
+        engineNeed.set(n, e);
+      }
+    }
+    for (const m of text.matchAll(/"(?:ext|jar|js)"\s*:\s*"([^"]{1,600})"/gi)) {
+      const u = m[1].split(";")[0].split("$$$")[0].trim();
+      if (!/^https?:\/\//i.test(u) || u.includes("/main/mirror/")) continue;
+      if (!/\.(jar|js|py)$/i.test(u.split("?")[0])) continue;
+      const n = normEngineUrl(u);
+      const e = engineNeed.get(n) || { count: 0, spider: false };
+      e.count++;
+      engineNeed.set(n, e);
+    }
+  }
+
+  const wantEngines = [...engineNeed].filter(([, e]) => e.spider || e.count >= ENGINE_REF_MIN)
+    .sort((a, b) => (b[1].spider - a[1].spider) || (b[1].count - a[1].count));
+
+  const enginesPath = path.join(outDir, "engines.json");
+  let prevEng = { items: [] };
+  if (existsSync(enginesPath)) {
+    try { prevEng = JSON.parse(await readFile(enginesPath, "utf8")) || { items: [] }; } catch (_) { prevEng = { items: [] }; }
+  }
+  const prevEngMap = new Map((prevEng.items || []).map((e) => [e.src, e]));
+
+  const engItems = [];
+  const engTodo = [];
+  for (const [n, meta] of wantEngines) {
+    const old = prevEngMap.get(n);
+    if (old && old.file && existsSync(path.join(mirrorRoot, old.file))) {
+      engItems.push({ ...old, count: meta.count, spider: meta.spider });
+    } else {
+      engTodo.push([n, meta]);
+    }
+  }
+
+  const engStats = { want: wantEngines.length, have: engItems.length, fetched: 0, failed: 0, bytes: 0 };
+  let budget = ENGINE_BUDGET;
+  const byHash = new Map();  // 内容 md5 -> 已存在文件，用来去重
+
+  for (const e of engItems) {
+    const h = (e.file || "").split("/").pop().split(".")[0];
+    if (h) byHash.set(h, e.file);
+  }
+
+  if (engTodo.length) console.log("外链引擎：需要搬 " + engTodo.length + " 个（其余 " + engItems.length + " 个已在仓里）");
+
+  await pool(engTodo, CONFIG.CONCURRENCY, async ([n, meta]) => {
+    if (budget <= 0) { engStats.failed++; return; }
+    let buf = null;
+    try {
+      const res = await fetch(n, { headers: { "user-agent": HEADERS["user-agent"], accept: "*/*" } });
+      if (res.ok) {
+        const len = Number(res.headers.get("content-length") || 0);
+        if (len && len > ENGINE_MAX_BYTES) { engStats.failed++; return; }
+        buf = Buffer.from(await res.arrayBuffer());
+      }
+    } catch (_) { buf = null; }
+    if (!buf || !buf.length || buf.length > ENGINE_MAX_BYTES) { engStats.failed++; return; }
+    const hash = createHash("md5").update(buf).digest("hex");
+    const extM = n.match(/\.(jar|js|py)$/i);
+    const ext = extM ? extM[1].toLowerCase() : "bin";
+    let rel = path.join("_engines", hash + "." + ext);
+    if (!byHash.has(hash)) {
+      const dest = path.join(mirrorRoot, rel);
+      await mkdir(path.dirname(dest), { recursive: true });
+      const clean = sanitize(buf);
+      await writeFile(dest, clean.buf);
+      byHash.set(hash, rel.replace(/\\/g, "/"));
+      engStats.fetched++;
+      engStats.bytes += buf.length;
+      budget -= buf.length;
+    } else {
+      rel = byHash.get(hash);
+    }
+    engItems.push({
+      src: n, file: rel.replace(/\\/g, "/"), md5: hash,
+      count: meta.count, spider: meta.spider, lastSeen: now,
+    });
+  });
+
+  const engineLocal = new Map(); // 归一 URL -> 本仓地址
+  for (const e of engItems) {
+    engineLocal.set(e.src, `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${e.file}`);
+  }
+  const engMd5 = new Map(); // 本仓地址 -> 内容 md5
+  for (const e of engItems) engMd5.set(e.file, e.md5);
+
+  await stableJson(enginesPath, {
+    generated: "",
+    note: "上游配置里指向外链的引擎/高频规则，已搬进本仓；src 是归一后的原始地址",
+    items: engItems.sort((a, b) => (a.src < b.src ? -1 : 1)),
+  });
+
+  console.log("外链引擎：目标 " + engStats.want + " 个，本轮新搬 " + engStats.fetched +
+    " 个（" + (engStats.bytes / 1048576).toFixed(1) + "MB），失败 " + engStats.failed);
+
+  /* ---------- 阶段三：生成修正版配置（相对路径 + 外链引擎 → 本仓绝对地址） ---------- */
 
   const fixedRoot = path.join(root, CONFIG.FIXED_DIR);
   await mkdir(fixedRoot, { recursive: true });
-  const fixedMap = new Map();  // 配置 key -> fixed 地址
-  let fixedNew = 0;
-  let md5Fixed = 0;
+  const fixedMap = new Map();
+  let fixedNew = 0, md5Fixed = 0, linkFixed = 0;
 
-  /*
-   * 修正版还顺手干一件"能用"关键的事：把 spider/ext 后面的 ;md5;<hash> 换成本仓落地文件的真实 md5。
-   * 原因（实测）：上游配置里的 md5 常常是旧引擎的，上游自己给的 jar 都对不上，
-   * 播放器严格校验 md5 → 引擎不加载 → 整份配置里 jar 类站点全废。
-   * 上游自己用也废，不是搬坏的；把 md5 换成落地文件的真实值，校验必然通过，站才是活的。
-   * 只改 md5 这 32 位，jar/js 内容一个字节不动。
-   */
-  const md5Cache = new Map(); // depKey -> md5
-  async function md5Of(repo, relPath) {
-    const depKey = repo + "\u0000" + relPath;
-    if (md5Cache.has(depKey)) return md5Cache.get(depKey);
+  const md5Cache = new Map();
+  async function md5OfFile(relFromMirror) {
+    if (md5Cache.has(relFromMirror)) return md5Cache.get(relFromMirror);
     let v = "";
     try {
-      const buf = await readFile(path.join(mirrorRoot, repo.replace("/", "__"), relPath));
-      v = createHash("md5").update(buf).digest("hex");
+      v = createHash("md5").update(await readFile(path.join(mirrorRoot, relFromMirror))).digest("hex");
     } catch (_) { v = ""; }
-    md5Cache.set(depKey, v);
+    md5Cache.set(relFromMirror, v);
     return v;
   }
 
-  // 先扫一遍哪些引用带 md5，把真实 md5 预先算好（replace 回调里不能 await）
+  // 配置里所有需要的 md5 先算好（replace 回调里不能 await）
   for (const [cfgKey, refs] of cfgRefMap) {
     const cfg = items.find((x) => x.key === cfgKey && x.role !== "dep");
     if (!cfg) continue;
@@ -541,55 +696,75 @@ async function main() {
       if (!/;md5;[0-9a-fA-F]{32}/i.test(r.tail)) continue;
       if (!r.localizable) continue;
       if (!depOk.has(cfg.repo + "\u0000" + r.tgt)) continue;
-      await md5Of(cfg.repo, r.tgt);
+      await md5OfFile(path.join(cfg.repo.replace("/", "__"), r.tgt));
     }
   }
 
-  for (const [cfgKey, refs] of cfgRefMap) {
-    const cfg = items.find((x) => x.key === cfgKey && x.role !== "dep");
-    if (!cfg) continue;
+  for (const cfg of items) {
+    if (cfg.role === "dep" || cfg.status !== "active") continue;
+    if (cfg.kind !== "main" && cfg.kind !== "list") continue;
     const dirName = cfg.repo.replace("/", "__");
     const src = path.join(mirrorRoot, dirName, cfg.path);
+    if (!existsSync(src)) continue;
     let text = "";
     try { text = await readFile(src, "utf8"); } catch (_) { continue; }
 
+    const refs = cfgRefMap.get(cfg.key) || [];
     let hits = 0;
     const out = text.replace(FIELD_RE, (whole, field, value) => {
       const [head, tail] = splitRef(value);
+
+      // 1) 相对路径 → 本仓落地文件 / 上游原文
       const tgt = resolveRef(cfg.path, head);
-      if (!tgt) return whole;
-      const ref = refs.find((r) => r.tgt === tgt);
-      if (!ref) return whole;
-      const depKey = cfg.repo + "\u0000" + tgt;
-      let abs;
-      if (ref.localizable && depOk.has(depKey)) {
-        // 指本仓：上游删了、改了，这里照样能用
-        abs = `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${dirName}/${encodeURI(tgt)}`;
-      } else {
-        // 太大 / 取不到 → 指上游原文，至少现在能跑
-        abs = `${CONFIG.RAW}/${cfg.repo}/${repoBranch.get(cfg.repo) || "main"}/${encodeURI(tgt)}`;
+      if (tgt) {
+        const ref = refs.find((r) => r.tgt === tgt);
+        if (ref) {
+          const depKey = cfg.repo + "\u0000" + tgt;
+          const useLocal = ref.localizable && depOk.has(depKey);
+          const abs = useLocal
+            ? `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${dirName}/${encodeURI(tgt)}`
+            : `${CONFIG.RAW}/${cfg.repo}/${repoBranch.get(cfg.repo) || "main"}/${encodeURI(tgt)}`;
+          let tailOut = tail;
+          const mm = tail.match(/;md5;([0-9a-fA-F]{32})/i);
+          const realMd5 = useLocal ? md5Cache.get(path.join(dirName, tgt)) : "";
+          if (mm && realMd5 && realMd5.toLowerCase() !== mm[1].toLowerCase()) {
+            tailOut = tail.replace(mm[0], ";md5;" + realMd5);
+            md5Fixed++;
+          }
+          hits++;
+          return `"${field}":"${abs}${tailOut}"`;
+        }
       }
-      // ;md5; 换成本仓文件的真实值；本仓没有这个文件就保留原值
-      let tailOut = tail;
-      const mm = tail.match(/;md5;([0-9a-fA-F]{32})/i);
-      const realMd5 = md5Cache.get(depKey);
-      if (mm && realMd5 && realMd5.toLowerCase() !== mm[1].toLowerCase()) {
-        tailOut = tail.replace(mm[0], ";md5;" + realMd5);
-        md5Fixed++;
+
+      // 2) 外链引擎 → 本仓已搬下来的那份
+      if (/^https?:\/\//i.test(head) && !head.includes("/main/mirror/")) {
+        const eurl = engineLocal.get(normEngineUrl(head));
+        if (eurl) {
+          linkFixed++;
+          let tailOut = tail;
+          const mm = tail.match(/;md5;([0-9a-fA-F]{32})/i);
+          const fileRel = eurl.split("/main/mirror/")[1];
+          const realMd5 = engMd5.get(fileRel) || "";
+          if (mm && realMd5 && realMd5.toLowerCase() !== mm[1].toLowerCase()) {
+            tailOut = tail.replace(mm[0], ";md5;" + realMd5);
+            md5Fixed++;
+          }
+          return `"${field}":"${eurl}${tailOut}"`;
+        }
       }
-      hits++;
-      return `"${field}":"${abs}${tailOut}"`;
+
+      return whole;
     });
 
-    if (!hits) continue;
     const dest = path.join(fixedRoot, dirName, cfg.path);
     await mkdir(path.dirname(dest), { recursive: true });
+    const finalText = hits ? out : text;  // 一个引用都没有：修正版就是原文，照样落一份，让上层只认 fixed
     let same = false;
     if (existsSync(dest)) {
-      try { same = (await readFile(dest, "utf8")) === out; } catch (_) { same = false; }
+      try { same = (await readFile(dest, "utf8")) === finalText; } catch (_) { same = false; }
     }
-    if (!same) { await writeFile(dest, out, "utf8"); fixedNew++; }
-    fixedMap.set(cfgKey, `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.FIXED_DIR}/${dirName}/${encodeURI(cfg.path)}`);
+    if (!same) { await writeFile(dest, finalText, "utf8"); fixedNew++; }
+    fixedMap.set(cfg.key, `${CONFIG.RAW}/nzsm/mir/main/${CONFIG.FIXED_DIR}/${dirName}/${encodeURI(cfg.path)}`);
   }
 
   /* ---------- 生成索引与地址列表 ---------- */
@@ -600,31 +775,6 @@ async function main() {
   stats.depsOk = depOk.size;
   stats.fixed = fixedMap.size;
 
-  /* 产物落盘统一是"内容变了才写"：一轮什么都没变，就一个字节都不改，也就不会产生提交 */
-  const GEN_TOKEN = "@@generated@@";
-  async function writeIfChanged(p, text) {
-    if (existsSync(p)) {
-      try { if ((await readFile(p, "utf8")) === text) return false; } catch (_) { /* 写下去 */ }
-    }
-    await writeFile(p, text, "utf8");
-    return true;
-  }
-  /** 把 payload 连同"上一版的时间戳"一起序列化：结构没变时和旧文件逐字节相同，就不会重写 */
-  async function stableJson(p, payload) {
-    let prevGen = "";
-    if (existsSync(p)) {
-      try { prevGen = (JSON.parse(await readFile(p, "utf8")) || {}).generated || ""; } catch (_) { prevGen = ""; }
-    }
-    const probe = JSON.stringify({ ...payload, generated: GEN_TOKEN }, null, 1) + "\n";
-    if (prevGen) {
-      const oldText = await readFile(p, "utf8");
-      if (oldText === probe.split(GEN_TOKEN).join(prevGen)) return false; // 一个字节都没变
-    }
-    return writeIfChanged(p, probe.split(GEN_TOKEN).join(now));
-  }
-
-  // 索引里只放"稳定"的统计：本轮下载了几个、取不到几个这种每轮都变的数字不写进去，
-  // 否则索引会因为一个数字翻来覆去地被重写、又变成每轮一个提交
   const stableStats = {
     repos: stats.repos,
     files: stats.files,

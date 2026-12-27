@@ -119,3 +119,29 @@ https://raw.githubusercontent.com/nzsm/mir/main/mirror/rrzt__homeday/fuli18.json
 ## 想加/去掉上游仓
 
 编辑 `upstream.json` 的 `repos` 数组，加一条 `{"repo":"owner/name"}`，推上去就会自动跑。去掉某个仓**不会删掉已镜像的文件**（只会停止跟随更新）。
+
+## 多层库（dist/multi.json）
+
+把 11 个上游仓的配置拆开、按引擎重新合起来，做成三层：
+
+```
+dist/multi.json          第一层：8 个仓（每仓一份主配置，点进去就是站点）
+lib/<仓>/index.json      第二层：该仓的引擎清单（本身就是一份多仓列表）
+lib/<仓>/<引擎>-<md5>-N.json  第三层：同引擎的站点合并去重，单份 ≤1200 站
+```
+
+- `dist/multi.json`：8 条，日常用这个，兼容所有播放器（一层多仓）
+- `dist/multi_full.json`：198 条，每仓每个引擎都列出来，一条不落
+- `dist/multi_stat.json`：各仓引擎数、站点数
+
+合并规则：同 key 站点只留一次；引擎按 jar 文件内容 md5 归并（同一份 jar 十个路径只算一个引擎）；
+不带 spider 的 csp 站会被丢掉（没有引擎跑不了这类站）；站点字段原样保留，不筛源。
+
+## 引擎本地化（mirror/_engines）
+
+上游很多配置的 `spider` 直接写别家服务器上的 jar。这一层会把它们搬进本仓：
+
+- `spider` 里的外链引擎：全搬（配置能不能跑就看它）
+- `ext/jar/js` 里的外链规则：被引用 ≥10 次的搬（剩下的只死一个站）
+- 按内容 md5 存一份（多个 URL 同一份内容只落一次盘），单文件 ≤6MB，总预算 300MB
+- 拉不到的先保留原地址，下次同步自动重试（Actions 每 6 小时一次）
