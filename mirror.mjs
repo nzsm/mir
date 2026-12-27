@@ -243,14 +243,16 @@ async function main() {
           url: `https://raw.githubusercontent.com/${repo}/${branch}/${encodeURI(b.path)}`,
           name: shortRepo(repo) + " · " + baseName(b.path),
           size, sha: b.sha, kind: old ? old.kind : "other", status: "oversize", local: false,
-          firstSeen: (old && old.firstSeen) || now, lastSeen: now,
+          firstSeen: (old && old.firstSeen) || now,
+          lastSeen: (old && old.sha === b.sha && old.lastSeen) || now, // 没变就不刷，保持产物稳定
           upstream: `https://github.com/${repo}/blob/${branch}/${b.path}`,
         });
         stats.oversize++;
         continue;
       }
       if (old && old.sha === b.sha && existsSync(localFile) && old.status !== "deleted") {
-        items.push({ ...old, size, lastSeen: now, status: "active" });
+        // 未变的不动任何字段（尤其别刷 lastSeen），否则每次同步索引里上万条都要改，5MB 索引每 6 小时一次提交
+        items.push({ ...old, size, status: "active" });
         stats.unchanged++;
         continue;
       }
@@ -321,6 +323,7 @@ async function main() {
 
     // 上游这轮没有、但以前有的文件：不删，标删除项
     for (const it of (prev.items || [])) {
+      if (it.role === "dep") continue; // 规则/引擎由依赖阶段管，不按"配置消失"算删除
       if (it.repo !== repo || seen.has(it.key)) continue;
       if (items.some((x) => x.key === it.key)) continue;
       items.push({ ...it, status: "deleted", lastSeen: it.lastSeen || "", note: "上游已删除此文件" });
@@ -413,7 +416,7 @@ async function main() {
     const localFile = path.join(mirrorRoot, dirName, d.path);
     const old = prevDepMap.get(depKey);
     if (old && old.sha === d.sha && existsSync(localFile)) {
-      depItems.push({ ...old, usedBy: d.usedBy.size, lastSeen: now });
+      depItems.push({ ...old, usedBy: d.usedBy.size }); // 不刷时间戳，保持产物稳定
       continue;
     }
     depFetch.push(d);
@@ -552,30 +555,37 @@ async function main() {
   stats.depsOk = depOk.size;
   stats.fixed = fixedMap.size;
 
-  // 没有任何实质变化时，不重写索引/地址列表——否则每 6 小时提交一次 5MB 索引，仓很快就膨胀
-  const changed = stats.downloaded > 0 || stats.deleted > 0 || stats.masked > 0 ||
-    depStats.downloaded > 0 || fixedNew > 0 ||
-    items.some((it) => !prevMap.has(it.key));
-  if (!changed && existsSync(indexPath)) {
-    console.log("上游没有新变化，索引与地址列表保持原样，不提交。");
-    console.log("（依赖 " + depStats.needed + " 个已就位，修正版配置 " + fixedMap.size + " 份）");
-    return;
+  /* 产物落盘统一是"内容变了才写"：一轮什么都没变，就一个字节都不改，也就不会产生提交 */
+  const GEN_TOKEN = "@@generated@@";
+  async function writeIfChanged(p, text) {
+    if (existsSync(p)) {
+      try { if ((await readFile(p, "utf8")) === text) return false; } catch (_) { /* 写下去 */ }
+    }
+    await writeFile(p, text, "utf8");
+    return true;
+  }
+  /** 把 payload 连同"上一版的时间戳"一起序列化：结构没变时和旧文件逐字节相同，就不会重写 */
+  async function stableJson(p, payload) {
+    let prevGen = "";
+    if (existsSync(p)) {
+      try { prevGen = (JSON.parse(await readFile(p, "utf8")) || {}).generated || ""; } catch (_) { prevGen = ""; }
+    }
+    const probe = JSON.stringify({ ...payload, generated: GEN_TOKEN }, null, 1) + "\n";
+    if (prevGen) {
+      const oldText = await readFile(p, "utf8");
+      if (oldText === probe.split(GEN_TOKEN).join(prevGen)) return false; // 一个字节都没变
+    }
+    return writeIfChanged(p, probe.split(GEN_TOKEN).join(now));
   }
 
-  const indexPayload = {
-    generated: now,
-    max_bytes: maxBytes,
-    stats,
-    items,
-  };
-  await writeFile(path.join(outDir, "index.json"), JSON.stringify(indexPayload, null, 1) + "\n", "utf8");
+  const indexPayload = { generated: "", max_bytes: maxBytes, stats, items };
+  const wroteIndex = await stableJson(indexPath, indexPayload);
 
-  await writeFile(depsPath, JSON.stringify({
-    generated: now,
+  const wroteDeps = await stableJson(depsPath, {
+    generated: "",
     limits: { code: CONFIG.DEP_MAX_CODE, jar: CONFIG.DEP_MAX_JAR },
-    stats: depStats,
     items: depItems.sort((a, b) => (a.key < b.key ? -1 : 1)),
-  }, null, 1) + "\n", "utf8");
+  });
 
   // 能当线路用的：整份配置(main) / 地址列表(list) / m3u 直播(playlist)；规则/引擎不算线路
   const usable = items.filter((it) =>
@@ -594,15 +604,19 @@ async function main() {
     };
   });
 
-  await writeFile(path.join(outDir, "urls.json"), JSON.stringify({ urls, failed: [] }, null, 2) + "\n", "utf8");
-  await writeFile(path.join(outDir, "urls.txt"), urls.map((x) => x.url).join("\n") + "\n", "utf8");
+  const wroteUrls = await writeIfChanged(path.join(outDir, "urls.json"), JSON.stringify({ urls, failed: [] }, null, 2) + "\n");
+  await writeIfChanged(path.join(outDir, "urls.txt"), urls.map((x) => x.url).join("\n") + "\n");
 
   const deleted = items.filter((it) => it.status === "deleted" && it.role !== "dep").map((it) => ({
     name: it.name + "（删除项）", repo: it.repo, path: it.path,
     url: fixedMap.get(it.key) || it.url,
     lastSeen: it.lastSeen, note: it.note || "",
   }));
-  await writeFile(path.join(outDir, "deleted.json"), JSON.stringify({ count: deleted.length, items: deleted }, null, 2) + "\n", "utf8");
+  await writeIfChanged(path.join(outDir, "deleted.json"), JSON.stringify({ count: deleted.length, items: deleted }, null, 2) + "\n");
+
+  if (!wroteIndex && !wroteDeps && !wroteUrls && fixedNew === 0) {
+    console.log("上游没有新变化，索引与地址列表保持原样，不提交。");
+  }
 
   console.log("完成：登记 " + items.length + " 个文件；新下载 " + stats.downloaded +
     "，未变 " + stats.unchanged + "，超大只登记 " + stats.oversize +
