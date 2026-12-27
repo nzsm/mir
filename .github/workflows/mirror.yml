@@ -10,6 +10,7 @@ on:
       - "mirror.mjs"
       - "merge.py"
       - "gen_engine_map.py"
+      - "guard_map.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -42,6 +43,9 @@ jobs:
 
       - name: 生成引擎对照表（站点类 → 本地包）
         run: python3 gen_engine_map.py
+
+      - name: 生成加固站点清单
+        run: python3 guard_map.py
 
       - name: 提交变化
         run: |
