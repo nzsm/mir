@@ -29,7 +29,22 @@ def build(rule_file, key, name, rule_url):
     print(f"{key}: 内联 {len(site['ext'])} 字节 → dist/{key}.json；外链版 → dist/{key}_url.json")
 
 
+def build_all():
+    """把全部重写站合成一个入口配置：播放器只填这一个地址就能拿到所有站。"""
+    sites = []
+    for d in DEMOS:
+        rule = json.load(open(os.path.join(ROOT, "rules", d["file"]), encoding="utf-8"))
+        sites.append({"key": d["key"], "name": d["name"], "type": 3, "api": "csp_XBPQ",
+                      "searchable": 1, "quickSearch": 1, "filterable": 0,
+                      "ext": json.dumps(rule, ensure_ascii=False, separators=(",", ":"))})
+    json.dump({"spider": SPIDER, "sites": sites},
+              open(os.path.join(ROOT, "dist", "gwr.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(f"合并入口：{len(sites)} 站 → dist/gwr.json")
+
+
 if __name__ == "__main__":
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     for d in DEMOS:
         build(d["file"], d["key"], d["name"], d["rule_url"])
+    build_all()
