@@ -225,9 +225,11 @@ async function main() {
       if (size > maxBytes) {
         // 超大：只登记，不下载正文
         items.push({
-          key, repo, path: b.path, url: `https://raw.githubusercontent.com/nzsm/mir/main/${CONFIG.MIRROR_DIR}/${dirName}/${encodeURI(b.path)}`,
+          // 正文没下载，地址就给上游原文，别指向自己仓的空路径
+          key, repo, path: b.path,
+          url: `https://raw.githubusercontent.com/${repo}/${branch}/${encodeURI(b.path)}`,
           name: shortRepo(repo) + " · " + baseName(b.path),
-          size, sha: b.sha, kind: old ? old.kind : "oversize", status: "oversize",
+          size, sha: b.sha, kind: old ? old.kind : "other", status: "oversize", local: false,
           firstSeen: (old && old.firstSeen) || now, lastSeen: now,
           upstream: `https://github.com/${repo}/blob/${branch}/${b.path}`,
         });
