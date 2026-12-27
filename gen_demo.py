@@ -6,7 +6,7 @@ import json, os, sys, hashlib
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://raw.githubusercontent.com/nzsm/mir/main"
 # 引擎包：本仓里已验证含 csp_XBPQ 类的包（862 类）
-SPIDER = f"{BASE}/mirror/asdjkl66__TVbox/TV/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
+SPIDER = f"{BASE}/jar/xbpq.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
 
 DEMOS = [
     {"file": "zxzjhd.json", "key": "zxzjhd", "name": "在线之家", "rule_url": f"{BASE}/rules/zxzjhd.json"},
