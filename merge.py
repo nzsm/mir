@@ -201,7 +201,7 @@ def main():
         {"name": "加固重写（2 站）", "url": f"{BASE}/dist/gwr.json"},
         {"name": "麻雀（1 站）", "url": f"{BASE}/dist/mqtv.json"},
     ]
-    multi_urls = extra_barns + [{"name": m["name"], "url": m["url"]} for m in multi]
+    multi_urls = [{"name": m["name"], "url": m["url"]} for m in multi] + extra_barns
 
     with open(os.path.join(OUT, "multi.json"), "w", encoding="utf-8") as f:
         json.dump({"urls": multi_urls}, f, ensure_ascii=False, indent=1)
