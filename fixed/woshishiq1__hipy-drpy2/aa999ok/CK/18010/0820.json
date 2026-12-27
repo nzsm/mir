@@ -7,7 +7,7 @@
 
 "sites":[
 {"key":"T4_豆瓣","name":"豆瓣(T4)","type":4,"api":"https://catbox.n13.club/t9/douban.php","searchable":0,"quickSearch":0},
-{"key":"豆瓣推荐","name":"豆瓣推荐(LFJS)","type":3,"api":"./lib/lf_search3_min.js","searchable":0,"quickSearch":0},
+{"key":"豆瓣推荐","name":"豆瓣推荐(LFJS)","type":3,"api":"https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/aa999ok/CK/18010/lib/lf_search3_min.js","searchable":0,"quickSearch":0},
 {"key":"T4_预告","name":"预告(T4)","type":4,"api":"https://catbox.n13.club/t9/yugaopian.php","searchable":0,"quickSearch":0},
 
 {"key":"急救教学","name":"急救教学","type":4,"api":"https://catbox.n13.club/t9/jijiu.php","searchable":0,"quickSearch":0},
@@ -18,15 +18,15 @@
 {"key":"软件教程","name":"软件教程","type":4,"api":"https://catbox.n13.club/t9/bili.php?id=软件教程","searchable":0,"quickSearch":0},
 {"key":"T4_企鹅体育","name":"企鹅体育(T4)","type":4,"api":"https://catbox.n13.club/t9/qietiyu.php","searchable":0,"quickSearch":0},
 {"key":"T4_360看球","name":"360看球(T4)","type":4,"api":"https://catbox.n13.club/t9/360kq.php","searchable":0,"quickSearch":0},
-{"key":"好趣网","name":"电视 | 好趣网[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E5%A5%BD%E8%B6%A3%E7%BD%91.js","searchable":0,"quickSearch":0},
+{"key":"好趣网","name":"电视 | 好趣网[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E5%A5%BD%E8%B6%A3%E7%BD%91.js","searchable":0,"quickSearch":0},
 {"key":"t42直播转点播","name":"t42直播转点播(T4)","type":4,"api":"http://120.53.102.254/dsp999","searchable":0,"quickSearch":0},
 {"key":"听书博看","name":"听书博看","type":4,"api":"https://catbox.n13.club/t9/bookan.php","searchable":0,"quickSearch":0},
 {"key":"抖音小姐姐","name":"抖音小姐姐","type":4,"api":"http://120.53.102.254/xjj","searchable":0,"quickSearch":0},
-{"key":"drpy_js_虎牙直播","name":"直播 | 虎牙[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.js","searchable":0,"quickSearch":0},
+{"key":"drpy_js_虎牙直播","name":"直播 | 虎牙[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.js","searchable":0,"quickSearch":0},
 {"key":"py_央视","name":"py_央视","type":3,"api":"py_央视","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/py_%E5%A4%AE%E8%A7%86.py","searchable":0,"quickSearch":0},  
 {"key":"T4_糖豆","name":"糖豆(T4)","type":4,"api":"https://catbox.n13.club/t9/tangdou.php","searchable":0,"quickSearch":0},
 
-{"key":"drpy_js_蜻蜓FM","name":"广播 | 蜻蜓FM[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E8%9C%BB%E8%9C%93FM.js","playerType":"2","searchable":0,"quickSearch":0},
+{"key":"drpy_js_蜻蜓FM","name":"广播 | 蜻蜓FM[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E8%9C%BB%E8%9C%93FM.js","playerType":"2","searchable":0,"quickSearch":0},
 {"key":"py_网盘","name":"py_网盘","type":3,"api":"py_网盘","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/py_%E7%BD%91%E7%9B%98.py","searchable":0,"quickSearch":0}, 
 
 
@@ -56,20 +56,20 @@
 
 
 
-{"key":"drpy_js_金牌影视","name":"金牌影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86.js"},
+{"key":"drpy_js_金牌影视","name":"金牌影视[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86.js"},
 {"key":"影视采集","name":"影视采集(T4)","type":4,"api":"https://catbox.n13.club/t9/caiji.php"},
 {"key":"磁力6V","name":"磁力6V(T4)","type":4,"api":"https://catbox.n13.club/t9/6v.php"},  
 {"key": "80S影视","name": "80S影视","jar":"https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/aa999ok/CK/18010/lib/lPlj.js","type": 3,"viewType": 1,"api": "csp_BLSGod","playerType": 1,"searchable": 1,"quickSearch": 1,"filterable": 1},
 {"key":"电影天堂","name":"电影天堂","type":1,"api":"http://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list","searchable":1,"quickSearch":1},
 {"key":"淘片资源","name":"淘片资源","type":0,"api":"https://taopianapi.com/cjapi/mc/vod/xml","searchable":1,"quickSearch":1},
-{"key":"drpy_js_ikanbot","name":"爱看机器人[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/ikanbot3.js"},
-{"key":"drpy_js_磁力熊[磁]","name":"磁力熊[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E7%A3%81%E5%8A%9B%E7%86%8A%5B%E7%A3%81%5D.js"},
-{"key":"drpy_js_低端","name":"低端[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E4%BD%8E%E7%AB%AF.js"},
-{"key":"drpy_js_可可影视","name":"可可影视[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js"},
-{"key":"drpy_js_黑狐影院","name":"黑狐影院[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%BB%91%E7%8B%90%E5%BD%B1%E9%99%A2.js"},
-{"key":"drpy_js_人人影视搜","name":"人人影视搜[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E4%BA%BA%E4%BA%BA%E5%BD%B1%E8%A7%86%E6%90%9C.js"},
-{"key":"drpy_js_魔力高清","name":"魔力高清[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%AD%94%E5%8A%9B%E9%AB%98%E6%B8%85.js"},
-{"key":"drpy_js_网易公版影像","name":"网易公版影像[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js"},
+{"key":"drpy_js_ikanbot","name":"爱看机器人[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/ikanbot3.js"},
+{"key":"drpy_js_磁力熊[磁]","name":"磁力熊[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E7%A3%81%E5%8A%9B%E7%86%8A%5B%E7%A3%81%5D.js"},
+{"key":"drpy_js_低端","name":"低端[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E4%BD%8E%E7%AB%AF.js"},
+{"key":"drpy_js_可可影视","name":"可可影视[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js"},
+{"key":"drpy_js_黑狐影院","name":"黑狐影院[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%BB%91%E7%8B%90%E5%BD%B1%E9%99%A2.js"},
+{"key":"drpy_js_人人影视搜","name":"人人影视搜[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E4%BA%BA%E4%BA%BA%E5%BD%B1%E8%A7%86%E6%90%9C.js"},
+{"key":"drpy_js_魔力高清","name":"魔力高清[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E9%AD%94%E5%8A%9B%E9%AB%98%E6%B8%85.js"},
+{"key":"drpy_js_网易公版影像","name":"网易公版影像[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js"},
 
 
 {"key":"圆涂影视","name":"圆涂影视","type":3,"api":"csp_AppYs","searchable":1,"quickSearch":1,"ext":"http://m51.gotto.top/api.php/v1.vod"},
@@ -375,7 +375,7 @@
 {"key":"AV兄弟","name":"AV兄弟","type": 3,"api":"csp_XBPQ","searchable":0,"quickSearch":0,"ext": {"分类url":"https://avbro.xyz/vodtype/{cateId}-{catePg}/","搜索url":"https://avbro.xyz/vodsearch/-------------/?wd={wd}","分类":"中文字幕$28#日本有码$21#日本无码$22#欧美$23"}},
 {"key":"骑虎影库","name":"骑虎影库","type": 3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"ext": {"分类url":"https://www.1guoc.com/vodtype/{cateId}-{catePg}.html","搜索url":"https://www.1guoc.com/s/-.html?wd={wd}"}},
 {"key":"农夫与少妇", "name":"农夫与少妇", "type":3, "api":"csp_XBPQ","searchable":1, "quickSearch":1, "filterable":1, "ext":{"二次截取":"<ul class=\"img-list-data&&</ul","主页url":"https://nfsf8kj.nfsf-a2.buzz/go","数组":"<li>&&</li>","图片":"data-original=\"&&\"","标题":"title=\"&&\"","副标题":"text-bg-r\">&&</p","简介":"keywords\"*content=\"&&剧情","链接":"href=\"&&\"","跳转播放链接":"urlDecode(var player_*url\":\"&&\")","搜索模式":"1","搜索url":"https://nfsf8kj.nfsf-a2.buzz/go/index.php/vod/search/page/{pg}/wd/{wd}.html","分类二次截取":"<div class=\"row <{menuInfo.key}>-row\">&&激情图区","分类数组":"<a&&/a","分类标题":">&&<","分类ID":"/go/index.php/vod/type/id/&&.html","分类url":"https://nfsf8kj.nfsf-a2.buzz/go/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z"}},  
-{"key":"drpy_js_ss直播","name":"ss直播[js]","type":3,"api":"./lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/ss%E7%9B%B4%E6%92%AD.js","searchable":0,"quickSearch":0}],
+{"key":"drpy_js_ss直播","name":"ss直播[js]","type":3,"api":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/drpy2.min.js","ext":"https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18010/lib/ss%E7%9B%B4%E6%92%AD.js","searchable":0,"quickSearch":0}],
 
 
 

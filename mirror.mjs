@@ -367,7 +367,8 @@ async function main() {
    * 再把配置里的相对路径改成本仓绝对地址（阶段三），配置才是"搬过来就能跑"的。
    */
 
-  const FIELD_RE = /"(spider|ext|jar|js)"\s*:\s*"([^"]{1,400})"/gi;
+  // api 也要管：drpy 系的站点 api 常写成 "./lib/apiv57uukw.js" 这种相对路径，搬过来就 404
+  const FIELD_RE = /"(spider|ext|jar|js|api)"\s*:\s*"([^"]{1,400})"/gi;
 
   /** 拆出"路径部分"和"后面的参数"："./js/a.js;md5;xxx" → ["./js/a.js", ";md5;xxx"]；drpy 的 $$$ 参数同理 */
   function splitRef(v) {
