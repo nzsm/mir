@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-27T22:40:39Z",
+ "generated_at": "2026-12-28T07:24:10Z",
  "counts": {
-  "no-class": 868,
-  "ok": 18718,
-  "needs-ext": 2302,
-  "no-rule": 1282,
+  "no-class": 930,
+  "ok": 18856,
+  "needs-ext": 2313,
+  "no-rule": 1283,
   "unknown": 8593,
-  "no-target": 35
+  "no-target": 32
  },
- "configs": 211,
- "sites": 28179,
- "fixed_files": 17,
+ "configs": 212,
+ "sites": 28379,
+ "fixed_files": 18,
  "groups": {
   "no-class": {
-   "total": 868,
+   "total": 930,
    "by_api": {
-    "csp_XBPQ": 288,
-    "csp_XYQHiker": 15,
+    "csp_XBPQ": 294,
+    "csp_AppV7Amns": 19,
+    "csp_XYQHiker": 18,
     "csp_HBPQ": 14,
+    "csp_Douban": 10,
     "csp_Config": 10,
-    "csp_AppV7Amns": 10,
+    "csp_AppDrama": 10,
     "csp_Wobg": 9,
     "csp_GM": 9,
-    "csp_Douban": 8,
     "csp_XPath": 7,
     "csp_XMVideo": 7,
     "csp_AppGet2": 7,
-    "csp_AppDrama": 7,
     "csp_Kuaikan": 6,
-    "csp_Ikanbot": 6,
-    "csp_LiteApple": 5
+    "csp_App99": 6,
+    "csp_Ikanbot": 6
    },
    "sample": [
     {
@@ -63,6 +63,31 @@
      "why": "jar 内无 XBPQ"
     },
     {
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]墨白",
+     "why": "jar 内无 AppV7Amns"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]唐顥",
+     "why": "jar 内无 AppV7Amns"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]羅密豬",
+     "why": "jar 内无 AppV7Amns"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]歐恩恩",
+     "why": "jar 内无 AppV7Amns"
+    },
+    {
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]始為其",
+     "why": "jar 内无 AppV7Amns"
+    },
+    {
      "cfg": "lib/franksun1211__TXT/c3cb82644e213d2930541663-c3cb8264-1.json",
      "name": "🇨🇳»短剧网[影视]香雅情_HK",
      "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
@@ -87,46 +112,21 @@
      "why": "jar 内无 XYQHiker"
     },
     {
-     "cfg": "lib/woshishiq1__hipy-drpy2/fish-1151215-322eb74e-1.json",
-     "name": "[動漫]動漫巴士",
+     "cfg": "lib/woshishiq1__hipy-drpy2/01e3d12b032b87e2e1f7c278-01e3d12b-1.json",
+     "name": "[點播]农民",
      "fix": "该站单独改指 mirror/_engines/5bb2fe55cf3aa63d0d1c44619f884213.jar（不动同配置其他站）",
      "why": "jar 内无 XYQHiker"
-    },
-    {
-     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
-     "name": "短剧网｜短剧",
-     "why": "jar 内无 HBPQ"
-    },
-    {
-     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
-     "name": "可可｜影视",
-     "why": "jar 内无 HBPQ"
-    },
-    {
-     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
-     "name": "海纳｜影视",
-     "why": "jar 内无 HBPQ"
-    },
-    {
-     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
-     "name": "雪糕｜影视",
-     "why": "jar 内无 HBPQ"
-    },
-    {
-     "cfg": "lib/wen9180__ziyong/spider-03870d6b-1.json",
-     "name": "骚火｜影视",
-     "why": "jar 内无 HBPQ"
     }
    ]
   },
   "no-rule": {
-   "total": 1282,
+   "total": 1283,
    "by_api": {
     "./libs/drpy2.min.js": 634,
     "csp_Wobg": 54,
     "csp_PushShare": 26,
     "csp_XBPQ": 24,
-    "csp_XYQHiker": 16,
+    "csp_XYQHiker": 17,
     "csp_AliShare": 16,
     "./lib/drpy2.min.js": 16,
     "csp_HBPQ": 14,
@@ -217,9 +217,9 @@
    ]
   },
   "no-target": {
-   "total": 35,
+   "total": 32,
    "by_api": {
-    "csp_XBiubiu": 34,
+    "csp_XBiubiu": 31,
     "csp_XPathMacFilter": 1
    },
    "sample": [
@@ -256,10 +256,10 @@
    ]
   },
   "needs-ext": {
-   "total": 2302,
+   "total": 2313,
    "by_api": {
-    "csp_XBPQ": 1767,
-    "csp_AppGet": 352,
+    "csp_XBPQ": 1773,
+    "csp_AppGet": 357,
     "csp_XYQHiker": 113,
     "csp_Config": 38,
     "csp_Wogg": 27,

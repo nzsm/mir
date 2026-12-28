@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T22:38:22Z",
+ "generated": "2026-12-28T07:21:54Z",
  "max_bytes": 1048576,
  "stats": {
   "repos": 11,
   "files": 12078,
   "oversize": 182,
-  "deleted": 0,
+  "deleted": 2,
   "deps": 5591,
   "depsOk": 5591,
   "fixed": 416
@@ -31388,12 +31388,12 @@
    "path": "TVbox/dolphin18/HT19.json",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/franksun1211__TXT/TVbox/dolphin18/HT19.json",
    "name": "TXT · HT19",
-   "size": 61666,
-   "sha": "02de795992403d9659e791eaa7f4649be9d2e7ea",
+   "size": 66085,
+   "sha": "3c77c8fb6893ae65a67d9b3c2214a64f96ee109c",
    "kind": "main",
    "status": "active",
    "firstSeen": "2026-12-27T22:38:22Z",
-   "lastSeen": "2026-12-27T22:38:22Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/franksun1211/TXT/blob/main/TVbox/dolphin18/HT19.json"
   },
   {
@@ -32762,12 +32762,12 @@
    "path": "TVbox/ge6bu6/E8.txt",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/franksun1211__TXT/TVbox/ge6bu6/E8.txt",
    "name": "TXT · E8",
-   "size": 56852,
-   "sha": "dff8d4e13f6292105a5686b4f94f0c622201817d",
+   "size": 56715,
+   "sha": "0de5ea9776b89d6cf506077ad4f5aaf44d82f59a",
    "kind": "main",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T02:27:11Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/franksun1211/TXT/blob/main/TVbox/ge6bu6/E8.txt"
   },
   {
@@ -113233,10 +113233,11 @@
    "size": 1,
    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
    "kind": "other",
-   "status": "active",
+   "status": "deleted",
    "firstSeen": "2026-12-27T01:37:46Z",
    "lastSeen": "2026-12-27T02:27:11Z",
-   "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/catvod/niuer/demo.json"
+   "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/catvod/niuer/demo.json",
+   "note": "上游已删除此文件"
   },
   {
    "key": "woshishiq1/hipy-drpy2/catvod/rex/1.txt",
@@ -113275,10 +113276,11 @@
    "size": 1,
    "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
    "kind": "other",
-   "status": "active",
+   "status": "deleted",
    "firstSeen": "2026-12-27T01:37:46Z",
    "lastSeen": "2026-12-27T02:27:11Z",
-   "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/catvod/xuenai/1.txt"
+   "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/catvod/xuenai/1.txt",
+   "note": "上游已删除此文件"
   },
   {
    "key": "woshishiq1/hipy-drpy2/dr/bili/初中课堂.json",
@@ -159579,12 +159581,12 @@
    "path": "tvbox/lib/iptv_test.m3u",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/iptv_test.m3u",
    "name": "hipy-drpy2 · iptv_test",
-   "size": 444732,
-   "sha": "42c2dea6a02e2bedd6bef33453be3bda5e252047",
+   "size": 433929,
+   "sha": "18333b901649c0c440eef06cd16ca21c064af41c",
    "kind": "playlist",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/lib/iptv_test.m3u"
   },
   {
@@ -159593,12 +159595,12 @@
    "path": "tvbox/lib/iptv_test.txt",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/iptv_test.txt",
    "name": "hipy-drpy2 · iptv_test",
-   "size": 260949,
-   "sha": "98ae188e098eb087fe5133b238f53f97ce384007",
+   "size": 254439,
+   "sha": "0f916362a6a2631ed2170b5f3e7bdbf26d986fe5",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/lib/iptv_test.txt"
   },
   {
@@ -159607,12 +159609,12 @@
    "path": "tvbox/lib/iptv.m3u",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/iptv.m3u",
    "name": "hipy-drpy2 · iptv",
-   "size": 946583,
-   "sha": "877f5f10bf5c4384b45e7fb420a9d10a48b97174",
+   "size": 913236,
+   "sha": "7ed6e18cd153e4417a4e21b219b53ccad869ec54",
    "kind": "playlist",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/lib/iptv.m3u"
   },
   {
@@ -159621,12 +159623,12 @@
    "path": "tvbox/lib/iptv.txt",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/iptv.txt",
    "name": "hipy-drpy2 · iptv",
-   "size": 539892,
-   "sha": "9acfff1fc6cbd1bd3f12309f5e2f0ab22de78bb9",
+   "size": 520849,
+   "sha": "8b8020620ad581b76869a8f537bf1fa3a40019bd",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/lib/iptv.txt"
   },
   {
@@ -160326,12 +160328,12 @@
    "path": "tvbox/py/config/iptv_test_fc.json",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/py/config/iptv_test_fc.json",
    "name": "hipy-drpy2 · iptv_test_fc",
-   "size": 83168,
-   "sha": "0bec55f4084bd835cd90c3552e70d67bb95beb70",
+   "size": 84061,
+   "sha": "5cc1fdfe1dadafff50e73849ee85e4cf8a882103",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/py/config/iptv_test_fc.json"
   },
   {
@@ -160340,12 +160342,12 @@
    "path": "tvbox/py/config/iptv_test.txt",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/py/config/iptv_test.txt",
    "name": "hipy-drpy2 · iptv_test",
-   "size": 161986,
-   "sha": "355b30268e857e8c804785eb48a497efe8104ed1",
+   "size": 162778,
+   "sha": "e5c658a206d0d0f53b5589f462a2ab032eacb6fc",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/tvbox/py/config/iptv_test.txt"
   },
   {
@@ -162481,13 +162483,13 @@
    "path": "wzxxcz/wzxxcz.json",
    "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/wzxxcz/wzxxcz.json",
    "name": "hipy-drpy2 · wzxxcz",
-   "size": 1994611,
-   "sha": "89815b8ad5dc9fd8eaeb3314a247551d6dc9fe0f",
+   "size": 1994474,
+   "sha": "1338b0730f62e947cddbb14af88a7018193fa1bb",
    "kind": "oversize",
    "status": "oversize",
    "local": false,
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/wzxxcz/wzxxcz.json"
   },
   {
@@ -162652,12 +162654,12 @@
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/wzxxcz/xcz.jar",
    "name": "hipy-drpy2 · xcz（规则/引擎）",
    "size": 1769748,
-   "sha": "8390f018a5aee60bedc3572b55ac2ab5d63d9eb7",
+   "sha": "286e22682897a620f045d6d483778c50a6c85f20",
    "kind": "dep",
    "status": "active",
    "local": true,
    "usedBy": 1,
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/wzxxcz/xcz.jar"
   },
   {
@@ -162680,13 +162682,13 @@
    "path": "wzxxcz/xczwzx.json",
    "url": "https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/wzxxcz/xczwzx.json",
    "name": "hipy-drpy2 · xczwzx",
-   "size": 1980859,
-   "sha": "f2aaa0d4f6f314ac32983c6de41c810f69117309",
+   "size": 1980074,
+   "sha": "06baf120876da25db6eb9ca4ec4d98fef49ead0c",
    "kind": "oversize",
    "status": "oversize",
    "local": false,
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T04:30:27Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/woshishiq1/hipy-drpy2/blob/main/wzxxcz/xczwzx.json"
   },
   {
@@ -176575,12 +176577,12 @@
    "path": "tv/iptv4.m3u",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__iptv/tv/iptv4.m3u",
    "name": "iptv · iptv4",
-   "size": 72226,
-   "sha": "a284356bcb79255f756cbd6290a117198dcc01f0",
+   "size": 71802,
+   "sha": "d81618a77a1e1cd348a78ba291413ba9d89610b8",
    "kind": "playlist",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T22:38:22Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/xiaohuonihao/iptv/blob/master/tv/iptv4.m3u"
   },
   {
@@ -176589,12 +176591,12 @@
    "path": "tv/iptv4.txt",
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__iptv/tv/iptv4.txt",
    "name": "iptv · iptv4",
-   "size": 32481,
-   "sha": "7d4a70990f934302d514f9b3b3471ca9a671ad9a",
+   "size": 32482,
+   "sha": "4a920737ebf0409a8fe4b56029915477d3d66fd9",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T22:38:22Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/xiaohuonihao/iptv/blob/master/tv/iptv4.txt"
   },
   {
@@ -176604,11 +176606,11 @@
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__iptv/tv/iptv6.m3u",
    "name": "iptv · iptv6",
    "size": 282,
-   "sha": "98e75a21145059b1e62b24aa894b9dc83d3e5d94",
+   "sha": "354dd2ccae8d7cd529e715afae27b05757d53661",
    "kind": "playlist",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T22:38:22Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/xiaohuonihao/iptv/blob/master/tv/iptv6.m3u"
   },
   {
@@ -176618,11 +176620,11 @@
    "url": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__iptv/tv/iptv6.txt",
    "name": "iptv · iptv6",
    "size": 267,
-   "sha": "49a55a2b9d66b24a0078b8af769917def6dc80d8",
+   "sha": "e36e90b4c812ba95c96c22673f8a95e1648d6c3c",
    "kind": "other",
    "status": "active",
    "firstSeen": "2026-12-27T01:37:46Z",
-   "lastSeen": "2026-12-27T22:38:22Z",
+   "lastSeen": "2026-12-28T07:21:54Z",
    "upstream": "https://github.com/xiaohuonihao/iptv/blob/master/tv/iptv6.txt"
   },
   {
