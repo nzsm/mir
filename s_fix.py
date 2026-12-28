@@ -242,9 +242,9 @@ def main():
         if keep:
             smulti.extend(write_repo(d, keep, "safe"))
     # 两个自建仓（加固重写 / 麻雀）跟着排在最后，别丢
-    for extra in ("gwr.json", "mqtv.json"):
+    extras = {"gwr.json": "加固重写", "mqtv.json": "麻雀", "qie.json": "企鹅体育"}
+    for extra, nm in extras.items():
         if os.path.isfile(os.path.join(OUT, extra)):
-            nm = "加固重写" if extra.startswith("gwr") else "麻雀"
             smulti.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
             multi.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
     json.dump({"urls": multi}, open(os.path.join(OUT, "multi_ok.json"), "w", encoding="utf-8"),
