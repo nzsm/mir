@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T07:24:10Z",
- "configs": 212,
- "sites": 28379,
- "engines": 413,
+ "generated_at": "2026-12-28T13:32:55Z",
+ "configs": 213,
+ "sites": 28477,
+ "engines": 415,
  "counts": {
-  "no-class": 930,
-  "ok": 18856,
-  "needs-ext": 2313,
-  "no-rule": 1283,
+  "no-class": 951,
+  "ok": 18933,
+  "needs-ext": 2324,
+  "no-rule": 1286,
   "unknown": 8593,
-  "no-target": 32
+  "no-target": 31
  },
  "fixed_files": 18,
  "sites_detail": {
@@ -11645,8 +11645,10 @@
    "api": "csp_XBiubiu",
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
-    "unknown"
-   ]
+    "unknown",
+    "no-target"
+   ],
+   "why3": "目标 www.ajeee.com 不可达"
   },
   "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json::csp_biubiu_um": {
    "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
@@ -22775,10 +22777,8 @@
    "api": "csp_XBiubiu",
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
-    "unknown",
-    "no-target"
-   ],
-   "why3": "目标 www.jubaibai.cc 不可达"
+    "unknown"
+   ]
   },
   "lib/franksun1211__TXT/0526B-683bc6be-1.json::csp_biubiu_口袋影院": {
    "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
@@ -68117,10 +68117,8 @@
    "api": "csp_XBiubiu",
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
-    "unknown",
-    "no-target"
-   ],
-   "why3": "目标 www.jubaibai.cc 不可达"
+    "unknown"
+   ]
   },
   "lib/rrzt__homeday/spider2207-fc5ed9cd-1.json::csp_biubiu_LIBVIO": {
    "cfg": "lib/rrzt__homeday/spider2207-fc5ed9cd-1.json",
@@ -211634,6 +211632,839 @@
    "why": "引擎包在外部仓库/中转，本地无法验证",
    "status": [
     "unknown"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::豆瓣": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀韩立更新时间：2026.04.13🎀",
+   "api": "csp_Douban",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::咪视界": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "❄️咪视界┃4K",
+   "api": "http://sspa8.top:8100/php/咪视界.php",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::JD": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🔥热播┃4K",
+   "api": "http://qp.69mini.com/api.php/provide/vod/?ac=list",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::NewGr": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "☁凌云┃秒播",
+   "api": "csp_NewGrAmns",
+   "why": "jar 内无 NewGrAmns",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::csp_appys_臻彩": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😍猫盘┃4K",
+   "api": "csp_AppYsV2",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::云集": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🏆SVIP┃云集4K",
+   "api": "csp_AweSomeGuard",
+   "why": "jar 内无 AweSomeGuard",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::哔哩视频": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🏆哔哩┃4K",
+   "api": "csp_Bilimd",
+   "why": "jar 内无 Bilimd",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::布布": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐷布布┃🈶4K",
+   "api": "./lib/布布.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::奇奇": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😋奇奇┃4K",
+   "api": "./lib/get.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::xsa农民影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🌾柠檬┃秒播",
+   "api": "csp_Wwys",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::不错": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😋不错┃App",
+   "api": "csp_AppGet",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_集百动漫[漫]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🌌集百┃动漫",
+   "api": "http://115.191.55.109:9097/api/集百动漫[漫]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_瓜子[优]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🍉瓜子┃App",
+   "api": "http://115.191.55.109:9097/api/瓜子[优]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::视界": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🍑视界┃App",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::行动": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🥥行动┃App",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::芬奇": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🤖芬奇┃App",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::4K影厅": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🧀未来┃4K",
+   "api": "http://110.42.66.100:12678/api.php",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::茉莉": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐮茉莉┃需签到",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::Symx": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐸木兮┃需激活",
+   "api": "./jars/山有木兮.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::jh短剧--短剧｜星源": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😋聚合┃短剧",
+   "api": "https://xy.183933.xyz/php/jhdj.php/vod",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::星空": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🍿测试┃4K",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::极影": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "☁️极影┃4K",
+   "api": "csp_AppYsV2",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::爱影": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "爱影｜APP",
+   "api": "csp_AppQi",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::爱影4": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "❤爱影┃4K",
+   "api": "csp_AppQi",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::腾讯弹幕": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀腾讯┃4K",
+   "api": "./lib/drpy2.min.js",
+   "why2": "ext 指向的规则文件不存在",
+   "status": [
+    "ok",
+    "no-rule"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::guoguo": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀芒果┃4K",
+   "api": "./lib/drpy2.min.js",
+   "why2": "ext 指向的规则文件不存在",
+   "status": [
+    "ok",
+    "no-rule"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::py_官方采集789": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎃官方┃采集",
+   "api": "https://py.doube.eu.org/v2/spider?site=006849a2c19a6be413be5017be468c63",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::全网": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🥥味精┃官解",
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod/?ac=list",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::n11b": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "金牌｜采集",
+   "api": "http://jp.69mzf.cn/api.php/provide/vod/?ac=list",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::ffy2": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "自建｜采集",
+   "api": "http://ld.69mzf.cn/api.php/provide/vod/?ac=list",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::789": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "789｜采集",
+   "api": "https://www.caiji.cyou/api.php/provide/vod",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::金蝉": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "金蝉｜采集",
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::至臻清风-7": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎉清风┃测试",
+   "api": "http://sspa8.top:8100/php/清风.php",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::csp_T4_摸鱼": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😂摸鱼┃随缘",
+   "api": "http://我不是.摸鱼儿.com/api/feng/moyu.php?token=moyu996",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::恋鱼": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐬恋鱼┃App",
+   "api": "csp_AppFox",
+   "why": "jar 内无 AppFox",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_独播库[优]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🚀独播库┃App",
+   "api": "http://115.191.55.109:9097/api/独播库[优]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::柠檬": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "❤红盒┃秒播",
+   "api": "csp_Nmvod",
+   "why": "jar 内无 Nmvod",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::咕噜画": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🌾咕噜┃App",
+   "api": "https://17264.kstore.space/Appfox.min.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::小羊": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐑小羊┃4K",
+   "api": "csp_AppQi",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::味精移动": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀移动┃4K",
+   "api": "csp_YDjisu",
+   "why": "jar 内无 YDjisu",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::三秋影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀3Q┃4K",
+   "api": "csp_App3Q",
+   "why": "jar 内无 App3Q",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_多多[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀多多┃4K",
+   "api": "http://115.191.55.109:9097/api/多多[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_木偶[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀木偶┃4K",
+   "api": "http://115.191.55.109:9097/api/木偶[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_立播[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀立播┃4K",
+   "api": "http://115.191.55.109:9097/api/立播[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_欧哥[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀欧哥┃4K",
+   "api": "http://115.191.55.109:9097/api/欧哥[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_虎斑[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀虎斑┃4K",
+   "api": "http://115.191.55.109:9097/api/虎斑[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_至臻[盘]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀至臻┃4K",
+   "api": "http://115.191.55.109:9097/api/至臻[盘]?pwd=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::坚果影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🥜坚果┃app",
+   "api": "csp_AppJg",
+   "why": "jar 内无 AppJg",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::黑猫": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😴黑猫┃app",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::韩圈": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🥥韩剧┃app",
+   "api": "csp_Hxq",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::七壹": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🌰七壹┃app",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::王子": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "👑王子┃app",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::热播影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😋热播┃app",
+   "api": "csp_AppRJ",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::闪影": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "👑闪影┃有广告",
+   "api": "csp_AppYsV2",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::瓜子影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🍉瓜子┃app",
+   "api": "csp_Gz360",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_荐片[优]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🍤荐片┃app",
+   "api": "http://115.191.55.109:9097/api/荐片[优]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::金牌影视": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎃金牌┃秒播",
+   "api": "csp_Jpys",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::全剧得": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "❄味精┃秒播",
+   "api": "csp_AppYs",
+   "why": "jar 内无 AppYs",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::老鹰": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🦅蓝鹰┃app",
+   "api": "csp_AppQi",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::麒麟": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐨麒麟┃app",
+   "api": "csp_AppFox",
+   "why": "jar 内无 AppFox",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::段友": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "💧段友┃app",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::baidu_cloud": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "百度网盘",
+   "api": "http://115.191.55.109:7023/api/tvbox/drive/baidu?token=7rR2WatVaVGQdxlqCgiyilNePwHb8gMb",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::tianyi_cloud": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "天翼网盘",
+   "api": "http://115.191.55.109:7023/api/tvbox/drive/tianyi?token=7rR2WatVaVGQdxlqCgiyilNePwHb8gMb",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::知秋": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "👑知秋┃app",
+   "api": "csp_MYzhiqiu",
+   "why": "jar 内无 MYzhiqiu",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::muxi": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎅人人┃app",
+   "api": "csp_HBrenren",
+   "why": "jar 内无 HBrenren",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::农民": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎃旺旺┃秒播",
+   "api": "csp_NongMin",
+   "why": "jar 内无 NongMin",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::金牌影院_js": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "👑金牌┃秒播",
+   "api": "./lib/金牌影院.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::秒看": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "👑秒看┃秒播",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::裤佬EmbyJS": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎀味精┃Emby",
+   "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::ydapp": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "全聚┃影视",
+   "api": "https://gctf.tfdh.top/api.php/provide/vod",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::巧技2k": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "💢聚搜┃1080P-4",
+   "api": "csp_qiao2",
+   "why": "jar 内无 qiao2",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::巧技2": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "😭巧技┃秒播",
+   "api": "csp_qiao2",
+   "why": "jar 内无 qiao2",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::巧技五": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🗻巧计┃影音",
+   "api": "csp_qiao2",
+   "why": "jar 内无 qiao2",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::优优兔": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐰优兔┃APP",
+   "api": "csp_AppGet",
+   "why2": "规则型站点但没有 ext",
+   "status": [
+    "ok",
+    "needs-ext"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::KUlao永乐JS": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🗻永乐┃APP",
+   "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::幸福专线": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "💧采集┃专线",
+   "api": "csp_AppYsV2",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::1905": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "⚡1905┃老片",
+   "api": "csp_Web1905",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::csp_XPath_企鹅体育": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐧企鹅┃直播",
+   "api": "csp_XPath",
+   "why": "jar 内无 XPath",
+   "why2": "ext 指向的规则文件不存在",
+   "status": [
+    "no-class",
+    "no-rule"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::DouyinLive": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎧抖音┃直播",
+   "api": "http://box.52xiaobai.cn/video/DouyinLive?token=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::huya": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐯虎牙┃直播",
+   "api": "http://box.52xiaobai.cn/video/HuyaLive?token=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::88看球": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "⚽️88┃看球",
+   "api": "csp_AweSomeGuard",
+   "why": "jar 内无 AweSomeGuard",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::哔哩合集": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "💻味精┃合集",
+   "api": "csp_Bili",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::csp_Music": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎵MUSIC┃听歌",
+   "api": "csp_Music",
+   "why": "jar 内无 Music",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::酷狗音乐": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🐶酷狗┃大全",
+   "api": "csp_Kugou",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::csp_Kugou": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "酷狗🔹音乐",
+   "api": "csp_Kugou",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::kktd": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "糖豆广场舞",
+   "api": "https://kk.666888.club/vod/cibn_api.php/provide/vod/",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::梨园": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "♨️梨园┃戏曲",
+   "api": "https://gitee.com/monosodium-glutamate/wjwj/raw/master/lib/drpy2.min.js",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::jhdj": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁聚合┃短剧",
+   "api": "http://box.52xiaobai.cn/video/jhdj?token=50721480be241243",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::旺-旺": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁旺仔┃短剧",
+   "api": "https://api.wwzy.tv/api.php/provide/vod/",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_七猫短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁七猫┃短剧",
+   "api": "http://115.191.55.109:9097/api/七猫短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_星芽短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁星芽┃短剧",
+   "api": "http://115.191.55.109:9097/api/星芽短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_牛牛短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁牛牛┃短剧",
+   "api": "http://115.191.55.109:9097/api/牛牛短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_番茄短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁番茄┃短剧",
+   "api": "http://115.191.55.109:9097/api/番茄短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_西饭短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁西饭┃短剧",
+   "api": "http://115.191.55.109:9097/api/西饭短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::drpyS_软鸭短剧[短]": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁软鸭┃短剧",
+   "api": "http://115.191.55.109:9097/api/软鸭短剧[短]?pwd=ca33ff3f40e73f22",
+   "status": [
+    "ok"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::甜圈短剧": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁甜圈┃短剧",
+   "api": "csp_TianquanDJ",
+   "why": "jar 内无 TianquanDJ",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::锦鲤短剧": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🎁锦鲤┃短剧",
+   "api": "csp_JinliDJ",
+   "why": "jar 内无 JinliDJ",
+   "status": [
+    "no-class"
+   ]
+  },
+  "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json::豆瓣4": {
+   "cfg": "lib/woshishiq1__hipy-drpy2/xcz-5b8eead2-1.json",
+   "name": "🏆味精影院🏆",
+   "api": "csp_Douban",
+   "status": [
+    "ok"
    ]
   },
   "lib/woshishiq1__hipy-drpy2/xcz-675188d9-1.json::豆瓣": {
