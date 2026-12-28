@@ -176,6 +176,7 @@ def main():
     for d, st, top_spider, fn in grouped:
         it = dict(st)
         it["_sp"] = st.get("spider") or top_spider
+        it["_d"] = d
         rows.append(it)
 
     # key 去重：上游大量站共用同 key，播放器按 key 索引会互相覆盖 → 表现为"打开有分类没内容"
@@ -192,43 +193,68 @@ def main():
         else:
             used.add(k)
 
-    def write_pages(items, prefix, label):
-        multi = []
-        for i in range(0, len(items), PAGE):
-            chunk = items[i:i + PAGE]
-            head = chunk[0]["_sp"]
+    def write_repo(d, items, prefix):
+        """一个仓一份：仓名保持原样，站多的仓才切片（标的 1/2 页）"""
+        label = d.split("__")[-1]
+        cnt = {}
+        for it in items:
+            cnt[it["_sp"]] = cnt.get(it["_sp"], 0) + 1
+        head = max(cnt, key=cnt.get)
+        out = []
+        pages = [items[i:i + PAGE] for i in range(0, len(items), PAGE)]
+        for i, chunk in enumerate(pages, 1):
             page = []
             for it in chunk:
                 it = dict(it)
                 sp = it.pop("_sp")
+                it.pop("_d", None)
                 if sp != head:
                     it["spider"] = sp
                 page.append(it)
-            n = i // PAGE + 1
-            fn = f"{prefix}-{n:03d}.json"
-            os.makedirs(OKLIB, exist_ok=True)
+            fn = f"{prefix}.json" if len(pages) == 1 else f"{prefix}-{i}.json"
+            pdir = os.path.join(OKLIB, d)
+            os.makedirs(pdir, exist_ok=True)
             json.dump({"spider": head, "sites": page},
-                      open(os.path.join(OKLIB, fn), "w", encoding="utf-8"),
+                      open(os.path.join(pdir, fn), "w", encoding="utf-8"),
                       ensure_ascii=False, separators=(",", ":"))
-            multi.append({"name": f"{label}{n:02d}（{len(page)}站）",
-                          "url": f"{BASE}/ok_lib/{fn}"})
-        return multi
+            nm = f"{label}（{len(items)}站）" + ("" if len(pages) == 1 else f" 第{i}/{len(pages)}页")
+            out.append({"name": nm, "url": f"{BASE}/ok_lib/{d}/{fn}"})
+        return out
 
-    multi = write_pages(rows, "ok", "线路")
+    # 按仓聚合：跟着 multi.json 的 10 条走，第 1 条就是大仓，不会一进来看到小仓
+    repos = {}
+    for it in rows:
+        repos.setdefault(it["_d"], []).append(it)
+    multi = []
+    for d, items in sorted(repos.items(), key=lambda x: -len(x[1])):
+        multi.extend(write_repo(d, items, "ok"))
     json.dump({"urls": multi}, open(os.path.join(OUT, "multi_ok.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     open(os.path.join(OUT, "multi_ok.txt"), "w", encoding="utf-8").write(
         "\n".join(m["url"] for m in multi))
 
-    # 更稳的一层：只用本仓引擎包（不依赖任何第三方服务器）
-    safe = [it for it in rows if str(it["_sp"]).startswith(BASE)]
-    smulti = write_pages(safe, "safe", "稳线")
+    # 最稳版：仓内只留本仓引擎包（不依赖第三方服务器）
+    smulti = []
+    for d, items in sorted(repos.items(), key=lambda x: -len(x[1])):
+        keep = [it for it in items if str(it["_sp"]).startswith(BASE)]
+        if keep:
+            smulti.extend(write_repo(d, keep, "safe"))
+    # 两个自建仓（加固重写 / 麻雀）跟着排在最后，别丢
+    for extra in ("gwr.json", "mqtv.json"):
+        if os.path.isfile(os.path.join(OUT, extra)):
+            nm = "加固重写" if extra.startswith("gwr") else "麻雀"
+            smulti.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
+            multi.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
+    json.dump({"urls": multi}, open(os.path.join(OUT, "multi_ok.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
     json.dump({"urls": smulti}, open(os.path.join(OUT, "multi_safe.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+    open(os.path.join(OUT, "multi_ok.txt"), "w", encoding="utf-8").write(
+        "\n".join(m["url"] for m in multi))
     open(os.path.join(OUT, "multi_safe.txt"), "w", encoding="utf-8").write(
         "\n".join(m["url"] for m in smulti))
-    print(f"干净入口：{len(multi)} 条 / {len(rows)} 站 → dist/multi_ok.json")
-    print(f"最稳入口：{len(smulti)} 条 / {len(safe)} 站 → dist/multi_safe.json")
+    print(f"干净入口：{len(multi)} 条 → dist/multi_ok.json")
+    print(f"最稳入口：{len(smulti)} 条 → dist/multi_safe.json")
 
     json.dump(stat, open(os.path.join(OUT, "ok_summary.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
