@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T13:32:55Z",
+ "generated_at": "2026-12-28T22:59:48Z",
  "counts": {
   "no-class": 951,
   "ok": 18933,
   "needs-ext": 2324,
   "no-rule": 1286,
   "unknown": 8593,
-  "no-target": 31
+  "no-target": 37
  },
  "configs": 213,
  "sites": 28477,
@@ -217,20 +217,15 @@
    ]
   },
   "no-target": {
-   "total": 31,
+   "total": 37,
    "by_api": {
-    "csp_XBiubiu": 30,
+    "csp_XBiubiu": 36,
     "csp_XPathMacFilter": 1
    },
    "sample": [
     {
      "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
      "name": "搜狗影院",
-     "why": "引擎包在外部仓库/中转，本地无法验证"
-    },
-    {
-     "cfg": "lib/franksun1211__TVBOX/jar0820-c09f9b4f-1.json",
-     "name": "耐克TV",
      "why": "引擎包在外部仓库/中转，本地无法验证"
     },
     {
@@ -246,6 +241,11 @@
     {
      "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
      "name": "在线之家",
+     "why": "引擎包在外部仓库/中转，本地无法验证"
+    },
+    {
+     "cfg": "lib/franksun1211__TXT/0526B-683bc6be-1.json",
+     "name": "骚火电影",
      "why": "引擎包在外部仓库/中转，本地无法验证"
     },
     {
