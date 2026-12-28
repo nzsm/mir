@@ -144,6 +144,9 @@ def main():
                      "missing_sites": miss_sites[:400]}
         if changed_engine or fixed_alias or stripped:
             json.dump(cfg, open(f, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        # 另存一个换过名的副本来绕开 raw CDN 的旧缓存（同一路径改了内容，raw 会一直给旧版）
+        json.dump(cfg, open(os.path.join(os.path.dirname(f), "fixed.json"), "w", encoding="utf-8"),
+                  ensure_ascii=False, separators=(",", ":"))
         print("  %-28s 类%3d 站%5d 大小写修正%4d 剥中转%4d 缺类站%4d %s"
               % (repo, len(cs), len(cfg.get("sites") or []), fixed_alias, stripped,
                  len(miss_sites), "（换引擎）" if changed_engine else ""))
