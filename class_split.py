@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "dist")
 BASE = "https://raw.githubusercontent.com/nzsm/mir/main"
 PROXY = re.compile(r"^https?://(gh-proxy\.org|gh-proxy\.com|ghfast\.top|ghproxy\.net|ghproxy\.link)/", re.I)
-MAX_PER = 800
+MAX_PER = 1200
 
 
 def main():
@@ -48,7 +48,7 @@ def main():
             if not a.startswith("csp_"):
                 continue
             k = a[4:]
-            sig = (st.get("key"), st.get("name"), k)
+            sig = (st.get("key"), st.get("name"), a)
             if sig in seen:
                 continue
             seen.add(sig)
@@ -107,6 +107,19 @@ def main():
             if total_parts > 1:
                 nm = "类仓·%s（%s 第%d/%d，%d站）" % (rep[:10], name[:12], i // MAX_PER + 1, total_parts, len(ch))
             rows.append((nm, part, len(ch)))
+
+    if remain:
+        ch = [dict(x) for x in remain]
+        for x in ch:
+            x["api"] = "csp_" + (x["_k"] or "")
+            x.pop("_k", None); x.pop("_repo", None)
+        anyp = order[0][0] if order else None
+        conf = {"spider": "%s/%s" % (BASE, os.path.relpath(anyp, ROOT).replace(os.sep, "/")) if anyp else "",
+                "sites": ch}
+        json.dump(conf, open(os.path.join(OUT, "class_lib", "_rest.json"), "w", encoding="utf-8"),
+                  ensure_ascii=False, separators=(",", ":"))
+        rows.append(("类仓·缺类待补（无任何包可跑，%d站）" % len(ch), "_rest", len(ch)))
+        print("缺类待补仓", len(ch), "站")
 
     json.dump({"urls": [{"name": r[0], "url": "%s/dist/class_lib/%s.json" % (BASE, r[1])} for r in rows]},
               open(os.path.join(OUT, "class_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
