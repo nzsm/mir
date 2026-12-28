@@ -20,7 +20,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "dist")
 OKLIB = os.path.join(ROOT, "ok_lib")
-PAGE = 1200
+PAGE = 5000          # 一个仓一份，不再按站数切片；只有极端大仓才兜底拆
 BASE = "https://raw.githubusercontent.com/nzsm/mir/main"
 
 # 这些引擎完全依赖 ext 里的规则，没 ext 就是空壳
@@ -217,7 +217,9 @@ def main():
             json.dump({"spider": head, "sites": page},
                       open(os.path.join(pdir, fn), "w", encoding="utf-8"),
                       ensure_ascii=False, separators=(",", ":"))
-            nm = f"{label}（{len(items)}站）" + ("" if len(pages) == 1 else f" 第{i}/{len(pages)}页")
+            nm = label if len(pages) == 1 else f"{label}（{len(items)}站 第{i}/{len(pages)}页）"
+            if len(pages) == 1:
+                nm = f"{label}（{len(items)}站）"
             out.append({"name": nm, "url": f"{BASE}/ok_lib/{d}/{fn}"})
         return out
 
