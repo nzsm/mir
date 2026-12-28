@@ -12,6 +12,8 @@ on:
       - "health.py"
       - "gen_engine_map.py"
       - "guard_map.py"
+      - "net_check.py"
+      - "s_fix.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -51,11 +53,18 @@ jobs:
       - name: 生成加固站点清单
         run: python3 guard_map.py
 
+      - name: 域名体检（DNS 判死 / HTTP 判活）
+        continue-on-error: true
+        run: python3 net_check.py
+
+      - name: 站点级修（补 ext、key 去重、剔 PY/死链/坏引擎）+ 出干净入口
+        run: python3 s_fix.py
+
       - name: 提交变化
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A mirror dist fixed fixed_health lib 2>/dev/null || true
+          git add -A mirror dist fixed fixed_health fixed_ok lib ok_lib 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "本轮没有变化"
             exit 0
