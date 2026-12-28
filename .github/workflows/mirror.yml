@@ -14,6 +14,7 @@ on:
       - "guard_map.py"
       - "net_check.py"
       - "s_fix.py"
+      - "dead_report.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -59,6 +60,9 @@ jobs:
 
       - name: 站点级修（补 ext、key 去重、剔 PY/死链/坏引擎）+ 出干净入口
         run: python3 s_fix.py
+
+      - name: 出死站中文清单
+        run: python3 dead_report.py
 
       - name: 提交变化
         run: |
