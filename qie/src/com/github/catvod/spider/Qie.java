@@ -93,7 +93,9 @@ public class Qie extends Spider {
             return "{\"list\":[{\"vod_id\":\"" + esc(id) + "\",\"vod_name\":\""
                     + esc(name) + "\",\"vod_pic\":\"" + esc(pic) + "\",\"vod_content\":\"当前未开播\"}]}";
         }
-        String play = esc(game + "$" + hls);
+        // 注意：hls_url 的签名（timestamp/secret/token）只有约 10 秒有效期，
+        // 所以这里只放房间号，播放时再去现场换新链接，否则播放器拿到时已 403。
+        String play = esc(game + "$" + id);
         return "{\"list\":[{\"vod_id\":\"" + esc(id) + "\",\"vod_name\":\"" + esc(name)
                 + "\",\"vod_pic\":\"" + esc(pic) + "\",\"type_name\":\"" + esc(game)
                 + "\",\"vod_remarks\":\"" + esc(nick) + "\",\"vod_content\":\"\""
@@ -107,8 +109,19 @@ public class Qie extends Spider {
 
     @Override
     public String playerContent(String flag, String id, List<String> vipFlags) {
-        return "{\"parse\":0,\"jx\":0,\"url\":\"" + esc(id) + "\",\"header\":{\"Referer\":\""
-                + REFERER + "\",\"User-Agent\":\"" + UA + "\"}}";
+        // id 是房间号：现场换一次新签名链接（有效期约 10 秒，必须即取即播）
+        String roomId = id == null ? "" : id.trim();
+        if (roomId.contains("$")) roomId = roomId.substring(roomId.lastIndexOf('$') + 1);
+        String html = get("https://m.live.qq.com/" + roomId, REFERER);
+        String hls = pick(html, "\"hls_url\"\\s*:\\s*\"([^\"]{1,600})\"");
+        if (!hls.isEmpty()) {
+            hls = hls.replace("\\/", "/");
+            return "{\"parse\":0,\"jx\":0,\"url\":\"" + esc(hls) + "\",\"header\":{\"Referer\":\""
+                    + REFERER + "\",\"User-Agent\":\"" + UA + "\"}}";
+        }
+        // 抓不到（未开播/已结束）→ 让播放器去嗅探直播间页面
+        return "{\"parse\":1,\"jx\":1,\"url\":\"https://m.live.qq.com/" + esc(roomId)
+                + "\",\"header\":{\"Referer\":\"" + REFERER + "\",\"User-Agent\":\"" + UA + "\"}}";
     }
 
     // ---------------- 工具 ----------------
