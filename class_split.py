@@ -92,7 +92,7 @@ def main():
 
     os.makedirs(os.path.join(OUT, "class_lib"), exist_ok=True)
     rows = []
-    for p, bn in order:
+    for pi, (p, bn) in enumerate(order, 1):
         got = assign[p]
         cs = pool.get(p) or {c.lower(): c for c in pk[p]}
         # 类名改成包里真实大小写
@@ -114,10 +114,11 @@ def main():
             json.dump(conf, open(os.path.join(OUT, "class_lib", part + ".json"), "w", encoding="utf-8"),
                       ensure_ascii=False, separators=(",", ":"))
             total_parts = (len(got) + MAX_PER - 1) // MAX_PER
-            nm = "类仓·%s（%s，%d站）" % (rep[:10], name[:14], len(ch))
+            label = rep.split("__")[0][:14] or name[:12]
+            nm = "类仓%d·%s（%d站）" % (pi, label, len(ch))
             if total_parts > 1:
-                nm = "类仓·%s（%s 第%d/%d，%d站）" % (rep[:10], name[:12], i // MAX_PER + 1, total_parts, len(ch))
-            rows.append((nm, part, len(ch)))
+                nm = "类仓%d·%s 第%d/%d（%d站）" % (pi, label, i // MAX_PER + 1, total_parts, len(ch))
+            rows.append((nm, part, len(ch), p))
 
     if remain:
         ch = [dict(x) for x in remain]
