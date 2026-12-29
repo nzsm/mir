@@ -42,6 +42,14 @@ jobs:
           MIR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node mirror.mjs
 
+      - name: 审计缺失的被引用文件（含伪装成 .png/.jpg 的引擎）
+        continue-on-error: true
+        run: python3 dep_audit.py
+
+      - name: 补抓缺失的引擎包（伪装扩展名按文件头识别）
+        continue-on-error: true
+        run: python3 dep_fetch_engines.py
+
       - name: 全库体检 + 修复（缺类补引擎、相对规则内联、打 no-target 标）
         run: python3 health.py --probe
 

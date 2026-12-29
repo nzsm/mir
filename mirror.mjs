@@ -327,7 +327,29 @@ async function main() {
         return;
       }
 
-      const clean = sanitize(buf);
+      // 伪装引擎判定：非文本后缀的文件，只有真是 zip(jar) 或确实是文本才落地，
+    // 纯图片/字体不占仓体积（上游大量 .png 其实是 jar，这条就是为了把它们留下）
+    const textLikeExt = /\.(js|json|py|txt|m3u|m3u8)$/i.test(d.path);
+    if (!textLikeExt) {
+      const isZip = buf.length > 4 && buf[0] === 0x50 && buf[1] === 0x4b && buf[2] === 0x03 && buf[3] === 0x04;
+      if (isZip) {
+        depStats.disguised = (depStats.disguised || 0) + 1;
+        console.log("  ✦ 伪装引擎落地：" + d.path + "（" + Math.round(buf.length / 1024) + "KB）");
+      } else {
+        const head = buf.subarray(0, Math.min(buf.length, 4096));
+        let printable = 0;
+        for (const b of head) {
+          if (b === 9 || b === 10 || b === 13 || (b >= 32 && b <= 126) || b >= 0xc0) printable++;
+        }
+        const looksText = head.length > 0 && printable / head.length > 0.9;
+        if (!looksText) {
+          depStats.skipped++;
+          console.log("  ⤫ 非引擎内容不落地：" + d.path);
+          return;
+        }
+      }
+    }
+    const clean = sanitize(buf);
       if (clean.hit) { stats.masked++; console.log("  ⚠ 脱敏：" + b.path); }
       buf = clean.buf;
       await mkdir(path.dirname(localFile), { recursive: true });
@@ -384,7 +406,10 @@ async function main() {
   function resolveRef(cfgPath, head) {
     const h = (head || "").trim();
     if (!h || h.includes("://") || h.includes("?")) return null;
-    if (!/\.(js|jar|py|json)$/i.test(h)) return null;
+    // 不按扩展名白名单：上游常把引擎改名成 .png/.jpg/.bin 绕过 raw 的类型限制。
+    // 这里只排除明确与引擎无关的文档/图标类后缀，真图片会在下载后用文件头再筛一次。
+    if (!/\.[a-z0-9]{1,8}$/i.test(h)) return null;
+    if (/\.(md|markdown|yml|yaml|html|htm|css|map|svg|woff2?|ttf|otf|ico|gif)$/i.test(h)) return null;
     const dir = path.posix.dirname(cfgPath);
     const joined = path.posix.normalize(path.posix.join(dir === "." ? "" : dir, h));
     return joined.replace(/^\/+/, "");
@@ -415,7 +440,9 @@ async function main() {
       const t = tree && tree.get(tgt);
       if (!t) continue; // 仓里根本没这个文件 → 不是本地文件引用，原样不动
       const depKey = it.repo + "\u0000" + tgt;
-      const limit = /\.jar$/i.test(tgt) ? CONFIG.DEP_MAX_JAR : CONFIG.DEP_MAX_CODE;
+      // spider 字段或非文本后缀 → 一律按引擎上限（伪装引擎 .png/.jpg/.bin 也在此列）
+      const textLike = /\.(js|json|py|txt|m3u|m3u8)$/i.test(tgt);
+      const limit = (field === "spider" || !textLike) ? CONFIG.DEP_MAX_JAR : CONFIG.DEP_MAX_CODE;
       const localizable = t.size > 0 && t.size <= limit;
       refs.push({ field, value, head, tail, tgt, depKey, localizable, size: t.size });
       if (localizable) {
