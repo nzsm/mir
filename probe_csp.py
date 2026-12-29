@@ -46,7 +46,7 @@ with cf.ThreadPoolExecutor(max_workers=40) as ex:
         res.append({"key":s.get("key"),"name":s.get("name"),"api":s.get("api"),"status":st,"size":n})
 print(dict(Counter(r["status"] for r in res)))
 json.dump({"total":len(res),"stat":dict(Counter(r["status"] for r in res)),"rows":res},
-          open(os.path.join(DIST,"csp_rule_probe.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+          open(os.path.join(DIST,"csp_rule_probe3.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for st in ("dead:HTTPError","dead:URLError","not-json","dead:ValueError"):
     n=[r for r in res if r["status"]==st]
     if n: print(st,len(n),"例:",[(r["name"],r["api"]) for r in n[:4]])

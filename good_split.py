@@ -9,10 +9,16 @@ import json, os, glob
 ROOT = os.path.dirname(os.path.abspath(__file__)); DIST = os.path.join(ROOT, "dist")
 BASE = "https://raw.githubusercontent.com/nzsm/mir/main"
 
-ok_csp = {(r["key"], r["api"]) for r in json.load(open(os.path.join(DIST, "csp_rule_probe3.json"), encoding="utf-8"))["rows"]
-          if r["status"] in ("ok", "not-json")}
-ok_col = {(r["key"], r["api"]) for r in json.load(open(os.path.join(DIST, "content_probe.json"), encoding="utf-8"))["rows"]
-          if r["kind"] == "http" and r["status"] == "ok"}
+try:
+    ok_csp = {(r["key"], r["api"]) for r in json.load(open(os.path.join(DIST, "csp_rule_probe3.json"), encoding="utf-8"))["rows"]
+              if r["status"] in ("ok", "not-json")}
+except Exception:
+    raise SystemExit("缺 csp_rule_probe3.json，先跑 probe_csp.py")
+try:
+    ok_col = {(r["key"], r["api"]) for r in json.load(open(os.path.join(DIST, "content_probe.json"), encoding="utf-8"))["rows"]
+              if r["kind"] == "http" and r["status"] == "ok"}
+except Exception:
+    ok_col = set()   # 没跑采集实测就只筛 csp
 
 # 用原中文仓名，不出现哈希
 NAME = {}

@@ -120,13 +120,18 @@ https://raw.githubusercontent.com/nzsm/mir/main/mirror/rrzt__homeday/fuli18.json
 
 编辑 `upstream.json` 的 `repos` 数组，加一条 `{"repo":"owner/name"}`，推上去就会自动跑。去掉某个仓**不会删掉已镜像的文件**（只会停止跟随更新）。
 
-## 入口（现在只认这三个）
+## 入口（现在只认这几个）
 
 ```
-dist/all_index.json   全量：110 仓 / 16233 站（按引擎分仓，缺类已补，路径已绝对化）
-dist/top_index.json   精简：8 仓 / 8521 站（覆盖 52%，不想点太多次就填这个）
-dist/class_index.json 只看 csp 类：75 仓 / 9302 站（其余分入口：js_all_index / py_all_index / collect_ok）
+dist/good_index.json   能开优先：40 仓 / 2871 站（只留实测能出首页的站，日常用这个）
+dist/top_index3.json   精简：8 仓 / 8521 站（按站数排，但没按健康度筛）
+dist/all_index3.json   全量：110 仓 / 16233 站（一站不删，含暂时打不开的）
+dist/class_index3.json 只看 csp 类：75 仓（其余分入口：js_all_index3 / py_all_index3 / collect_ok3）
 ```
+
+v3 这一版做的修复：ext 里 `./lib/x.json`、`./pg/x.json`、`http://127.0.0.1:9978/file/.../x.txt`
+这类相对路径和本机路径，全部换成仓库绝对地址（`dist/lib/`），共修 504 处；
+修完 csp 站里"规则文件能拉到"的从 915 涨到 1058。
 
 **为什么必须分仓**：一个配置文件只能挂一个 spider jar，而 dex 单包方法数上限 65536。
 全库 70 个引擎包合计 30 万方法，实测合并到第 3 个包就 71944 超限，最多合 2 个包只覆盖 64%。

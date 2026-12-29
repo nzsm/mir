@@ -15,6 +15,9 @@ on:
       - "net_check.py"
       - "s_fix.py"
       - "dead_report.py"
+      - "fix_rel_ext2.py"
+      - "probe_csp.py"
+      - "good_split.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -72,6 +75,18 @@ jobs:
       - name: 修坏引擎 + 类名大小写修正 + 缺类清单（不删站）
         continue-on-error: true
         run: python3 fix_engine.py
+
+      - name: 修 ext 相对路径与本机路径（v3）
+        run: python3 fix_rel_ext2.py
+        continue-on-error: true
+
+      - name: 实测 csp 规则可达（决定能开优先入口）
+        run: python3 probe_csp.py
+        continue-on-error: true
+
+      - name: 生成能开优先入口
+        run: python3 good_split.py
+        continue-on-error: true
 
       - name: 出死站中文清单
         run: python3 dead_report.py
