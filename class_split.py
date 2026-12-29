@@ -30,8 +30,15 @@ MAX_PER = 1200
 
 
 def main():
-    pk = pickle.load(open("/tmp/pk.pkl", "rb"))          # 包 -> 类集合
+    pk = pickle.load(open(os.path.join(ROOT, ".cache", "pk.pkl"), "rb"))          # 包 -> 类集合
     pool = {p: {c.lower(): c for c in cs} for p, cs in pk.items()}
+    global_all = set()
+    for cs in pool.values():
+        global_all |= set(cs)
+    alias = {}
+    ap = os.path.join(OUT, "alias.json")
+    if os.path.exists(ap):
+        alias = json.load(open(ap, encoding="utf-8"))
 
     # 收集全库 csp 站
     sites, seen = [], set()
@@ -55,6 +62,10 @@ def main():
             it = dict(st)
             it["api"] = a
             it["_k"] = k.lower()
+            if it["_k"] not in global_all and k in alias:
+                real = alias[k]["cls"]
+                it["api"] = "csp_" + real
+                it["_k"] = real.lower()
             it["_repo"] = repo
             sites.append(it)
     print("全库 csp 站", len(sites))
@@ -111,7 +122,6 @@ def main():
     if remain:
         ch = [dict(x) for x in remain]
         for x in ch:
-            x["api"] = "csp_" + (x["_k"] or "")
             x.pop("_k", None); x.pop("_repo", None)
         anyp = order[0][0] if order else None
         conf = {"spider": "%s/%s" % (BASE, os.path.relpath(anyp, ROOT).replace(os.sep, "/")) if anyp else "",
