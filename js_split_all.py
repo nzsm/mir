@@ -48,6 +48,28 @@ def build_index(repo):
     return m
 
 
+_gidx = None
+
+
+def global_by_name(rel):
+    """跨仓兜底：本仓没有这个文件时，全镜像里按同名找一份（drpy2.min.js 这类通用运行时到处都有）"""
+    global _gidx
+    if _gidx is None:
+        _gidx = {}
+        for dp, _, fns in os.walk(os.path.join(ROOT, "mirror")):
+            for fn in fns:
+                relp = os.path.relpath(os.path.join(dp, fn), ROOT).replace(os.sep, "/")
+                cur = _gidx.get(fn)
+                if cur is None or (relp.count("/"), len(relp)) < (cur.count("/"), len(cur)):
+                    _gidx[fn] = relp
+    bn = posixpath.basename(rel.split("?")[0])
+    p = _gidx.get(bn)
+    if not p:
+        return None
+    q = rel.split("?")[1] if "?" in rel else ""
+    return "%s/%s%s" % (BASE, p, ("?" + q) if q else "")
+
+
 def by_name(repo, rel):
     """兜底：在 mirror/<repo> 下按文件名找同名文件"""
     bn = posixpath.basename(rel.split("?")[0])
@@ -94,17 +116,18 @@ def main():
             it = dict(st)
             # api 相对路径还原
             if a.startswith("./") or a.startswith("../"):
-                na = absify(repo, fname, a) or by_name(repo, a)
+                na = absify(repo, fname, a) or by_name(repo, a) or global_by_name(a)
                 if na:
                     a = na; stat["api_rel_ok"] += 1
                 else:
-                    stat["api_rel_fail"] += 1; continue
+                    stat["api_rel_fail"] += 1
+                    it["_badapi"] = True
             it["api"] = a
             # ext 处理
             if e.startswith("http"):
                 it["ext"] = e; stat["ext_http"] += 1
             elif e.startswith("./") or e.startswith("../"):
-                ne = absify(repo, fname, e) or by_name(repo, e)
+                ne = absify(repo, fname, e) or by_name(repo, e) or global_by_name(e)
                 if ne:
                     it["ext"] = ne; stat["ext_rel_ok"] += 1
                 else:
@@ -119,6 +142,36 @@ def main():
                 it["ext"] = e; stat["ext_raw"] += 1
             it["_repo"] = repo
             sites.append(it)
+    # 借用副本：同一 key 的站在别的仓/别的配置里往往写着绝对地址，
+    # 这份写的是坏掉的相对路径，就把好副本的 api/ext 借过来
+    pool = {}
+    for s in sites:
+        if s["api"].startswith("http"):
+            pool.setdefault(s["key"], []).append(s)
+    byname = {}
+    for s in sites:
+        if s["api"].startswith("http"):
+            byname.setdefault(s.get("name"), []).append(s)
+    for s in sites:
+        if s.get("_badapi"):
+            alt = [x for x in pool.get(s["key"], []) if x is not s]
+            if not alt:
+                alt = [x for x in byname.get(s.get("name"), []) if x is not s]
+            if alt:
+                s["api"] = alt[0]["api"]
+                s.pop("_badapi", None)
+                stat["api_borrowed"] = stat.get("api_borrowed", 0) + 1
+        e = s.get("ext") or ""
+        if e and not e.startswith(("http", "{", "clan://")) and (e.startswith("./") or e.startswith("../")):
+            alt = [x for x in pool.get(s["key"], []) if x is not s and str(x.get("ext") or "").startswith("http")]
+            if not alt:
+                alt = [x for x in byname.get(s.get("name"), []) if x is not s and str(x.get("ext") or "").startswith("http")]
+            if alt:
+                s["ext"] = alt[0]["ext"]
+                stat["ext_borrowed"] = stat.get("ext_borrowed", 0) + 1
+    sites = [s for s in sites if not s.get("_badapi")]
+    for s in sites:
+        s.pop("_badapi", None)
     print("收录 js 站", len(sites), dict(stat))
 
     os.makedirs(os.path.join(OUT, "js_all"), exist_ok=True)
