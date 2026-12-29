@@ -120,19 +120,24 @@ https://raw.githubusercontent.com/nzsm/mir/main/mirror/rrzt__homeday/fuli18.json
 
 编辑 `upstream.json` 的 `repos` 数组，加一条 `{"repo":"owner/name"}`，推上去就会自动跑。去掉某个仓**不会删掉已镜像的文件**（只会停止跟随更新）。
 
-## 多层库（dist/multi.json）
-
-把 11 个上游仓的配置拆开、按引擎重新合起来，做成三层：
+## 入口（现在只认这三个）
 
 ```
-dist/multi.json          第一层：8 个仓（每仓一份主配置，点进去就是站点）
-lib/<仓>/index.json      第二层：该仓的引擎清单（本身就是一份多仓列表）
-lib/<仓>/<引擎>-<md5>-N.json  第三层：同引擎的站点合并去重，单份 ≤1200 站
+dist/all_index.json   全量：110 仓 / 16233 站（按引擎分仓，缺类已补，路径已绝对化）
+dist/top_index.json   精简：8 仓 / 8521 站（覆盖 52%，不想点太多次就填这个）
+dist/class_index.json 只看 csp 类：75 仓 / 9302 站（其余分入口：js_all_index / py_all_index / collect_ok）
 ```
 
-- `dist/multi.json`：8 条，日常用这个，兼容所有播放器（一层多仓）
-- `dist/multi_full.json`：198 条，每仓每个引擎都列出来，一条不落
-- `dist/multi_stat.json`：各仓引擎数、站点数
+**为什么必须分仓**：一个配置文件只能挂一个 spider jar，而 dex 单包方法数上限 65536。
+全库 70 个引擎包合计 30 万方法，实测合并到第 3 个包就 71944 超限，最多合 2 个包只覆盖 64%。
+所以不同爬虫类的站只能各自挂自己的包、分成多个仓。
+
+旧的 `dist/multi.json`（8 条）、`multi_full.json`、`multi_ok.json`、`multi_safe.json`、`ok10.json`、`ok8.json`
+已全部删除并停止产出：它们指向未修的原始合并配置，一个仓只挂 38 类的 jar，
+仓里几百种 csp 站大半缺类，点开就报"地址嗅探错误"。
+
+`dist/multi_stat.json` 仍保留，只是体检统计，不是可填写的入口。
+`lib/<仓>/<引擎>-<md5>-N.json` 属于内部中间层，不再单独对外当入口。
 
 合并规则：同 key 站点只留一次；引擎按 jar 文件内容 md5 归并（同一份 jar 十个路径只算一个引擎）；
 不带 spider 的 csp 站会被丢掉（没有引擎跑不了这类站）；站点字段原样保留，不筛源。
@@ -183,10 +188,8 @@ python3 mk.py https://www.zxzj.run 在线之家
 | PY 脚本站（全仓 411 个包里无 python 运行时） | 127 | 不进 |
 | **多个站共用同一个 key**（播放器按 key 索引会互相覆盖） | 3184 | 现场改 key 去重 |
 
-产出两个入口，都不动原来的 `dist/multi.json`：
-
-- `dist/multi_ok.json`：9 条 / 10359 站，地址实测活、引擎参数齐
-- `dist/multi_safe.json`：5 条 / 5408 站，只用本仓引擎包，不依赖任何第三方服务器（最稳）
+站点级修补（补 ext、标死链、剔失效 py）仍会跑，产物写进 `ok_lib/<仓>/ok.json`，
+但不再拼成 `multi_ok.json` / `multi_safe.json` 这类对外入口——已停用。
 
 `net_check.py` 产出 `dist/domain_alive.json`（哪些域名真能打开）和 `dist/domain_dns.json`（哪些域名已经没了）。
 判定只用 DNS 失败当死链铁证；能解析但机房 IP 打不开的（3076 个）不算死，手机可能能开，仍留在全量里。

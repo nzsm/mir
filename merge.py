@@ -211,12 +211,10 @@ def main():
     ]
     multi_urls = [{"name": m["name"], "url": m["url"]} for m in multi] + extra_barns
 
-    with open(os.path.join(OUT, "multi.json"), "w", encoding="utf-8") as f:
-        json.dump({"urls": multi_urls}, f, ensure_ascii=False, indent=1)
-    with open(os.path.join(OUT, "multi_full.json"), "w", encoding="utf-8") as f:
-        json.dump({"urls": [{"name": m["name"], "url": m["url"]} for m in multi_full]}, f, ensure_ascii=False, indent=1)
-    with open(os.path.join(OUT, "multi.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(x["url"] for x in multi_urls) + "\n")
+    # 旧的总库入口（multi.json 及其配套）已停用：那 10 条挂的是未修的原始合并配置，
+    # 一个仓只有一个 38 类的 jar，仓里几百种 csp 站大半缺类点开就报嗅探错误。
+    # 现在的主入口是 dist/all_index.json（按引擎分仓）+ dist/top_index.json。
+    # 统计仍照算，写进 multi_stat.json 供体检用，不再产出可填写的入口。
     with open(os.path.join(OUT, "multi_stat.json"), "w", encoding="utf-8") as f:
         json.dump({"barns": len(multi), "configs": total_files, "sites": total_sites,
                    "parsed": parsed, "unparsable": failed, "dropped_nospider": skipped_nospider,

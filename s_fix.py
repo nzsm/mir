@@ -230,10 +230,7 @@ def main():
     multi = []
     for d, items in sorted(repos.items(), key=lambda x: -len(x[1])):
         multi.extend(write_repo(d, items, "ok"))
-    json.dump({"urls": multi}, open(os.path.join(OUT, "multi_ok.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
-    open(os.path.join(OUT, "multi_ok.txt"), "w", encoding="utf-8").write(
-        "\n".join(m["url"] for m in multi))
+    # 旧入口 multi_ok/multi_safe 已停用（挂的是未修大仓，仓内 csp 站大半缺类）
 
     # 最稳版：仓内只留本仓引擎包（不依赖第三方服务器）
     smulti = []
@@ -247,16 +244,7 @@ def main():
         if os.path.isfile(os.path.join(OUT, extra)):
             smulti.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
             multi.append({"name": f"{nm}", "url": f"{BASE}/dist/{extra}"})
-    json.dump({"urls": multi}, open(os.path.join(OUT, "multi_ok.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
-    json.dump({"urls": smulti}, open(os.path.join(OUT, "multi_safe.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
-    open(os.path.join(OUT, "multi_ok.txt"), "w", encoding="utf-8").write(
-        "\n".join(m["url"] for m in multi))
-    open(os.path.join(OUT, "multi_safe.txt"), "w", encoding="utf-8").write(
-        "\n".join(m["url"] for m in smulti))
-    print(f"干净入口：{len(multi)} 条 → dist/multi_ok.json")
-    print(f"最稳入口：{len(smulti)} 条 → dist/multi_safe.json")
+    print(f"（旧入口已停用）ok 仓 {len(multi)} 条 / safe 仓 {len(smulti)} 条，不再产出 multi_ok/multi_safe")
 
     json.dump(stat, open(os.path.join(OUT, "ok_summary.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

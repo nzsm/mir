@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-28T22:59:48Z",
+ "generated_at": "2026-12-28T07:24:10Z",
  "counts": {
-  "no-class": 951,
-  "ok": 18933,
-  "needs-ext": 2324,
-  "no-rule": 1286,
+  "no-class": 930,
+  "ok": 18856,
+  "needs-ext": 2313,
+  "no-rule": 1283,
   "unknown": 8593,
-  "no-target": 37
+  "no-target": 32
  },
- "configs": 213,
- "sites": 28477,
+ "configs": 212,
+ "sites": 28379,
  "fixed_files": 18,
  "groups": {
   "no-class": {
-   "total": 951,
+   "total": 930,
    "by_api": {
     "csp_XBPQ": 294,
     "csp_AppV7Amns": 19,
@@ -24,7 +24,7 @@
     "csp_AppDrama": 10,
     "csp_Wobg": 9,
     "csp_GM": 9,
-    "csp_XPath": 8,
+    "csp_XPath": 7,
     "csp_XMVideo": 7,
     "csp_AppGet2": 7,
     "csp_Kuaikan": 6,
@@ -120,15 +120,15 @@
    ]
   },
   "no-rule": {
-   "total": 1286,
+   "total": 1283,
    "by_api": {
     "./libs/drpy2.min.js": 634,
     "csp_Wobg": 54,
     "csp_PushShare": 26,
     "csp_XBPQ": 24,
-    "./lib/drpy2.min.js": 18,
     "csp_XYQHiker": 17,
     "csp_AliShare": 16,
+    "./lib/drpy2.min.js": 16,
     "csp_HBPQ": 14,
     "csp_PikPakShare": 12,
     "./js/drpy2.min.js": 11,
@@ -217,9 +217,9 @@
    ]
   },
   "no-target": {
-   "total": 37,
+   "total": 32,
    "by_api": {
-    "csp_XBiubiu": 36,
+    "csp_XBiubiu": 31,
     "csp_XPathMacFilter": 1
    },
    "sample": [
@@ -256,10 +256,10 @@
    ]
   },
   "needs-ext": {
-   "total": 2324,
+   "total": 2313,
    "by_api": {
     "csp_XBPQ": 1773,
-    "csp_AppGet": 368,
+    "csp_AppGet": 357,
     "csp_XYQHiker": 113,
     "csp_Config": 38,
     "csp_Wogg": 27,
