@@ -1,0 +1,46 @@
+{
+ "spider": "",
+ "sites": [
+  {
+   "key": "g030_8008",
+   "name": "CK资源",
+   "type": 1,
+   "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "g030_玉兔",
+   "name": "🆕玉兔vpn",
+   "type": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.485
+   },
+   "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "g030_奥斯卡",
+   "name": "🆕奥斯卡|采集",
+   "type": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "api": "https://aosikazy.com/api.php/provide/vod"
+  },
+  {
+   "key": "g030_滴滴",
+   "name": "🆕滴滴|采集",
+   "type": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "api": "https://api.ddapi.cc/api.php/provide/vod"
+  }
+ ]
+}

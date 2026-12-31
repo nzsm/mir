@@ -1,0 +1,1417 @@
+{
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/f32dec25302e1b48f3992c0bb57372dc.jar",
+ "sites": [
+  {
+   "key": "g007_FourKZN",
+   "name": "️4️⃣4k指南",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "searchable": 1,
+   "changeable": 0,
+   "ext": {
+    "commonConfig": "https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+   }
+  },
+  {
+   "key": "g007_FourKZN_2",
+   "name": "网盘 | 4k指南",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "searchable": 1,
+   "changeable": 0,
+   "ext": {
+    "commonConfig": "./json/peizhi.json"
+   }
+  },
+  {
+   "key": "g007_PushShare",
+   "name": "我的资源分享",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://github.com/franksun1211/TXT/raw/main/LS-main/磁力/tokentemplate.json$$$https://github.com/franksun1211/TXT/raw/main/LS-main/磁力/pushshare.txt$$$db$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   },
+   "jar": "https://github.com/franksun1211/TXT/raw/main/LS-main/磁力/磁力+netflav.jar"
+  },
+  {
+   "key": "g007_车车",
+   "name": "🔞车车",
+   "type": 3,
+   "api": "csp_JavDb",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "http://javdb365.com",
+   "style": {
+    "type": "rect",
+    "ratio": 1.77
+   },
+   "timeout": 60
+  },
+  {
+   "key": "g007_Mogg",
+   "name": "木偶🍁网盘",
+   "type": 3,
+   "api": "csp_Mogg",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "g007_AlistShare",
+   "name": "网盘分享合集",
+   "type": 3,
+   "api": "csp_AlistShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_QuarkShare",
+   "name": "夸克云盘分享",
+   "type": 3,
+   "api": "csp_QuarkShare",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/quarkshare.txt",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_123Share",
+   "name": "123云盘分享",
+   "type": 3,
+   "api": "csp_P123Share",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/123share.txt$$$db$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_189Share",
+   "name": "189云盘分享",
+   "type": 3,
+   "api": "csp_P189Share",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/189share.txt$$$db$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_ThunderShare",
+   "name": "迅雷云盘分享",
+   "type": 3,
+   "api": "csp_ThunderShare",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/thundershare.txt",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_UCShare",
+   "name": "UC云盘分享",
+   "type": 3,
+   "api": "csp_UCShare",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/ucshare.txt$$$db$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_115Share",
+   "name": "115云盘分享",
+   "type": 3,
+   "api": "csp_P115Share",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/115share.txt$$$db$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_SambaShare",
+   "name": "Samba分享",
+   "type": 3,
+   "api": "csp_SambaShare",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/sambashare.txt"
+  },
+  {
+   "key": "g007_Guanying",
+   "name": "观影|网盘|磁力",
+   "type": 3,
+   "api": "csp_Guanying",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.gying.net$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/guanying.txt$$$GUANYING"
+  },
+  {
+   "key": "g007_校长影视",
+   "name": "校长影视|网盘",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://xzyshd.com$$$proxy$$$1"
+  },
+  {
+   "key": "g007_Hmxz",
+   "name": "海绵|网盘",
+   "type": 3,
+   "api": "csp_Hmxz",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://haimian.eu.org/$$$noproxy$$$1$$$./lib/hmxz.txt$$$HMXZ",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Leijing",
+   "name": "雷鲸|网盘",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://leijing.xyz/$$$noproxy$$$1$$$./lib/leijing.txt$$$LEIJING",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Moli",
+   "name": "HDmoli|网盘",
+   "type": 3,
+   "api": "csp_Moli",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.hdmoli.pro/$$$proxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/moli.json"
+  },
+  {
+   "key": "g007_Hdhive",
+   "name": "鸟窝|网盘",
+   "type": 3,
+   "api": "csp_Hdh",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://hdhive.online$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/hdhive.txt"
+  },
+  {
+   "key": "g007_YunPan",
+   "name": "云盘资源|网盘",
+   "type": 3,
+   "api": "csp_YunPan",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_88Pan",
+   "name": "88网盘|网盘搜索",
+   "type": 3,
+   "api": "csp_EightEight",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://662688.xyz$$$",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_盘友圈",
+   "name": "盘友圈|网盘搜索",
+   "type": 3,
+   "api": "csp_Panyq",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$site$$$proxy"
+  },
+  {
+   "key": "g007_秒搜",
+   "name": "秒搜|网盘搜索",
+   "type": 3,
+   "api": "csp_MiaoSou",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Funletu",
+   "name": "趣盘搜|夸克搜索",
+   "type": 3,
+   "api": "csp_Funletu",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_QuarkPanso",
+   "name": "夸克盘搜|夸克搜索",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Panta",
+   "name": "盘Ta|网盘",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.91panta.cn/$$$null$$$1$$$./lib/panta.txt$$$PANTA",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_DaPanSo",
+   "name": "大盘搜|网盘搜索",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://dapanso.com$$$proxy$$$1"
+  },
+  {
+   "key": "g007_PikaSo",
+   "name": "皮卡搜|网盘搜索",
+   "type": 3,
+   "api": "csp_PikaSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.pikaso.top/$$$null",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Qianfan",
+   "name": "千帆|网盘搜索",
+   "type": 3,
+   "api": "csp_Qianfan",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://pan.qianfan.app$$$null$$$./lib/qianfan.txt$$$1"
+  },
+  {
+   "key": "g007_YunSo",
+   "name": "小云搜索|网盘搜索",
+   "type": 3,
+   "api": "csp_YunSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.yunso.net$$$null$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_YunPanOne",
+   "name": "云盘One|网盘搜索",
+   "type": 3,
+   "api": "csp_YunPanOne",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_UP云搜",
+   "name": "阿里|UP云搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "timeout": 30,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_PushShareHD",
+   "name": "PG┃🔞我的资源分享HD",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.HD.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushSharea",
+   "name": "PG┃🔞我的资源分享a",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.a.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushShareb",
+   "name": "PG┃🔞我的资源分享b",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.b.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushSharec",
+   "name": "PG┃🔞我的资源分享c",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.c.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushShared",
+   "name": "PG┃🔞我的资源分享d",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.d.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushSharee",
+   "name": "PG┃🔞我的资源分享e",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.e.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushSharef",
+   "name": "PG┃🔞我的资源分享f",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.f.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushShareg",
+   "name": "PG┃🔞我的资源分享g",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.g.txt$$$db$$$1"
+  },
+  {
+   "key": "g007_PushShare1",
+   "name": "PG┃🔞我的资源分享1",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.1.txt$$$$$1"
+  },
+  {
+   "key": "g007_PushShare2",
+   "name": "PG┃🔞我的资源分享2",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.2.txt$$$$$1"
+  },
+  {
+   "key": "g007_PushShare3",
+   "name": "PG┃🔞我的资源分享3",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.3.txt$$$$$1"
+  },
+  {
+   "key": "g007_PushShare4",
+   "name": "PG┃🔞我的资源分享4",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.4.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力1",
+   "name": "PG┃🔞磁力1",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pushshare.wm1.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力2",
+   "name": "PG┃🔞磁力2",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pushshare.wm2.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力3",
+   "name": "PG┃🔞磁力3",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pushshare.wm3.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力4",
+   "name": "PG┃🔞磁力4",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pushshare.wm4.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力5",
+   "name": "PG┃🔞磁力5",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./lib/pushshare.zw.txt$$$$$1"
+  },
+  {
+   "key": "g007_磁力影视",
+   "name": "PG┃磁力影视",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$./live/磁力.txt$$$$$1"
+  },
+  {
+   "key": "g007_PikPakShare2",
+   "name": "🔞PikPak分享2(vpn)",
+   "type": 3,
+   "api": "csp_PikPakShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pikpakclass.a1.json$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/pikpakclass.a1.json.txt.gz"
+  },
+  {
+   "key": "g007_校长影视_2",
+   "name": "📕校长网盘",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "jar": "https://gitee.com/wuyougouwu/tvsource/raw/master/jar/pg.jar",
+   "ext": "https://agit.ai/alanchaotang/if/raw/branch/main/pg/lib/tokenm.json$$$null$$$1",
+   "timeout": 60
+  },
+  {
+   "key": "g007_Panta_2",
+   "name": "📕盘他网盘",
+   "type": 3,
+   "api": "csp_Panta",
+   "changeable": 0,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "jar": "https://gitee.com/wuyougouwu/tvsource/raw/master/jar/pg.jar",
+   "ext": "https://agit.ai/alanchaotang/if/raw/branch/main/pg/lib/tokenm.json$$$https://www.91panta.cn/$$$null$$$1",
+   "timeout": 60
+  },
+  {
+   "key": "g007_夸克盘搜",
+   "name": "📕夸克网盘",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "changeable": 0,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "jar": "https://gitee.com/wuyougouwu/tvsource/raw/master/jar/pg.jar",
+   "ext": "https://agit.ai/alanchaotang/if/raw/branch/main/pg/lib/tokenm.json",
+   "timeout": 60
+  },
+  {
+   "key": "g007_DaPanSo_2",
+   "name": "📕大盘网盘",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 30,
+   "jar": "https://gitee.com/wuyougouwu/tvsource/raw/master/jar/pg.jar",
+   "ext": "https://agit.ai/alanchaotang/if/raw/branch/main/pg/lib/tokenm.json$$$https://dapanso.com$$$null"
+  },
+  {
+   "key": "g007_校长影视_3",
+   "name": "蓝光🐟校长|弹幕",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$null$$$1"
+  },
+  {
+   "key": "g007_QuarkShare_2",
+   "name": "4K🐟夸克|分享",
+   "type": 3,
+   "api": "csp_QuarkShare",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$http://我不是.摸鱼儿.top/0229/json/quarkshare.txt"
+  },
+  {
+   "key": "g007_ThunderShare_2",
+   "name": "4K🐟迅雷|分享",
+   "type": 3,
+   "api": "csp_ThunderShare",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$http://我不是.摸鱼儿.top/0229/aip/kuakeshare.php"
+  },
+  {
+   "key": "g007_88Pan_2",
+   "name": "🚀88搜|弹幕",
+   "type": 3,
+   "api": "csp_EightEight",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$https://662688.xyz"
+  },
+  {
+   "key": "g007_Funletu_2",
+   "name": "🚀趣盘搜|弹幕",
+   "type": 3,
+   "api": "csp_Funletu",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php"
+  },
+  {
+   "key": "g007_QuarkPanso_2",
+   "name": "🚀夸克搜|弹幕",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php"
+  },
+  {
+   "key": "g007_DaPanSo_3",
+   "name": "🚀大盘搜|弹幕",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$https://dapanso.com$$$null$$$1"
+  },
+  {
+   "key": "g007_Panta_3",
+   "name": "🚀盘它搜|弹幕",
+   "type": 3,
+   "api": "csp_Panta",
+   "jar": "http://我不是.摸鱼儿.top/0229/jar/mypg.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://我不是.摸鱼儿.top/0229/aip/push.php$$$https://www.91panta.cn/$$$null$$$1"
+  },
+  {
+   "key": "g007_Moli_2",
+   "name": "HDmoli┃网盘",
+   "type": 3,
+   "api": "csp_Moli",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.hdmoli.pro/$$$proxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/moli.json"
+  },
+  {
+   "key": "g007_Hdhive_2",
+   "name": "影巢┃网盘",
+   "type": 3,
+   "api": "csp_Hdh",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://hdhive.online$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/hdhive.txt"
+  },
+  {
+   "key": "g007_YunPan_2",
+   "name": "云盘┃网盘",
+   "type": 3,
+   "api": "csp_YunPan",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_Panta_4",
+   "name": "盘Ta┃网盘",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.91panta.cn/$$$null$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_88Pan_3",
+   "name": "88网盘┃搜索",
+   "type": 3,
+   "api": "csp_EightEight",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://662688.xyz$$$",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_盘友圈_2",
+   "name": "盘友圈┃搜索",
+   "type": 3,
+   "api": "csp_Panyq",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$site$$$proxy"
+  },
+  {
+   "key": "g007_秒搜_2",
+   "name": "秒搜┃搜索",
+   "type": 3,
+   "api": "csp_MiaoSou",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Funletu_3",
+   "name": "趣盘夸克┃搜索",
+   "type": 3,
+   "api": "csp_Funletu",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_QuarkPanso_3",
+   "name": "夸克盘搜┃搜索",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_DaPanSo_4",
+   "name": "大盘搜┃搜索",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://dapanso.com$$$proxy$$$1"
+  },
+  {
+   "key": "g007_PikaSo_2",
+   "name": "皮卡搜┃搜索",
+   "type": 3,
+   "api": "csp_PikaSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.pikaso.top/$$$null",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Qianfan_2",
+   "name": "千帆┃搜索",
+   "type": 3,
+   "api": "csp_Qianfan",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://pan.qianfan.app$$$null$$$http://127.0.0.1:9978/file/TVBox/Pg/lib/qianfan.txt$$$1"
+  },
+  {
+   "key": "g007_YunSo_2",
+   "name": "小云搜索┃搜索",
+   "type": 3,
+   "api": "csp_YunSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.yunso.net$$$null$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_YunPanOne_2",
+   "name": "云盘One┃搜索",
+   "type": 3,
+   "api": "csp_YunPanOne",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_FourKZN_3",
+   "name": "4K指南|网盘|磁力",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$http://xuexizhinan.com/$$$noproxy$$$1$$$./lib/4kzn.txt$$$4KZN"
+  },
+  {
+   "key": "g007_Wo4k",
+   "name": "玩偶4K|磁力",
+   "type": 3,
+   "api": "csp_Wo4k",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json",
+   "order_num": 9999
+  },
+  {
+   "key": "g007_PushShare_2",
+   "name": "资源分享",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://daili.korice.eu.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/token.json$$$./json/pushshare.a.txt$$$db$$$1",
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://daili.korice.eu.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar;md5;988ca838860b1f359a048e2b177cd8a0"
+  },
+  {
+   "key": "g007_csp_HDmoli[盘]",
+   "name": "csp_HDmoli[盘]",
+   "type": 3,
+   "api": "csp_Moli",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/moli.json"
+  },
+  {
+   "key": "g007_csp_校长影视[盘]",
+   "name": "csp_校长影视[盘]",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://xzyshd.com$$$proxy$$$1"
+  },
+  {
+   "key": "g007_csp_云盘资源[盘]",
+   "name": "csp_云盘资源[盘]",
+   "type": 3,
+   "api": "csp_YunPan",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_csp_88网盘[盘]",
+   "name": "csp_88网盘[盘][搜]",
+   "type": 3,
+   "api": "csp_EightEight",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://662688.xyz$$$",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_盘友圈[盘]",
+   "name": "csp_盘友圈[盘][搜]",
+   "type": 3,
+   "api": "csp_Panyq",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$site$$$proxy"
+  },
+  {
+   "key": "g007_csp_秒搜[盘]",
+   "name": "csp_秒搜[盘][搜]",
+   "type": 3,
+   "api": "csp_MiaoSou",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_趣盘搜[夸]",
+   "name": "csp_趣盘搜[夸][搜]",
+   "type": 3,
+   "api": "csp_Funletu",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_夸克盘搜[夸]",
+   "name": "csp_夸克盘搜[夸][搜]",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_盘Ta[盘]",
+   "name": "csp_盘Ta[盘]",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.91panta.cn/$$$null$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_大盘搜[盘]",
+   "name": "csp_大盘搜[盘][搜]",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://dapanso.com$$$proxy$$$1"
+  },
+  {
+   "key": "g007_csp_皮卡搜[盘]",
+   "name": "csp_皮卡搜[盘][搜]",
+   "type": 3,
+   "api": "csp_PikaSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.pikaso.top/$$$null",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_千帆[盘]",
+   "name": "csp_千帆[盘][搜]",
+   "type": 3,
+   "api": "csp_Qianfan",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://pan.qianfan.app$$$null$$$./lib/qianfan.txt$$$1"
+  },
+  {
+   "key": "g007_csp_Y小云搜索[盘]",
+   "name": "csp_小云搜索[盘][搜]",
+   "type": 3,
+   "api": "csp_YunSo",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.yunso.net$$$null$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_云盘One[盘]",
+   "name": "csp_云盘One[盘][搜]",
+   "type": 3,
+   "api": "csp_YunPanOne",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$null$$$proxy$$$1"
+  },
+  {
+   "key": "g007_csp_UP云搜",
+   "name": "csp_UP云搜[盘][搜]",
+   "type": 3,
+   "api": "csp_UpYun",
+   "timeout": 30,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_csp_Clg",
+   "name": "🔍csp_磁力狗",
+   "type": 3,
+   "api": "csp_Clg",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://clg.clgvip1.xyz/$$$proxy$$$1"
+  },
+  {
+   "key": "g007_TGYunPan",
+   "name": "TG搜索Local|网盘搜索",
+   "type": 3,
+   "api": "csp_TGYunPanLocal",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://t.me/$$$hao115,guaguale115,dianyingshare,XiangxiuNB,yunpanpan,kuakeyun,zaihuayun,Quark_Movies,alyp_4K_Movies,vip115hot,yunpanshare,ucwangpan,Quark_Share_Channel,Aliyundrive_Share_Channel,shareAliyun,ikiviyyp,wanwansubchat,wangpanziyuan2021,alyp_1,quanziyuanshe$$$proxy$$$1"
+  },
+  {
+   "key": "g007_盘链",
+   "name": "盘链|网盘",
+   "type": 3,
+   "api": "csp_PingLian",
+   "searchable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://www.pinglian.lol$$$$$$0$$$$$$PANLIAN$$$USER$$$PASS"
+  },
+  {
+   "key": "g007_zmi",
+   "name": "蜗牛|网盘",
+   "type": 3,
+   "api": "csp_Zmi",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://www.wn4k.com/$$$proxy$$$1$$$$$$WONIU$$$USER$$$PASS$$$./lib/woniu.txt"
+  },
+  {
+   "key": "g007_csp_Qwmp4",
+   "name": "七味|网盘|磁力",
+   "type": 3,
+   "api": "csp_Qwmp4",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://www.qwmp4.com/$$$noproxy$$$0$$$$$QIWEI"
+  },
+  {
+   "key": "g007_Mogg_2",
+   "name": "木偶哥哥|网盘",
+   "type": 3,
+   "api": "csp_Mogg",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$http://123.666291.xyz/$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$MOGG"
+  },
+  {
+   "key": "g007_HuamuCangShare",
+   "name": "聚影|网盘|磁力",
+   "type": 3,
+   "api": "csp_HuamuCangShare",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://jying.top/$$$noproxy$$$1$$$./lib/huamucang.txt$$$HUAMUCANG$$$USER$$$PASS"
+  },
+  {
+   "key": "g007_Hjzc",
+   "name": "花卷|网盘",
+   "type": 3,
+   "api": "csp_Hjzc",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://www.hjzhencai.top$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$HJZC"
+  },
+  {
+   "key": "g007_Mipan",
+   "name": "觅盘|网盘搜索",
+   "type": 3,
+   "api": "csp_Mipan",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json"
+  },
+  {
+   "key": "g007_Hdhive_3",
+   "name": "影巢|网盘|磁力",
+   "type": 3,
+   "api": "csp_Hdh",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://re0.me$$$proxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/hdhive.txt$$$HDHIVE$$$USER$$$PASS"
+  },
+  {
+   "key": "g007_HDHaven",
+   "name": "栖影|网盘|磁力",
+   "type": 3,
+   "api": "csp_HDHaven",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/tvbox/lib/tokenm.json$$$https://hdhaven.com$$$proxy$$$1$$$./lib/hdhaven.txt$$$hdhaven$$$USER$$$PASS"
+  },
+  {
+   "key": "g007_csp_AlistShare",
+   "name": "🅿小雅分享┃SP",
+   "type": 3,
+   "api": "csp_AlistShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://gh-proxy.com/https://raw.githubusercontent.com/xiaoyaliu00/data/main/update.zip$$$cfg$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Wo4k_2",
+   "name": "🧬玩偶4K┃磁力",
+   "type": 3,
+   "api": "csp_Wo4k",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.wo4k.net/$$$cfg$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json"
+  },
+  {
+   "key": "g007_Guanying_2",
+   "name": "☁观影┃云",
+   "type": 3,
+   "api": "csp_Guanying",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.gying.net$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/guanying.txt$$$GUANYING"
+  },
+  {
+   "key": "g007_csp_XiaoZhang",
+   "name": "☁校长┃云",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://xzyshd.com$$$cfg$$$1"
+  },
+  {
+   "key": "g007_csp_Moli",
+   "name": "☁魔力┃云",
+   "type": 3,
+   "api": "csp_Moli",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.hdmoli.pro/$$$cfg$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/moli.json"
+  },
+  {
+   "key": "g007_Hmxz_2",
+   "name": "☁海绵┃云",
+   "type": 3,
+   "api": "csp_Hmxz",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://haimian.eu.org/$$$noproxy$$$1$$$./pg/hmxz.txt$$$HMXZ",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Leijing_2",
+   "name": "☁雷鲸┃云",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://leijing.xyz/$$$noproxy$$$1$$$./pg/leijing.txt$$$LEIJING",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_Panta_5",
+   "name": "☁盘Ta┃云",
+   "type": 3,
+   "api": "csp_Panta",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.91panta.cn/$$$null$$$1$$$./pg/panta.txt$$$PANTA",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "g007_UP云搜_2",
+   "name": "UP云搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "searchable": 1,
+   "filterable": 0,
+   "switchable": 0,
+   "ext": "clan://XYQTVBox/alitoken.txt"
+  }
+ ]
+}
