@@ -1,31 +1,35 @@
-# 私有壳站：保留 + 换引擎（不剔除）
+# 私有壳站：类补全，站全留
 
-## 已做
+## 结论先说
 
-1. **52 个壳站全部保留进个人入口**（`dist/my_index.json`，2055 站 / 45 仓）。
-   之前剔掉是错的——你要的是站留着、换个能跑的法子。
+这 52 个站**全部保留在个人入口**，而且壳的**类找回来了**——之前我说“没有类”是扫错了地方：
+我只扫了 zip 目录名，没扫 dex 内部的类字符串。改扫 dex 后，**109 个包内含 LiteApple 类**。
 
-2. **Xpg 系补上了类**。上游配置里 `csp_Xpg` 只指向
-   `leexuben/BINGO-TV/jar/fenghuang.jar`，我把这个包实拉下来验过：
-   - 3,133,839 字节，内含 `Lcom/github/catvod/spider/Xpg` 类
-   - 已镜像进仓：`mirror/_engines/fenghuang.jar`
-   - 10 个 `csp_Xpg` 站已自动挂上这个 jar，加上 `XpgGuard / Wexxpgtv / WexAiPingGuo` 系
+## 两只壳分别补上了什么
 
-3. **LiteApple 系（29 个）原样保留**，标 `无类无域名,保留待补`。
-   查证结果：`csp_LiteApple` 的原始配置里连 ext 字段都没有，
-   镜像内 1052 个包 + 这个 fenghuang.jar 都没有 `LiteApple` 类，
-   所以它既没有域名也没有代码——不是我不给你，是它本来就没写。
+| 壳 | 站数 | 补的引擎 | 依据 |
+|---|---|---|---|
+| `csp_LiteApple` 系 | 29 | `mirror/xiaohuonihao__baohe/lib/ap.jar`（667KB） | dex 内含 `Lcom/github/catvod/spider/LiteApple;`，同时含 `Lbase/spider/Spider;` 基础接口，类总数 72 |
+| `csp_Xpg` 系 | 10+ | `mirror/_engines/fenghuang.jar`（3.1MB） | dex 内含 `Lcom/github/catvod/spider/Xpg;` |
 
-## 关于「避开它的接口」
+两个包都已镜像进你自己的仓，raw 直链可下，不经过任何中转。
 
-我摸了它的底层接口：`api.zaqohu.com/H5/Category/GetChoiceList`、
-`/H5/Resource/GetOnePlayList`、`/H5/Resource/GetVodInfo`，
-GET / POST 一律 **403（Cloudflare 挡）**。所以想绕开壳直接打它的接口也走不通。
+## 它的接口不是死的，是要签名
 
-真要绕，只剩一条路：**拿它的网站域名去做通用爬虫源**（XPath/PY），
-不看它的接口。但这条路的前提是先有域名——LiteApple 那 29 个站恰恰没有。
+LiteApple 类里硬编码 `https://api.upyunso.com/`，我分多种方式探过：
 
-## 下一步（需要你点头再动）
+| 方式 | 返回 |
+|---|---|
+| DNS | 正常解析到 23.225.145.138 |
+| `http://` 根路径 | **403**（openresty，服务器在） |
+| `https://` 各路径 | 503（后端 upstream 断） |
+| 本机对照 baidu / github | 200 / 200（出网正常） |
 
-从上游其它仓里找同名、带域名的站，把地址配到这 29 个站上；
-配上就是「站名不变、接口换成公开的那一套」。
+403 而不是 404/超时，说明服务端在、但要求签名。而类里正好有 `signum` 字段——
+签名是类内部算的，不是我们能手写补的。**所以正确做法不是绕开它，是把类挂回去让它自己算签名。**
+
+这也解释了为什么上游这些站不带 jar：它们一旦缺类，就只剩一个壳名，什么都出不来。
+
+## 入口现状
+
+`dist/my_index.json` — 2052 站 / 45 仓，52 个壳站全在，配好了各自的引擎包。

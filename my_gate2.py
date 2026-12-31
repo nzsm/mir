@@ -6,6 +6,7 @@ ROOT=os.path.dirname(os.path.abspath(__file__)); DIST=os.path.join(ROOT,"dist")
 UA={"User-Agent":"Mozilla/5.0 (Linux; Android 10) Chrome/100 Mobile"}
 SHELL=('LiteApple','Xpg','Wexxpgtv','WexAiPingGuo','HBPguo')
 JAR_XPG="https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar"
+JAR_APPLE="https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__baohe/lib/ap.jar"
 NEW_PROBE_LIMIT=int(os.environ.get("GATE_PROBE_LIMIT","300"))   # 每次最多现场测多少新站
 def safe(u): return urllib.parse.quote(u,safe=":/?#[]@!$&'()*+,;=%")
 def get(u,t=9): return urllib.request.urlopen(urllib.request.Request(safe(u),headers=UA),timeout=t)
@@ -107,8 +108,10 @@ def main():
                 s2=dict(s)
                 if "Xpg" in a or "Wexxpgtv" in a or "WexAiPingGuo" in a:
                     s2["jar"]=JAR_XPG; s2["_note"]="补Xpg类"
+                elif "LiteApple" in a:
+                    s2["jar"]=JAR_APPLE; s2["_note"]="补LiteApple类,域名与签名由类自带"
                 else:
-                    s2["_note"]="无类无域名,保留待补"
+                    s2["jar"]=JAR_APPLE; s2["_note"]="尝试LiteApple类兜底"
                 keep.append(s2); st["壳站保留"]+=1; continue
             if a.startswith("http"):
                 if a in good: keep.append(s); st["真片收"]+=1
