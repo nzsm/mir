@@ -1,0 +1,89 @@
+{
+ "name": "ok_jar_69e658",
+ "sites": [
+  {
+   "key": "c024_配置中心",
+   "name": "👨‍🍳‍配置┃中心",
+   "type": 3,
+   "api": "csp_ConfigGuard",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.43
+   }
+  },
+  {
+   "key": "c024_天天",
+   "name": "⛅️天天┃直连",
+   "type": 3,
+   "api": "csp_TianTianGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "site": 1
+   },
+   "timeout": 5
+  },
+  {
+   "key": "c024_小苹果",
+   "name": "🍎苹果┃直连",
+   "type": 3,
+   "api": "csp_XpgGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 5,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar",
+   "_note": "补Xpg类"
+  },
+  {
+   "key": "c024_木偶",
+   "name": "🪵木偶┃在线",
+   "type": 3,
+   "api": "csp_MuouGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "token": "file://TV/ali_token.txt",
+    "cookie": "file://TV/quark_cookie.txt",
+    "uc_cookie": "file://TV/uc_cookie.txt"
+   },
+   "timeout": 25
+  },
+  {
+   "key": "c024_闪电",
+   "name": "🌈闪电┃优浠",
+   "type": 3,
+   "api": "csp_ShanDianGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "token": "file://TV/ali_token.txt",
+    "cookie": "file://TV/quark_cookie.txt",
+    "uc_cookie": "file://TV/uc_cookie.txt"
+   },
+   "timeout": 25
+  },
+  {
+   "key": "c024_至臻",
+   "name": "💌至臻┃在线",
+   "type": 3,
+   "api": "csp_ZhiZhenGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "token": "file://TV/ali_token.txt",
+    "cookie": "file://TV/quark_cookie.txt",
+    "uc_cookie": "file://TV/uc_cookie.txt"
+   },
+   "timeout": 25
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/015/lib/ok.jar"
+}

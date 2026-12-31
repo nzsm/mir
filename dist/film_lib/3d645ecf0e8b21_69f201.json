@@ -1,0 +1,105 @@
+{
+ "name": "3d645ecf0e8b21_69f201",
+ "sites": [
+  {
+   "name": "🔥豆瓣推荐",
+   "key": "c010_Douban",
+   "type": 3,
+   "api": "csp_DoubanAmns",
+   "indexs": 1,
+   "searchable": 0,
+   "filterable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": "./ext/2.aowu"
+  },
+  {
+   "name": "🔗LBV|2K",
+   "key": "c010_Libvio",
+   "type": 3,
+   "api": "csp_LibvioAmns",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "sites": "https://www.libvios.com,https://www.libhd.com,https://www.libvio.life",
+    "filters": ""
+   }
+  },
+  {
+   "name": "⚙️配置中心",
+   "key": "c010_配置中心",
+   "type": 3,
+   "api": "csp_MyConfigAmns",
+   "searchable": 0,
+   "filterable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "name": "😄二小",
+   "key": "c010_二小",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "searchable": 1,
+   "filterable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": {
+    "sites": "http://erxiaofn.click,http://2xiaopan.fun,http://erxiaofn.site,https://www.erixaopan.fun",
+    "filters": "https://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/json/woex.json"
+   }
+  },
+  {
+   "name": "😆虎斑",
+   "key": "c010_虎斑",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "searchable": 1,
+   "filterable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": {
+    "sites": "http://103.45.162.207:20720",
+    "filters": "https://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/json/wohb.json"
+   }
+  },
+  {
+   "name": "🤠至臻",
+   "key": "c010_至臻",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "searchable": 1,
+   "filterable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": {
+    "sites": "http://www.miqk.cc,https://www.zhizhenpan.fun,https://www.mihdr.top,https://mihdr.top",
+    "filters": "https://cnb.cool/aooooowuuuuu/FreeSpider/-/git/raw/main/json/wozz.json"
+   }
+  },
+  {
+   "name": "🍏小苹果",
+   "key": "c010_小苹果",
+   "type": 3,
+   "api": "csp_XpgAmns",
+   "searchable": 1,
+   "filterable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar",
+   "_note": "补Xpg类"
+  },
+  {
+   "name": "📽️LIBVIO",
+   "key": "c010_LIBVIO",
+   "type": 3,
+   "api": "csp_LibvioAmns",
+   "searchable": 1,
+   "filterable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/3d645ecf0e8b21abf01c40f4f70d9df3.jar"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "0408_jar_3be2f8",
+ "sites": [
+  {
+   "key": "c026_天天",
+   "name": "🦢天天1080P",
+   "type": 3,
+   "quickSearch": 1,
+   "api": "csp_AppRJGuard",
+   "jar": "https://xcz.funly.us/wzxm20250421.jar",
+   "ext": "sHR2rlsfjI4L3t4RXQMknxhunFUlA4159TKiKvIPpfcM1xianxebcSLajBbwFymqC+z9WoGzQYbh7FSvh8KdiC0BKF0CalaPaCEMOZm+ClGEeNzXAaR0FnrV04SiB2NK"
+  },
+  {
+   "key": "c026_csp_Wwys",
+   "name": "👨农民1080P",
+   "type": 3,
+   "quickSearch": 1,
+   "api": "csp_WwysGuard",
+   "jar": "https://xcz.funly.us/wzxm20250421.jar",
+   "ext": "https://www.wwgz.cn"
+  },
+  {
+   "key": "c026_小米",
+   "name": "🍄小米┃优浠",
+   "type": 3,
+   "api": "csp_XiaoYiGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "token": "file://TV/ali_token.txt",
+    "cookie": "file://TV/quark_cookie.txt",
+    "uc_cookie": "file://TV/uc_cookie.txt"
+   },
+   "timeout": 25
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/wen9180__ziyong/fengzi/jar/0408.jar"
+}
