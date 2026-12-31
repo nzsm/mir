@@ -1,0 +1,19 @@
+{
+ "name": "⛅️天天┃直连等1站（明文TianTian）",
+ "sites": [
+  {
+   "key": "c024_天天",
+   "name": "⛅️天天┃直连",
+   "type": 3,
+   "api": "csp_TianTian",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "site": 1
+   },
+   "timeout": 5
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/g_spider.jar"
+}

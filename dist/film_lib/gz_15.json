@@ -1,0 +1,20 @@
+{
+ "name": "💌至臻┃在线等1站（待重写）",
+ "sites": [
+  {
+   "key": "c024_至臻",
+   "name": "💌至臻┃在线",
+   "type": 3,
+   "api": "csp_ZhiZhenGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "token": "file://TV/ali_token.txt",
+    "cookie": "file://TV/quark_cookie.txt",
+    "uc_cookie": "file://TV/uc_cookie.txt"
+   },
+   "timeout": 25
+  }
+ ]
+}

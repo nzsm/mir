@@ -1,0 +1,34 @@
+{
+ "name": "💓‍指南┃4K💓‍等3站（待重写）",
+ "sites": [
+  {
+   "key": "c014_二小",
+   "name": "💓‍指南┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiNewXiaoPanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0
+  },
+  {
+   "key": "c014_WexAiPingGuo",
+   "name": "💥苹果┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiPingGuoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar",
+   "_note": "补Xpg类"
+  },
+  {
+   "key": "c014_下饭",
+   "name": "💥下饭┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiJuXiaFanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0
+  }
+ ]
+}
