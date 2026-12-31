@@ -5,6 +5,7 @@ import json,os,glob,re,shutil,collections,urllib.request,urllib.parse,concurrent
 ROOT=os.path.dirname(os.path.abspath(__file__)); DIST=os.path.join(ROOT,"dist")
 UA={"User-Agent":"Mozilla/5.0 (Linux; Android 10) Chrome/100 Mobile"}
 SHELL=('LiteApple','Xpg','Wexxpgtv','WexAiPingGuo','HBPguo')
+JAR_XPG="https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar"
 NEW_PROBE_LIMIT=int(os.environ.get("GATE_PROBE_LIMIT","300"))   # 每次最多现场测多少新站
 def safe(u): return urllib.parse.quote(u,safe=":/?#[]@!$&'()*+,;=%")
 def get(u,t=9): return urllib.request.urlopen(urllib.request.Request(safe(u),headers=UA),timeout=t)
@@ -67,7 +68,7 @@ def main():
         for s in j.get("sites",[]):
             a=str(s.get("api","")).strip()
             if not a: mal+=1; continue
-            if any(k in a for k in SHELL): shells+=1; continue
+            if any(k in a for k in SHELL): shells+=1; continue   # 只计数，后面保留
             if a in bad: short+=1; continue
             ok_http=a.startswith("http")
             ok_misc=(a.startswith("csp_") or a.endswith((".py",".js")) or a.startswith("assets")
@@ -102,7 +103,13 @@ def main():
         for s in j.get("sites",[]):
             a=str(s.get("api","")).strip()
             if a in bad: st["引流不收"]+=1; continue
-            if any(k in a for k in SHELL): st["空壳不收"]+=1; continue
+            if any(k in a for k in SHELL):
+                s2=dict(s)
+                if "Xpg" in a or "Wexxpgtv" in a or "WexAiPingGuo" in a:
+                    s2["jar"]=JAR_XPG; s2["_note"]="补Xpg类"
+                else:
+                    s2["_note"]="无类无域名,保留待补"
+                keep.append(s2); st["壳站保留"]+=1; continue
             if a.startswith("http"):
                 if a in good: keep.append(s); st["真片收"]+=1
                 else: st["未实测待验"]+=1

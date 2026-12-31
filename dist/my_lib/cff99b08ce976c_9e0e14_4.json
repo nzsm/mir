@@ -2144,6 +2144,17 @@
    "filterable": 1
   },
   {
+   "key": "c004_小苹果",
+   "name": "小苹果｜影视",
+   "type": 3,
+   "api": "csp_Xpg",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar",
+   "_note": "补Xpg类"
+  },
+  {
    "key": "c004_新视觉",
    "name": "新视觉｜影视",
    "type": 3,
@@ -2379,6 +2390,21 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/18012/lib/%E5%85%A8%E8%83%BD%E9%AB%98%E6%B8%85.json"
+  },
+  {
+   "key": "c004_小苹果弹幕版",
+   "name": "拾光☪苹果",
+   "type": 3,
+   "api": "csp_Xpg",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "danmu": true
+   },
+   "timeout": 10,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/fenghuang.jar",
+   "_note": "补Xpg类"
   },
   {
    "key": "c004_茶狐杯",
