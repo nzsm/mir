@@ -1,0 +1,57 @@
+{
+ "name": "美剧迷｜磁力等5站",
+ "sites": [
+  {
+   "key": "c001_美剧迷",
+   "name": "美剧迷｜磁力",
+   "type": 3,
+   "api": "csp_MeijuMi",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "c004_美剧迷",
+   "name": "🧲美剧|磁力",
+   "type": 3,
+   "api": "csp_MeijuMi",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "c003_美剧迷",
+   "name": "美剧迷|网盘",
+   "type": 3,
+   "api": "csp_MeijuMi",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1"
+  },
+  {
+   "key": "c004_csp_美剧迷[盘]",
+   "name": "csp_美剧迷[盘]",
+   "type": 3,
+   "api": "csp_MeijuMi",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1"
+  },
+  {
+   "key": "c003_csp_XYQHikerAL_阿里云盘网",
+   "name": "📀阿里云盘(搜索)",
+   "type": 3,
+   "api": "csp_XYQHikerAL",
+   "playerType": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/%E6%97%A0%E5%BF%A7/Hk/XYQHiker/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98%E7%BD%91.json"
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/pk12_83.jar"
+}

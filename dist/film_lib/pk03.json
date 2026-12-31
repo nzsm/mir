@@ -1,0 +1,25 @@
+{
+ "name": "苹果|弹幕等2站",
+ "sites": [
+  {
+   "key": "c013_天天_2",
+   "name": "苹果|弹幕",
+   "type": 3,
+   "api": "csp_HBPguo",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__baohe/lib/ap.jar",
+   "_note": "尝试LiteApple类兜底"
+  },
+  {
+   "key": "c013_苹果_2",
+   "name": "苹果|弹幕(2)",
+   "type": 3,
+   "api": "csp_HBPguo",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/xiaohuonihao__baohe/lib/ap.jar",
+   "_note": "尝试LiteApple类兜底"
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/pk03_custom_spider.jar"
+}

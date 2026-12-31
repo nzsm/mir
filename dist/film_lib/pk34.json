@@ -1,0 +1,36 @@
+{
+ "name": "夸克盘搜|夸克搜索等2站",
+ "sites": [
+  {
+   "key": "c009_QuarkPanso",
+   "name": "夸克盘搜|夸克搜索",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "c009_csp_夸克盘搜[夸]",
+   "name": "csp_夸克盘搜[夸][搜]",
+   "type": 3,
+   "api": "csp_QuarkPanso",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/pk34_XBPQ2.jar"
+}

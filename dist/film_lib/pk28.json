@@ -1,0 +1,56 @@
+{
+ "name": "LIBVIO|网盘等5站",
+ "sites": [
+  {
+   "key": "c004_LIBVIO",
+   "name": "LIBVIO|网盘",
+   "type": 3,
+   "api": "csp_Libvio",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$http://www.libvio.mov/$$$noproxy$$$1"
+  },
+  {
+   "key": "c004_csp_Libvio[盘]",
+   "name": "csp_LIBVIO[盘]",
+   "type": 3,
+   "api": "csp_Libvio",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.libvio.fun/$$$null"
+  },
+  {
+   "key": "c009_至臻",
+   "name": "至臻|4k网盘",
+   "type": 3,
+   "playerType": 2,
+   "api": "csp_Mogg",
+   "ext": {
+    "site": "https://mihdr.top"
+   }
+  },
+  {
+   "key": "c009_二小",
+   "name": "二小|4k网盘",
+   "type": 3,
+   "playerType": 2,
+   "api": "csp_Mogg",
+   "ext": {
+    "site": "https://xhww.net"
+   }
+  },
+  {
+   "key": "c009_Mogg",
+   "name": "木偶🍁网盘",
+   "type": 3,
+   "api": "csp_Mogg",
+   "searchable": 1,
+   "changeable": 1
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/_engines/pk28_g_custom_spider.jar"
+}
