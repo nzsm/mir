@@ -18,6 +18,7 @@ on:
       - "fix_rel_ext2.py"
       - "probe_csp.py"
       - "good_split.py"
+      - "short_split.py"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -86,6 +87,10 @@ jobs:
 
       - name: 生成能开优先入口
         run: python3 good_split.py
+        continue-on-error: true
+
+      - name: 按实测时长剔出短引流站，出日常入口 v4
+        run: python3 short_split.py
         continue-on-error: true
 
       - name: 出死站中文清单
