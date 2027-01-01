@@ -1,0 +1,587 @@
+{
+ "note": "实测首集m3u8总时长>=600秒的真片站；gen_film.py 每轮把它们提到首仓",
+ "sites": [
+  {
+   "name": "乐播资源",
+   "api": "https://lebozy5.com/api.php/provide/vod/at/json/",
+   "dur": 15407,
+   "key": "z6cab163d2"
+  },
+  {
+   "name": "🔞155┃CMS",
+   "api": "https://155api.com/api.php/provide/vod",
+   "dur": 9561,
+   "key": "🔞155_CMS"
+  },
+  {
+   "name": "155资源",
+   "api": "https://155api.com/api.php/provide/vod/at/json/",
+   "dur": 9561,
+   "key": "zfab708cb2"
+  },
+  {
+   "name": "木吉资源",
+   "api": "https://mujiziyuan00.com/api.php/provide/vod",
+   "dur": 6765,
+   "key": "木吉资源"
+  },
+  {
+   "name": "母鸡资源",
+   "api": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
+   "dur": 6765,
+   "key": "母鸡资源"
+  },
+  {
+   "name": "采集┃U酷采集",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "dur": 5643,
+   "key": "z8fc8e15a4"
+  },
+  {
+   "name": "U酷资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "dur": 5643,
+   "key": "U酷资源"
+  },
+  {
+   "name": "U酷资源2",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "dur": 5643,
+   "key": "丨U酷资源2"
+  },
+  {
+   "name": "采集┃魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8/",
+   "dur": 5410,
+   "key": "z307c2c9ff"
+  },
+  {
+   "name": "魔都 | 采集",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "dur": 5410,
+   "key": "z8cb340fb5"
+  },
+  {
+   "name": "红楼资源",
+   "api": "https://www.hlzyapi.vip/api.php/provide/vod/",
+   "dur": 4909,
+   "key": "红楼资源"
+  },
+  {
+   "name": "采集┃🔞美少女资源",
+   "api": "https://www.msnii.com/api/json.php",
+   "dur": 4687,
+   "key": "z49de7d454"
+  },
+  {
+   "name": "采集┃CK资源",
+   "api": "https://www.ckzy1.com/api.php/provide/vod/",
+   "dur": 4664,
+   "key": "采集┃CK资源"
+  },
+  {
+   "name": "👭ckzy👭",
+   "api": "https://ckzy.me/api.php/provide/vod",
+   "dur": 4664,
+   "key": "ckzyCMS"
+  },
+  {
+   "name": "🔞鸭鸭资源🌈",
+   "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
+   "dur": 4576,
+   "key": "yayazy"
+  },
+  {
+   "name": "🔞滴滴┃CMS",
+   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "dur": 4140,
+   "key": "🔞滴滴_CMS"
+  },
+  {
+   "name": "🦀┃最大┃采集",
+   "api": "http://zuidazy.co/api.php/provide/vod/",
+   "dur": 4090,
+   "key": "z1b439ab3e"
+  },
+  {
+   "name": "🔞黑料X┃CMS",
+   "api": "https://www.heiliaozyapi.com/api.php/provide/vod/?ac=list",
+   "dur": 3674,
+   "key": "🔞黑料X_CMS"
+  },
+  {
+   "name": "💞黑色影视💞",
+   "api": "https://heiliaozyapi.com/api.php/provide/vod/",
+   "dur": 3674,
+   "key": "黑色影视"
+  },
+  {
+   "name": "黑料",
+   "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
+   "dur": 3674,
+   "key": "zad1f1f3aa"
+  },
+  {
+   "name": "黑料资源",
+   "api": "https://heiliaozyapi.com/api.php/provide/vod",
+   "dur": 3674,
+   "key": "黑料资源"
+  },
+  {
+   "name": "🚦┃淘片┃资源",
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "dur": 3581,
+   "key": "淘片"
+  },
+  {
+   "name": "淘片资源",
+   "api": "https://taopianapi.com/cjapi/mc10/vod/json/m3u8.html",
+   "dur": 3581,
+   "key": "za632c6a5e"
+  },
+  {
+   "name": "电影天堂",
+   "api": "https://dyttzy.tv/api.php/provide/vod/?ac=list",
+   "dur": 3530,
+   "key": "z996e58f7d"
+  },
+  {
+   "name": "最大资源",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "dur": 3477,
+   "key": "ze6c93738b"
+  },
+  {
+   "name": "🔞精东资源",
+   "api": "http://chujia.cc/api.php/provide/vod/",
+   "dur": 3109,
+   "key": "z72eeba7bc"
+  },
+  {
+   "name": "采集┃🔞爱豆源",
+   "api": "http://chujia.cc/api.php/provide/vod/from/m3u8",
+   "dur": 3109,
+   "key": "z0763c325f"
+  },
+  {
+   "name": "百度资源(切)",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "dur": 3090,
+   "key": "z1598ba9b6"
+  },
+  {
+   "name": "采集┃百度资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+   "dur": 3090,
+   "key": "采集┃百度"
+  },
+  {
+   "name": "百度云资源",
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
+   "dur": 3090,
+   "key": "丨百度云资源"
+  },
+  {
+   "name": "🈲 成人频道[百度]🌈",
+   "api": "https://bdzy2.com/api.php/provide/vod/",
+   "dur": 3090,
+   "key": "zfd56700d9"
+  },
+  {
+   "name": "采集┃魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "dur": 2972,
+   "key": "z4a43d100d"
+  },
+  {
+   "name": "家和影视",
+   "api": "http://jhysj.jiaheyy.top/api.php/provide/vod",
+   "dur": 2912,
+   "key": "家和影视"
+  },
+  {
+   "name": "嘿嘿资源",
+   "api": "https://api.heiapi.cc/api.php/provide/vod/?ac=list",
+   "dur": 2845,
+   "key": "嘿嘿资源"
+  },
+  {
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "hongniuziyuan.com"
+  },
+  {
+   "name": "光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "guangsuzy.com"
+  },
+  {
+   "name": "金鹰资源(切)",
+   "api": "http://jinyingzy.com/provide/vod",
+   "dur": 2804,
+   "key": "z7c8be08ab"
+  },
+  {
+   "name": "光速｜采集",
+   "api": "http://api.guangsuapi.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "z5815626b8"
+  },
+  {
+   "name": "🌾三哥",
+   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+   "dur": 2804,
+   "key": "三哥"
+  },
+  {
+   "name": "🦊┃火狐┃采集",
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "z66b90a5d9"
+  },
+  {
+   "name": "🐯┃虎牙┃采集",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "dur": 2804,
+   "key": "z93e64a51c"
+  },
+  {
+   "name": "🦅┃金鹰┃采集",
+   "api": "https://jyzyapi.com/provide/vod/",
+   "dur": 2804,
+   "key": "金鹰资源"
+  },
+  {
+   "name": "🌕┃光速┃影视",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "dur": 2804,
+   "key": "csp_xml_光速"
+  },
+  {
+   "name": "采集┃金鹰",
+   "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8",
+   "dur": 2804,
+   "key": "金鹰采集"
+  },
+  {
+   "name": "采集┃虎牙资源",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+   "dur": 2804,
+   "key": "zy_虎牙资源"
+  },
+  {
+   "name": "采集┃光速",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+   "dur": 2804,
+   "key": "光速采集"
+  },
+  {
+   "name": "采集┃豪华",
+   "api": "https://www.haohuazy.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "采集┃豪华"
+  },
+  {
+   "name": "采集┃🎬速播",
+   "api": "https://subocj.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "采集┃速播"
+  },
+  {
+   "name": "采集┃🎬金鹰点播",
+   "api": "https://jinyingzy.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "采集┃jinyingzy"
+  },
+  {
+   "name": "[採集]光速慢播(浮水印廣告)",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/?ac=list",
+   "dur": 2804,
+   "key": "z5aab9947f"
+  },
+  {
+   "name": "豪华资源",
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "丨豪华资源"
+  },
+  {
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn/",
+   "dur": 2804,
+   "key": "红牛资源"
+  },
+  {
+   "name": "极速资源",
+   "api": "https://www.jisuzy.com/api.php/provide/vod/?ac=list",
+   "dur": 2804,
+   "key": "极速资源"
+  },
+  {
+   "name": "金鹰点播",
+   "api": "https://jinyingzy.com/api.php/provide/vod/?ac=list",
+   "dur": 2804,
+   "key": "金鹰点播"
+  },
+  {
+   "name": "光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
+   "dur": 2804,
+   "key": "z8ef77b86f"
+  },
+  {
+   "name": "鲸鱼资源",
+   "api": "https://jyzyapi.com/provide/vod",
+   "dur": 2804,
+   "key": "鲸鱼资源"
+  },
+  {
+   "name": "金鹰",
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "vod_金鹰"
+  },
+  {
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "丨红牛资源"
+  },
+  {
+   "name": "虎牙资源",
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "丨虎牙资源"
+  },
+  {
+   "name": "光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "丨光速资源"
+  },
+  {
+   "name": "金鹰资源",
+   "api": "https://jyzyapi.com/api.php/provide/vod",
+   "dur": 2804,
+   "key": "丨金鹰资源"
+  },
+  {
+   "name": "速播 | 采集",
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "ze0f8f3a77"
+  },
+  {
+   "name": "极速 | 采集",
+   "api": "https://jszyapicj.com/api.php/provide/vod/",
+   "dur": 2804,
+   "key": "极速"
+  },
+  {
+   "name": "🈲 成人频道[豪华]🌈",
+   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8?ac=list",
+   "dur": 2804,
+   "key": "z3ccb5a27d"
+  },
+  {
+   "name": "魔都动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "dur": 2257,
+   "key": "丨魔都动漫"
+  },
+  {
+   "name": "非凡资源",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+   "dur": 1916,
+   "key": "ffzy.tv"
+  },
+  {
+   "name": "🔞大奶子┃CMS",
+   "api": "https://apidanaizi.com/api.php/provide/vod",
+   "dur": 1814,
+   "key": "🔞大奶子_CMS"
+  },
+  {
+   "name": "采集┃♌大柰子资源",
+   "api": "https://apidanaizi.com/api.php/provide/vod/at/json/",
+   "dur": 1814,
+   "key": "采集┃大柰子资源"
+  },
+  {
+   "name": "大奶资源",
+   "api": "https://apidanaizi.com/api.php/provide/vod/?ac=list/",
+   "dur": 1814,
+   "key": "大奶资源"
+  },
+  {
+   "name": "🔞鸡坤┃CMS",
+   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "dur": 1741,
+   "key": "🔞鸡坤_CMS"
+  },
+  {
+   "name": "采集┃🔞jkun",
+   "api": "https://jkunzyapi.com/api.php/seaxml/vod/",
+   "dur": 1741,
+   "key": "采集┃🔞jkun"
+  },
+  {
+   "name": "采集┃🔞jkun1",
+   "api": "https://www.jkunzyapi.com/api.php/provide/vod/",
+   "dur": 1741,
+   "key": "采集G(jkun)"
+  },
+  {
+   "name": "🔞jkun资源🌈",
+   "api": "https://jkunzyapi.com/api.php/provide/vod?ac=list",
+   "dur": 1741,
+   "key": "jkun资源"
+  },
+  {
+   "name": "厂长资源",
+   "api": "https://api.changzhang.tv/api.php/provide/vod/",
+   "dur": 1714,
+   "key": "z4eb7aed08"
+  },
+  {
+   "name": "🔞百花┃CMS",
+   "api": "https://bhziyuan.com/api.php/provide/vod/?ac=list",
+   "dur": 1655,
+   "key": "🔞百花_CMS"
+  },
+  {
+   "name": "👭百花资源👭",
+   "api": "https://bhziyuan.com/api.php/provide/vod/",
+   "dur": 1655,
+   "key": "bhziyuan"
+  },
+  {
+   "name": "全民┃影视",
+   "api": "http://www.cmov.cn/api.php/provide/vod/",
+   "dur": 1616,
+   "key": "全民┃影视"
+  },
+  {
+   "name": "🔞老色p┃CMS",
+   "api": "https://apilsbzy1.com/api.php/provide/vod",
+   "dur": 1507,
+   "key": "🔞老色p_CMS"
+  },
+  {
+   "name": "🔞玉兔┃CMS",
+   "api": "https://apiyutu.com/api.php/provide/vod",
+   "dur": 1507,
+   "key": "🔞玉兔_CMS"
+  },
+  {
+   "name": "💕老色逼(直连)",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+   "dur": 1507,
+   "key": "laosebizy.com"
+  },
+  {
+   "name": "采集┃🔞老色逼资源",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "dur": 1507,
+   "key": "cjy101"
+  },
+  {
+   "name": "老色逼资源",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/at/json/",
+   "dur": 1507,
+   "key": "zccbbe5ccc"
+  },
+  {
+   "name": "🔞老色逼资源🌈",
+   "api": "https://apilsbzy2.com/api.php/provide/vod/",
+   "dur": 1507,
+   "key": "zc4647e3a7"
+  },
+  {
+   "name": "👾三六零源",
+   "api": "https://360zy.com/api.php/provide/vod",
+   "dur": 1455,
+   "key": "zf63b038e8"
+  },
+  {
+   "name": "🛝360┃采集🛝",
+   "api": "https://360zy.com/api.php/provide/vod?",
+   "dur": 1455,
+   "key": "360"
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+   "dur": 1455,
+   "key": "zf93fca039"
+  },
+  {
+   "name": "巨量资源",
+   "api": "https://api.juliang.live/api/provide/vod",
+   "dur": 1376,
+   "key": "巨量资源"
+  },
+  {
+   "name": "巨量 | 采集",
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "dur": 1376,
+   "key": "巨量"
+  },
+  {
+   "name": "暴风资源",
+   "api": "https://apibfzy.com/api.php/provide/vod/?ac=list",
+   "dur": 1371,
+   "key": "z87e968f34"
+  },
+  {
+   "name": "暴风 | 采集",
+   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "dur": 1371,
+   "key": "z592eaeb5a"
+  },
+  {
+   "name": "性吧资源",
+   "api": "https://json.xingba222.com/api.php/provide/vod/",
+   "dur": 1234,
+   "key": "性吧资源"
+  },
+  {
+   "name": "👭豆豆资源👭",
+   "api": "https://api.douapi.cc/api.php/provide/vod/",
+   "dur": 928,
+   "key": "dddCMS"
+  },
+  {
+   "name": "🔞91麻豆┃備2",
+   "api": "http://www.9191md.me/api.php/provide/vod/",
+   "dur": 924,
+   "key": "*91麻豆2🔞"
+  },
+  {
+   "name": "🍎天涯🔹蓝光",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
+   "dur": 879,
+   "key": "天涯"
+  },
+  {
+   "name": "采集┃天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/",
+   "dur": 879,
+   "key": "z6e783f338"
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "dur": 879,
+   "key": "z65a1507af"
+  },
+  {
+   "name": "极品资源",
+   "api": "https://jipinvip1.com/api.php/provide/vod/?ac=list",
+   "dur": 762,
+   "key": "极品资源"
+  }
+ ]
+}

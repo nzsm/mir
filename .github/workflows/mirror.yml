@@ -21,6 +21,8 @@ on:
       - "short_split.py"
       - "my_gate2.py"
       - "uidkey.py"
+      - "gen_film.py"
+      - "dist/good_whitelist.json"
       - ".github/workflows/mirror.yml"
 
 permissions:
@@ -105,6 +107,9 @@ jobs:
 
       - name: 出死站中文清单
         run: python3 dead_report.py
+
+      - name: 生成个人影视/网盘多仓入口（原样搬上游 api，只增不删，精选仓置首）
+        run: python3 gen_film.py
 
       - name: 提交变化
         run: |
