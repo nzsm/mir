@@ -1,5 +1,5 @@
 {
- "name": "其他网盘（288站）",
+ "name": "其他网盘（300站）",
  "sites": [
   {
    "key": "MyPan",
@@ -4440,6 +4440,135 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
+  },
+  {
+   "key": "c001_Alist",
+   "name": "🅿️Alist",
+   "type": 3,
+   "api": "csp_AList",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://github.com/franksun1211/TVBOX/raw/main/APP/alist.txt",
+   "jar": "https://github.com/franksun1211/TVBOX/blob/main/APP/JAR/custom_spider-T3.jar?raw=true;md5;1b0fae7c99b09c6f66d6c39b114580a9"
+  },
+  {
+   "key": "c003_美剧迷",
+   "name": "美剧迷|网盘",
+   "type": 3,
+   "api": "csp_MeijuMi",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1"
+  },
+  {
+   "key": "c004_网盘配置",
+   "name": "pg网盘┃配置",
+   "type": 3,
+   "api": "csp_Config",
+   "searchable": 0,
+   "changeable": 0,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json",
+   "style": {
+    "type": "rect",
+    "ratio": 1.5
+   }
+  },
+  {
+   "key": "c004_PG_网盘配置",
+   "name": "⚙️网盘及彈幕配置",
+   "type": 3,
+   "api": "csp_Config",
+   "searchable": 0,
+   "changeable": 0,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json"
+  },
+  {
+   "key": "c003_YingSo",
+   "name": "影搜|网盘搜索",
+   "type": 3,
+   "api": "csp_Yingso",
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json"
+  },
+  {
+   "key": "c008_Libvio",
+   "name": "LIBVIO┃网盘",
+   "type": 3,
+   "api": "csp_LibvioGuard",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.libvio.fun/$$$null"
+  },
+  {
+   "key": "c004_yydsys",
+   "name": "玩你老哥┃网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://tv.yydsys.top/$$$proxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$WNLG"
+  },
+  {
+   "key": "c004_蜡笔网盘",
+   "name": "蜡笔┃网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://duopan.fun/$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$LABI"
+  },
+  {
+   "key": "c004_Mogg",
+   "name": "木偶哥哥┃网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$http://www.mogg.top/$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$MOGG"
+  },
+  {
+   "key": "c004_csp_Wobg_小二网盘",
+   "name": "☁小二网盘┃云",
+   "type": 3,
+   "api": "csp_Wobg",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://erxiaofn.click/$$$cfg$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$ERXIAO"
+  },
+  {
+   "key": "c004_ddys",
+   "name": "低端┃网盘",
+   "type": 3,
+   "api": "csp_Ddys",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://ddys.pro/$$$proxy$$$1$$$"
+  },
+  {
+   "key": "c003_csp_XYQHiker_盘搜索",
+   "name": "📀盘搜索(搜索)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "playerType": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/%E6%97%A0%E5%BF%A7/Hk/XYQHiker/%E7%9B%98%E6%90%9C%E7%B4%A2.json"
   }
  ]
 }

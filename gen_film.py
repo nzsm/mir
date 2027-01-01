@@ -16,7 +16,7 @@
 8. 只增不删：把上一次生成的站并进来，上一版里这一版没有的站，放进"历史保留"仓，
    一个都不丢。
 """
-import json, os, glob, re, hashlib, urllib.parse
+import json, os, glob, re, hashlib, urllib.parse, unicodedata
 from collections import Counter, OrderedDict
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -60,6 +60,14 @@ def norm_api(api):
 
 RAW_JAR = 'https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/'
 JAR_DIR = os.path.join(DIST, 'jars')
+
+
+def norm_name(n):
+    """站名归一化：去 emoji 变体选择符、统一全半角、去首尾空白。
+    老库和新库同一站的名字常差一个 VS16(U+FE0F)，直接比字符串会误判成两个站。
+    """
+    s = unicodedata.normalize('NFKC', str(n or ''))
+    return s.replace('\ufe0f', '').replace('\u200d', '').strip()
 
 
 def jar_basename(v):
@@ -156,9 +164,14 @@ def load_upstream():
 
 
 def load_previous():
-    """上一次生成的站，用于只增不删。按 (name, api) 记，不用 key（key 每轮会重算）"""
+    """上一次生成的站 + 历史库，用于只增不删。按 (name, api) 记，不用 key（key 每轮会重算）
+    除当前 new_lib 外，还要把老的 film_lib（film_index7 时代的库）一起读进来，
+    这样上游镜像仓从 60 多个收缩到 14 个以后，老库里独有的站不会凭空消失。
+    """
     prev = {}
-    for f in sorted(glob.glob(os.path.join(LIB, 'f*.json'))):
+    pats = [os.path.join(LIB, 'f*.json'), os.path.join(DIST, 'film_lib', '*.json')]
+    for pat in pats:
+      for f in sorted(glob.glob(pat)):
         try:
             o = json.load(open(f, encoding='utf-8'))
         except Exception:
@@ -219,14 +232,26 @@ def build():
     # 5) 只增不删：补入上版有、这版没有的站
     prev = load_previous()
     now_keys = set((str(r['site'].get('name')), str(r['site'].get('api'))) for r in film + nd)
+    now_norm = set((norm_name(r['site'].get('name')), str(r['site'].get('api'))) for r in film + nd)
     carry = []
     for k, s in prev.items():
         if k in now_keys:
             continue
+        # 再按归一化名称比一次：老库里的站名可能带/不带 emoji 变体符(VS16)，
+        # 直接比字符串会把同一站当成两个，落库后 key 冲突
+        if (norm_name(s.get('name')), str(s.get('api'))) in now_norm:
+            continue
         s = dict(s)
+        if 'jar' in s:
+            fj = fix_jar(s.get('jar'))
+            if fj:
+                s['jar'] = fj
+            else:
+                s.pop('jar', None)
         ck = str(s.get('key') or '').strip()
         if ck and ck in used:
-            continue          # 这个 key 已在库里，说明同一站已存在，不再重复追加
+            # key 撞了不等于同一站（老库里不同站用过同名 key），重算一个新 key 而不是丢掉这个站
+            ck = ''
         if not ck:
             ck = stable_key(s.get('name'), s.get('api'), 0)
             n = 1
@@ -239,6 +264,7 @@ def build():
         (nd if any(x in blob for x in NETDISK_KW) else film).append(
             {'owner': '_history', 'cfg': 'retained', 'spider': None, 'site': s})
         now_keys.add(k)
+        now_norm.add((norm_name(s.get('name')), str(s.get('api'))))
         carry.append(s)
     # 6) 影视分仓（历史保留站不参与分仓，单独成仓）
     groups = OrderedDict()
@@ -276,8 +302,11 @@ def build():
     order += pack(small[0], 0)
     order += g1
     order += pack(small[1], 1)
-    if carry:
-        order.append({'nm': '历史保留·上游已下架', 'sites': carry, 'shell': 0})
+    # 历史保留仓只收真正落在影视侧的历史站；carry 里分到网盘的那些已经在网盘仓里了，
+    # 再塞一遍就会造成同一个站两处重复、key 冲突
+    hist = [r['site'] for r in film if r['owner'] == '_history']
+    if hist:
+        order.append({'nm': '历史保留·上游已下架', 'sites': hist, 'shell': 0})
     # 6b) 精选仓：白名单里实测能播真片的站，从原仓抽出放到首仓
     wl_path = os.path.join(DIST, 'good_whitelist.json')
     if os.path.exists(wl_path):
