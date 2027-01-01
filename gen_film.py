@@ -359,7 +359,7 @@ def build():
         fn = 'f%02d.json' % i
         json.dump(obj, open(os.path.join(LIB, fn), 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=1)
-        urls.append(RAW + fn)
+        urls.append({'name': nm, 'url': RAW + fn})
         final.append({'name': nm, 'sites': r['sites']})
     json.dump({'urls': urls}, open(os.path.join(DIST, 'film_all.json'), 'w',
                                   encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -380,7 +380,7 @@ def build():
         fn = 'nd%02d.json' % i
         json.dump(r, open(os.path.join(LIB, fn), 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=1)
-        nurls.append(RAW + fn)
+        nurls.append({'name': r['name'], 'url': RAW + fn})
     json.dump({'urls': nurls}, open(os.path.join(DIST, 'nd_all.json'), 'w',
                                    encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(nds, open(os.path.join(DIST, 'new_nd_repos.json'), 'w',
