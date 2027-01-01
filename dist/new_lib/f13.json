@@ -9,7 +9,8 @@
    "searchable": 0,
    "changeable": 1,
    "indexs": 1,
-   "ext": "./lib/douban.json"
+   "ext": "./lib/douban.json",
+   "parse": 0
   },
   {
    "key": "TGYunPanLocal",
@@ -30,7 +31,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.77
-   }
+   },
+   "parse": 0
   },
   {
    "key": "TGYunPan",
@@ -51,7 +53,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.77
-   }
+   },
+   "parse": 0
   },
   {
    "key": "路飞｜搜索",
@@ -61,7 +64,8 @@
    "changeable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "api": "./lib/lf_search3_min.js"
+   "api": "./lib/lf_search3_min.js",
+   "parse": 0
   },
   {
    "key": "路飞｜磁搜",
@@ -73,7 +77,8 @@
    "filterable": 1,
    "timeout": 30,
    "api": "./lib/lf_p2p2_min.js",
-   "ext": "18+"
+   "ext": "18+",
+   "parse": 0
   },
   {
    "key": "路飞｜点播",
@@ -83,7 +88,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "api": "./lib/lf_ikanbot5_2_min.js"
+   "api": "./lib/lf_ikanbot5_2_min.js",
+   "parse": 0
   },
   {
    "key": "路飞｜直播",
@@ -94,7 +100,8 @@
    "changeable": 0,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./lib/#lf_live_00.txt"
+   "ext": "./lib/#lf_live_00.txt",
+   "parse": 0
   },
   {
    "key": "路飞｜推送",
@@ -105,105 +112,120 @@
    "quickSearch": 0,
    "filterable": 0,
    "api": "./lib/lf_pushagent1_5_min.js",
-   "ext": "./lib/tokenm.json"
+   "ext": "./lib/tokenm.json",
+   "parse": 0
   },
   {
    "key": "drpy_奇艺视频",
    "name": "drpy_奇艺视频",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/奇艺视频.js"
+   "ext": "./lib/奇艺视频.js",
+   "parse": 0
   },
   {
    "key": "drpy_腾讯视频",
    "name": "drpy_腾讯视频",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/腾讯视频.js"
+   "ext": "./lib/腾讯视频.js",
+   "parse": 0
   },
   {
    "key": "drpy_优酷视频",
    "name": "drpy_优酷视频",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/优酷视频.js"
+   "ext": "./lib/优酷视频.js",
+   "parse": 0
   },
   {
    "key": "drpy_芒果视频",
    "name": "drpy_芒果视频",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/芒果视频.js"
+   "ext": "./lib/芒果视频.js",
+   "parse": 0
   },
   {
    "key": "drpy_追剧迷",
    "name": "drpy_追剧迷",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/追剧迷.js"
+   "ext": "./lib/追剧迷.js",
+   "parse": 0
   },
   {
    "key": "drpy_看了么",
    "name": "drpy_看了么",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/看了么.js"
+   "ext": "./lib/看了么.js",
+   "parse": 0
   },
   {
    "key": "drpy_五五五",
    "name": "drpy_五五五",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/五五五.js"
+   "ext": "./lib/五五五.js",
+   "parse": 0
   },
   {
    "key": "drpy_达达龟",
    "name": "drpy_达达龟",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/达达龟.js"
+   "ext": "./lib/达达龟.js",
+   "parse": 0
   },
   {
    "key": "drpy_乐鱼影视",
    "name": "drpy_乐鱼影视",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/乐鱼影视.js"
+   "ext": "./lib/乐鱼影视.js",
+   "parse": 0
   },
   {
    "key": "drpy_碟调影视",
    "name": "drpy_碟调影视",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/碟调影视.js"
+   "ext": "./lib/碟调影视.js",
+   "parse": 0
   },
   {
    "key": "drpy_大米星球",
    "name": "drpy_大米星球",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/大米星球.js"
+   "ext": "./lib/大米星球.js",
+   "parse": 0
   },
   {
    "key": "drpy_畅梦影视",
    "name": "drpy_畅梦影视",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/畅梦影视.js"
+   "ext": "./lib/畅梦影视.js",
+   "parse": 0
   },
   {
    "key": "drpy_HDmoli",
    "name": "drpy_HDmoli",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/HDmoli.js"
+   "ext": "./lib/HDmoli.js",
+   "parse": 0
   },
   {
    "key": "drpy_在线之家",
    "name": "drpy_在线之家",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/在线之家.js"
+   "ext": "./lib/在线之家.js",
+   "parse": 0
   },
   {
    "key": "drpy_人人影视",
@@ -217,7 +239,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zc24ba1939",
@@ -230,7 +253,8 @@
    "ext": {
     "type": "演唱会#电影#电视剧#帕梅拉#广场舞#纪录片#综艺#鬼畜#音乐#舞蹈#影视#知识#美食#风光#田园#户外#8K#徐云",
     "cookie": ""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_荐片",
@@ -240,7 +264,8 @@
    "searchable": 1,
    "changeable": 1,
    "ext": "./lib/jianpian.json$$$1",
-   "timeout": 60
+   "timeout": 60,
+   "parse": 0
   },
   {
    "key": "csp_热播",
@@ -249,7 +274,8 @@
    "api": "csp_TTian",
    "playerType": 2,
    "ext": "http://v.rbotv.cn",
-   "jar": "./lib/fix24225.jar"
+   "jar": "./lib/fix24225.jar",
+   "parse": 0
   },
   {
    "key": "csp_哔哩哔哩",
@@ -260,7 +286,8 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "./lib/哔哩哔哩.json",
-   "jar": "./lib/fix24225.jar"
+   "jar": "./lib/fix24225.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_PPTV",
@@ -271,7 +298,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/PPTV.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_追剧网",
@@ -282,7 +310,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/追剧网.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_韩片网",
@@ -293,7 +322,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/韩片网.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_文才影视",
@@ -304,7 +334,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "ext": "./lib/文才影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_麻衣影视",
@@ -315,7 +346,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/麻衣影院.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_圣城影视",
@@ -326,7 +358,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/圣城影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_冷曦影视",
@@ -337,7 +370,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/冷曦影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_五五影视",
@@ -348,7 +382,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/五五影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_柒月影视",
@@ -359,7 +394,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/柒月影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_疯狗影视",
@@ -370,7 +406,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/疯狗影视.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "zee1890345",
@@ -381,7 +418,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/电影先生.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XYQ_鸭奈飞",
@@ -392,7 +430,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/鸭奈飞.json",
-   "jar": "./lib/spider.jar"
+   "jar": "./lib/spider.jar",
+   "parse": 0
   },
   {
    "key": "XYQ_子子影视",
@@ -403,7 +442,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/子子影视.json",
-   "jar": "./lib/XYQ.jar"
+   "jar": "./lib/XYQ.jar",
+   "parse": 0
   },
   {
    "key": "XYQ_歪片星球",
@@ -414,7 +454,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/歪片星球.json",
-   "jar": "./lib/XYQ.jar"
+   "jar": "./lib/XYQ.jar",
+   "parse": 0
   },
   {
    "key": "XYQ_奇趣影视",
@@ -425,21 +466,24 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/奇趣影视.json",
-   "jar": "./lib/XYQ.jar"
+   "jar": "./lib/XYQ.jar",
+   "parse": 0
   },
   {
    "key": "AppYsV2_龙门",
    "name": "AppYsV2_龙门",
    "type": 3,
    "api": "csp_AppYsV2",
-   "ext": "http://movie.iqinu.com/api.php/v1.vod"
+   "ext": "http://movie.iqinu.com/api.php/v1.vod",
+   "parse": 0
   },
   {
    "key": "AppYsV2_鸭飞",
    "name": "AppYsV2_鸭飞",
    "type": 3,
    "api": "csp_AppYsV2",
-   "ext": "https://yanetflix.me/api.php/app/"
+   "ext": "https://yanetflix.me/api.php/app/",
+   "parse": 0
   },
   {
    "key": "XBPQ_PPX动漫",
@@ -450,7 +494,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/PPX动漫.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_动漫巴士",
@@ -461,7 +506,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/动漫巴士.json",
-   "jar": "./lib/spider.jar"
+   "jar": "./lib/spider.jar",
+   "parse": 0
   },
   {
    "key": "XBPQ_喵物次元",
@@ -469,70 +515,80 @@
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "./lib/喵物次元.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "drpy_NT动漫",
    "name": "drpy_NT动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/NT动漫.js"
+   "ext": "./lib/NT动漫.js",
+   "parse": 0
   },
   {
    "key": "drpy_58动漫",
    "name": "drpy_58动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/58动漫.js"
+   "ext": "./lib/58动漫.js",
+   "parse": 0
   },
   {
    "key": "drpy_动漫岛",
    "name": "drpy_动漫岛",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/动漫岛.js"
+   "ext": "./lib/动漫岛.js",
+   "parse": 0
   },
   {
    "key": "drpy_NYA动漫",
    "name": "drpy_NYA动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/NYA动漫.js"
+   "ext": "./lib/NYA动漫.js",
+   "parse": 0
   },
   {
    "key": "drpy_ANI动漫",
    "name": "drpy_ANI动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/ANI动漫.js"
+   "ext": "./lib/ANI动漫.js",
+   "parse": 0
   },
   {
    "key": "drpy_去看吧",
    "name": "drpy_去看吧",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/去看吧.js"
+   "ext": "./lib/去看吧.js",
+   "parse": 0
   },
   {
    "key": "drpy_爱弹幕",
    "name": "drpy_爱弹幕",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/爱弹幕.js"
+   "ext": "./lib/爱弹幕.js",
+   "parse": 0
   },
   {
    "key": "drpy_奇米动漫",
    "name": "drpy_奇米动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/奇米动漫.js"
+   "ext": "./lib/奇米动漫.js",
+   "parse": 0
   },
   {
    "key": "drpy_怡萱动漫",
    "name": "drpy_怡萱动漫",
    "type": 3,
    "api": "./lib/drpy2.min.js",
-   "ext": "./lib/怡萱动漫.js"
+   "ext": "./lib/怡萱动漫.js",
+   "parse": 0
   },
   {
    "key": "XBPQ_MP4us[磁]",
@@ -540,7 +596,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "./lib/MP4us.json",
-   "jar": "./lib/XBPQ.jar"
+   "jar": "./lib/XBPQ.jar",
+   "parse": 0
   },
   {
    "key": "csp_New6V[磁]",
@@ -551,7 +608,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://www.xb6v.com",
-   "jar": "./lib/spider.jar"
+   "jar": "./lib/spider.jar",
+   "parse": 0
   },
   {
    "key": "csp_不太灵[磁]",
@@ -566,7 +624,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_音范丝[磁]",
@@ -577,7 +636,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://www.yinfans.me/$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://www.yinfans.me/$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_哔滴[磁]",
@@ -588,7 +648,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://www.yjys01.com/$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://www.yjys01.com/$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "XYQ_电影港[磁]",
@@ -599,7 +660,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/电影港.json",
-   "jar": "./lib/spider.jar"
+   "jar": "./lib/spider.jar",
+   "parse": 0
   },
   {
    "key": "XYQ_高清MP4[磁]",
@@ -610,7 +672,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./lib/高清MP4.json",
-   "jar": "./lib/spider.jar"
+   "jar": "./lib/spider.jar",
+   "parse": 0
   },
   {
    "key": "drpy_MP4US[磁]",
@@ -620,7 +683,8 @@
    "ext": "./lib/mp4us.js",
    "quickSearch": 1,
    "changeable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "parse": 0
   },
   {
    "key": "drpy_酷吧[磁]",
@@ -630,7 +694,8 @@
    "ext": "./lib/kuba.js",
    "quickSearch": 1,
    "changeable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "parse": 0
   },
   {
    "key": "csp_玩你老哥[盘]",
@@ -641,7 +706,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://tv.yydsys.top/$$$proxy$$$1$$$./lib/wogg.json$$$WNLG"
+   "ext": "./lib/tokenm.json$$$https://tv.yydsys.top/$$$proxy$$$1$$$./lib/wogg.json$$$WNLG",
+   "parse": 0
   },
   {
    "key": "csp_木偶哥哥[盘]",
@@ -652,7 +718,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$http://mogg.top/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG"
+   "ext": "./lib/tokenm.json$$$http://mogg.top/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG",
+   "parse": 0
   },
   {
    "key": "csp_美剧迷[盘]",
@@ -663,7 +730,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 120,
-   "ext": "./lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_小盘盘[盘]",
@@ -678,7 +746,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_中国高清网[盘]",
@@ -689,7 +758,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://gaoqing.la/$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://gaoqing.la/$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_低端影视[盘]",
@@ -700,7 +770,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://ddys.pro/$$$proxy$$$1$$$"
+   "ext": "./lib/tokenm.json$$$https://ddys.pro/$$$proxy$$$1$$$",
+   "parse": 0
   },
   {
    "key": "csp_新视觉影视[盘]",
@@ -711,7 +782,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/wogg.json"
+   "ext": "./lib/wogg.json",
+   "parse": 0
   },
   {
    "key": "csp_团长资源[盘]",
@@ -722,7 +794,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$noproxy$$$1"
+   "ext": "./lib/tokenm.json$$$noproxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_HDmoli[盘]",
@@ -733,7 +806,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/moli.json"
+   "ext": "./lib/moli.json",
+   "parse": 0
   },
   {
    "key": "csp_皮皮虾[盘]",
@@ -744,7 +818,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://ppxzy.ink$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://ppxzy.ink$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_校长影视[盘]",
@@ -755,7 +830,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://xzyshd.com$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://xzyshd.com$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_影搜[盘]",
@@ -763,7 +839,8 @@
    "type": 3,
    "api": "csp_YingSo",
    "timeout": 60,
-   "ext": "./lib/tokenm.json"
+   "ext": "./lib/tokenm.json",
+   "parse": 0
   },
   {
    "key": "csp_混合盘[盘]",
@@ -775,7 +852,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_PanSearch[盘]",
@@ -786,7 +864,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$null$$$proxy"
+   "ext": "./lib/tokenm.json$$$null$$$proxy",
+   "parse": 0
   },
   {
    "key": "csp_盘友圈[盘]",
@@ -794,7 +873,8 @@
    "type": 3,
    "api": "csp_Panyq",
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$site$$$proxy"
+   "ext": "./lib/tokenm.json$$$site$$$proxy",
+   "parse": 0
   },
   {
    "key": "csp_易搜[盘]",
@@ -806,7 +886,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_秒搜[盘]",
@@ -818,7 +899,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_趣盘搜[夸]",
@@ -833,7 +915,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_盘Ta[盘]",
@@ -848,7 +931,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_大盘搜[盘]",
@@ -859,7 +943,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://dapanso.com$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://dapanso.com$$$proxy$$$1",
+   "parse": 0
   },
   {
    "key": "csp_皮卡搜[盘]",
@@ -874,7 +959,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_千帆[盘]",
@@ -885,7 +971,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://pan.qianfan.app$$$null$$$./lib/qianfan.txt$$$1"
+   "ext": "./lib/tokenm.json$$$https://pan.qianfan.app$$$null$$$./lib/qianfan.txt$$$1",
+   "parse": 0
   },
   {
    "key": "csp_Y小云搜索[盘]",
@@ -900,7 +987,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_新6V[盘]",
@@ -910,7 +998,8 @@
    "searchable": 1,
    "changeable": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://www.66ss.org$$$null$$$1"
+   "ext": "./lib/tokenm.json$$$https://www.66ss.org$$$null$$$1",
+   "parse": 0
   },
   {
    "key": "csp_4KHDR[盘]",
@@ -925,7 +1014,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_UP云搜",
@@ -937,7 +1027,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "drpy_爱盘搜",
@@ -951,7 +1042,8 @@
    "style": {
     "type": "list",
     "ratio": 1.1
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z2b6ca8082",
@@ -959,7 +1051,8 @@
    "type": 3,
    "searchable": 0,
    "api": "./lib/live2vod.js",
-   "ext": "./lib/feimaolive.json"
+   "ext": "./lib/feimaolive.json",
+   "parse": 0
   },
   {
    "key": "csp_推送",
@@ -968,105 +1061,120 @@
    "api": "csp_Push",
    "changeable": 0,
    "timeout": 30,
-   "ext": "./lib/tokenm.json"
+   "ext": "./lib/tokenm.json",
+   "parse": 0
   },
   {
    "key": "py_porn",
    "name": "肉视频[py]",
    "type": 3,
    "api": "./js/ss/porn.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_huangguo",
    "name": "黄果短剧[py]",
    "type": 3,
    "api": "./js/ss/huangguo.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_huangdou",
    "name": "黄豆短剧[py]",
    "type": 3,
    "api": "./js/ss/huangdou.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_ysttv",
    "name": "成人短剧[py]",
    "type": 3,
    "api": "./py/ysttv.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_lsys111",
    "name": "恋丝影视[py]",
    "type": 3,
    "api": "./js/ss/lsys111.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_rolizxwnoble",
    "name": "乱伦仓库[py]",
    "type": 3,
    "api": "./js/ss/rolizxwnoble.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "z1822db8ad",
    "name": "少妇喝了[py]",
    "type": 3,
    "api": "./js/ss/shaofu36.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_xx01",
    "name": "猎奇影视[py]",
    "type": 3,
    "api": "./js/ss/xx01.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_ybhz51",
    "name": "玉蚌含珠[py]",
    "type": 3,
    "api": "./js/ss/ybhz51.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "z1f18352f3",
    "name": "花都影院[py]",
    "type": 3,
    "api": "./js/ss/花都影院.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_redtube",
    "name": "RedTube[py]",
    "type": 3,
    "api": "./js/ss/redtube.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_Youavhub",
    "name": "Youavhub[py]",
    "type": 3,
    "api": "./js/ss/youav.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_owoav",
    "name": "owoav[py]",
    "type": 3,
    "api": "./js/ss/owoav.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_91porn",
    "name": "91porn[py]",
    "type": 3,
    "api": "./js/ss/91porn.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_xigua",
@@ -1075,27 +1183,31 @@
    "api": "./js/ss/xigua51.py",
    "ext": {
     "h265": true
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_51短剧",
    "name": "51短剧[py]",
    "type": 3,
    "api": "./js/ss/51短剧.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "xp天堂",
    "name": "XP天堂[js]",
    "type": 3,
-   "api": "./js/ss/xp天堂.js"
+   "api": "./js/ss/xp天堂.js",
+   "parse": 0
   },
   {
    "key": "z463023ead",
    "name": "女优色库[py]",
    "type": 3,
    "api": "./js/ss/女优色库.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "zec53325b1",
@@ -1144,7 +1256,8 @@
       "loadUrl": "https://jable.tv/search/${key}/?from=${pg:-1}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zcfc2e13b7",
@@ -1193,7 +1306,8 @@
       "loadUrl": "https://netflav.com/search?keyword=${key}&page=${pg:-1}&type=title"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z4fac7a7b8",
@@ -1244,7 +1358,8 @@
       "loadUrl": "https://123av.com/zh/search?keyword=${key}&page=${pg:-1}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z1cda3d836",
@@ -1296,7 +1411,8 @@
       "loadUrl": "https://missav.ws/cn/search/${key}?page=${pg:-1}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z1cc293930",
@@ -1363,7 +1479,8 @@
       "loadUrl": "https://supjav.com/zh/page/${pg:-1}?s=${key}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "xojav",
@@ -1406,41 +1523,47 @@
       "loadUrl": "https://xojav.tv/search/${key}/?mode=async&function=get_block&sort_by=most_relevant&from_videos=${pg:-1}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_jable",
    "name": "jable[py]",
    "type": 3,
-   "api": "./py/jable.py"
+   "api": "./py/jable.py",
+   "parse": 0
   },
   {
    "key": "py_七区",
    "name": "七区[py]",
    "type": 3,
    "api": "./py/district.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_javdb",
    "name": "javdb[py]",
    "type": 3,
    "api": "./js/ss/javdb.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_18",
    "name": "🔞 | 快递",
    "type": 3,
    "api": "./py/18.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "py_ 小黄书",
    "name": "小黄书[py]",
    "type": 3,
    "api": "./js/ss/小黄书.py",
-   "ext": {}
+   "ext": {},
+   "parse": 0
   },
   {
    "key": "TGYunPan18pan",
@@ -1456,13 +1579,15 @@
     "channellist": "CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV",
     "proxy": "noproxy",
     "danmu": true
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z610bc23e0",
    "name": "色播[js]",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js"
+   "api": "https://raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js",
+   "parse": 0
   },
   {
    "key": "za0ce8a1fa",
@@ -1470,7 +1595,8 @@
    "type": 3,
    "api": "csp_xBPQ",
    "ext": "{\"分类url\":\"https://avhh.vip/cq/{cateId}-{catePg}.html\", \"分类\":\"请勿外传$2k-yazhou#按主页切换源$2k-zipaitoupai#无分类切换VPN$2k-chaoqingchuanmei#或者其他网络$2k-3Ddongman#资源网络共享$2k-oumei#有倒卖贩卖纯属欺诈$2k-luanlunrenqi#请勿相信！$2k-siwazhifu#绝对禁止未成年人观看$2k-zhibolubo#SM另类$2k-SMlinglei#超清三级$2k-chaoqingsanji\",\"副标题\":\"duration\\\">&&</div\",\"链接\": \"href=\\\"/cq/Kplay&&.html\\\"\", \"链接前缀\": \"https://avhh.vip/cq/Kplay\", \"链接后缀\": \".html\", \"直接播放\": \"1\" }",
-   "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
+   "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+   "parse": 0
   },
   {
    "key": "csp_xBPQ_聚优AV解说",
@@ -1478,19 +1604,22 @@
    "type": 3,
    "api": "csp_xBPQ",
    "ext": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
-   "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
+   "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+   "parse": 0
   },
   {
    "key": "lav",
    "name": "lav",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py"
+   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py",
+   "parse": 0
   },
   {
    "key": "xhm",
    "name": "xhm",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py"
+   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py",
+   "parse": 0
   },
   {
    "key": "csp_pornhub",
@@ -1503,91 +1632,106 @@
     "type": "rect",
     "ratio": 1.6,
     "proxy": "proxy"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z0dda9d482",
    "name": "py_Phb",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py"
+   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py",
+   "parse": 0
   },
   {
    "key": "zc1eeb4c7a",
    "name": "推特",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py"
+   "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py",
+   "parse": 0
   },
   {
    "key": "z2cd8b458e",
    "name": "Hanime[py]",
    "type": 3,
-   "api": "./py/Hanime.py"
+   "api": "./py/Hanime.py",
+   "parse": 0
   },
   {
    "key": "py_51吸瓜",
    "name": "51吸瓜(T3)",
    "type": 3,
-   "api": "./lib/51吸瓜.py"
+   "api": "./lib/51吸瓜.py",
+   "parse": 0
   },
   {
    "key": "py_DSYS",
    "name": "DSYS(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/DSYS.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/DSYS.py",
+   "parse": 0
   },
   {
    "key": "z0b0c6478c",
    "name": "Miss(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Miss.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Miss.py",
+   "parse": 0
   },
   {
    "key": "py_Phb",
    "name": "Phb(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Phb.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Phb.py",
+   "parse": 0
   },
   {
    "key": "zd5c23880b",
    "name": "Xhm(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Xhm.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Xhm.py",
+   "parse": 0
   },
   {
    "key": "z9ca2268aa",
    "name": "Xvd(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Xvd.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/Xvd.py",
+   "parse": 0
   },
   {
    "key": "zb987783a8",
    "name": "lav(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/lavAPP.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/lavAPP.py",
+   "parse": 0
   },
   {
    "key": "py_推特",
    "name": "推特(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/推特APP.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/推特APP.py",
+   "parse": 0
   },
   {
    "key": "py_浴火社",
    "name": "浴火社(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/浴火社APP.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/浴火社APP.py",
+   "parse": 0
   },
   {
    "key": "z4171b93ad",
    "name": "花都(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/花都.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/花都.py",
+   "parse": 0
   },
   {
    "key": "z91c17c9dd",
    "name": "香蕉(T3)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/香蕉.py"
+   "api": "https://raw.githubusercontent.com/JJBJJ/PyramidStore/refs/heads/main/plugin/adult/香蕉.py",
+   "parse": 0
   },
   {
    "key": "ze69e1614e",
@@ -1595,7 +1739,8 @@
    "type": 3,
    "api": "https://raw.githubusercontent.com/fish2018/lib/refs/heads/main/js/dr_py/js/sebo.js",
    "searchable": 1,
-   "changeable": 0
+   "changeable": 0,
+   "parse": 0
   },
   {
    "key": "百万破解AV",
@@ -1608,7 +1753,8 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 120,
-   "ext": "./lib/百万.json"
+   "ext": "./lib/百万.json",
+   "parse": 0
   },
   {
    "key": "z17415cab9",
@@ -1617,7 +1763,8 @@
    "api": "csp_XBPQ",
    "timeout": 120,
    "jar": "./lib/XBPQ.jar",
-   "ext": "./lib/pronlulu.json"
+   "ext": "./lib/pronlulu.json",
+   "parse": 0
   },
   {
    "key": "z34f245621",
@@ -1628,7 +1775,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 0,
-   "ext": "proxy"
+   "ext": "proxy",
+   "parse": 0
   },
   {
    "key": "z9212e368a",
@@ -1639,7 +1787,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 0,
-   "ext": "proxy"
+   "ext": "proxy",
+   "parse": 0
   },
   {
    "key": "z0dda9d482_2",
@@ -1650,7 +1799,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 0,
-   "ext": "proxy"
+   "ext": "proxy",
+   "parse": 0
   },
   {
    "key": "zc1eeb4c7a_2",
@@ -1661,7 +1811,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 0,
-   "ext": "proxy"
+   "ext": "proxy",
+   "parse": 0
   },
   {
    "key": "kissavtv.com",
@@ -1673,7 +1824,8 @@
    "filterable": 1,
    "api": "csp_XBPQ",
    "jar": "./lib/XBPQ.jar",
-   "ext": "./lib/kisd.json"
+   "ext": "./lib/kisd.json",
+   "parse": 0
   },
   {
    "key": "ze9de958c5",
@@ -1689,7 +1841,8 @@
      "douban": "https://6800.kstore.vip/douban.json",
      "tmdb": "https://6800.kstore.vip/tmdb.json"
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_aidianying",
@@ -1698,7 +1851,8 @@
    "api": "./py/aidianying.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "bubutv",
@@ -1707,7 +1861,8 @@
    "api": "./json/4k.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "花信",
@@ -1720,7 +1875,8 @@
    "ext": {
     "php": "https://max.moyu666666.top/niulai.php",
     "site": "huaxin"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "素笺",
@@ -1733,7 +1889,8 @@
    "ext": {
     "php": "https://max.moyu666666.top/niulai.php",
     "site": "sujian"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "丹青",
@@ -1746,7 +1903,8 @@
    "ext": {
     "php": "https://max.moyu666666.top/niulai.php",
     "site": "danqing"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "huaisang",
@@ -1755,7 +1913,8 @@
    "api": "csp_AppQi",
    "searchable": 1,
    "changeable": 1,
-   "ext": "AdYEovlEKsDy77+R58YGahWCxrDZyBxExcQNC2NSeH0n1b5mu6tvh8b4Eh0RCpoPF6eivKdrR1Hsb8X4sSVBS8zF6jkwLW+wze9yh+hSY5iimm4gM9mAtmt0obTi+6Iox/Jp4GCsN4MQyFebMK162SKnILklpXc1UMiJv9gnPOe5aOPUxCftL+x7/UGhBdFYWIegpiHvKeavUtCUkhxtDyC8KqVVPPW0StI5GdmUA3WBbnnrNiKqNc5GBmrffd6pDN+Cf9IIjzNNvos/5KXJmBbe/baAzTLkoafeIoDhO451"
+   "ext": "AdYEovlEKsDy77+R58YGahWCxrDZyBxExcQNC2NSeH0n1b5mu6tvh8b4Eh0RCpoPF6eivKdrR1Hsb8X4sSVBS8zF6jkwLW+wze9yh+hSY5iimm4gM9mAtmt0obTi+6Iox/Jp4GCsN4MQyFebMK162SKnILklpXc1UMiJv9gnPOe5aOPUxCftL+x7/UGhBdFYWIegpiHvKeavUtCUkhxtDyC8KqVVPPW0StI5GdmUA3WBbnnrNiKqNc5GBmrffd6pDN+Cf9IIjzNNvos/5KXJmBbe/baAzTLkoafeIoDhO451",
+   "parse": 0
   },
   {
    "key": "枫眠",
@@ -1764,7 +1923,8 @@
    "api": "csp_AppGet",
    "searchable": 1,
    "changeable": 1,
-   "ext": "AWdPh5PnFxq1XZ1+qPrYSqER0/V56CsPtyhgchXfwuAECyRqGnmaLDChTlIn6qwjfE0Hr9d1et+8HEB6MOa6J+NFI/q9jj1dLRTXdE2kKzczaxo6/yaY9q8jEfksZElPK2hPF0UlOPg3Dy5xjGlHXKPA4p5WFet29QlPbubxC6L1"
+   "ext": "AWdPh5PnFxq1XZ1+qPrYSqER0/V56CsPtyhgchXfwuAECyRqGnmaLDChTlIn6qwjfE0Hr9d1et+8HEB6MOa6J+NFI/q9jj1dLRTXdE2kKzczaxo6/yaY9q8jEfksZElPK2hPF0UlOPg3Dy5xjGlHXKPA4p5WFet29QlPbubxC6L1",
+   "parse": 0
   },
   {
    "key": "山雨",
@@ -1773,7 +1933,8 @@
    "api": "csp_AppQi",
    "searchable": 1,
    "changeable": 1,
-   "ext": "AYSOIV5NPV94zoJUbTjfpc665waAgKlOxKvhSkULFasIfDLQGk4ngC6ZAgmkYGinuGY2cJLb/QvLtmAmkTQYHLSzg+LsXXAhf+y9N0WptRCm87zalnp8utprcrZ0vnZ7uaCJ4V+We0oaE9QWS+s4AGB3m4nnKwdP1roAyjUh5i1RXhF+OiP5+MNUI+Xrv665bAtZdXwaTBV4+FOJeJ0Xn7i0B4i+UVB22cghXOawp//J6VWN3zLiREsDvRJzIgX8hKgsgFdTn3cB4UxJY8swv32dEGVEjAoErZf74EhQz0drv8y92qLX9xQdxda+RlrgAQ=="
+   "ext": "AYSOIV5NPV94zoJUbTjfpc665waAgKlOxKvhSkULFasIfDLQGk4ngC6ZAgmkYGinuGY2cJLb/QvLtmAmkTQYHLSzg+LsXXAhf+y9N0WptRCm87zalnp8utprcrZ0vnZ7uaCJ4V+We0oaE9QWS+s4AGB3m4nnKwdP1roAyjUh5i1RXhF+OiP5+MNUI+Xrv665bAtZdXwaTBV4+FOJeJ0Xn7i0B4i+UVB22cghXOawp//J6VWN3zLiREsDvRJzIgX8hKgsgFdTn3cB4UxJY8swv32dEGVEjAoErZf74EhQz0drv8y92qLX9xQdxda+RlrgAQ==",
+   "parse": 0
   },
   {
    "key": "云岫",
@@ -1786,7 +1947,8 @@
    "ext": {
     "php": "https://max.moyu666666.top/niulai.php",
     "site": "yunxiu"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Uvod",
@@ -1800,7 +1962,8 @@
    "style": {
     "type": "rect"
    },
-   "ext": ""
+   "ext": "",
+   "parse": 0
   },
   {
    "key": "py_耐看点播",
@@ -1809,7 +1972,8 @@
    "api": "./py/耐看点播.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "py_永乐视频",
@@ -1818,7 +1982,8 @@
    "api": "./py/永乐视频修复搜索.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "z192ce633f",
@@ -1839,7 +2004,8 @@
     "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
     "version": "3.0.0.7",
     "decrypt": "0"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "灵虎",
@@ -1853,7 +2019,8 @@
     "site": "https://bind.315999.xyz/89.txt",
     "dataKey": "#getapp@TMD@2025",
     "dataIv": "#getapp@TMD@2025"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z237489131",
@@ -1862,7 +2029,8 @@
    "api": "./py/麒麟影视.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "za7fa232c9",
@@ -1871,14 +2039,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "api": "./py/八天电影.py"
+   "api": "./py/八天电影.py",
+   "parse": 0
   },
   {
    "key": "皮皮虾",
    "name": "[點播]皮皮蝦",
    "type": 3,
    "api": "./py/皮皮虾.py",
-   "ext": "http://43.248.117.123:4680"
+   "ext": "http://43.248.117.123:4680",
+   "parse": 0
   },
   {
    "key": "ze978f550e",
@@ -1897,7 +2067,8 @@
    "api": "./py/真狼影视.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "cbh",
@@ -1906,7 +2077,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "api": "./py/茶杯狐.py"
+   "api": "./py/茶杯狐.py",
+   "parse": 0
   },
   {
    "key": "nmvm",
@@ -1915,7 +2087,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "api": "./py/农民影视.py"
+   "api": "./py/农民影视.py",
+   "parse": 0
   },
   {
    "key": "qw",
@@ -1924,7 +2097,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "api": "./py/七味.py"
+   "api": "./py/七味.py",
+   "parse": 0
   },
   {
    "key": "z4dbbcb698",
@@ -1933,7 +2107,8 @@
    "quickSearch": 1,
    "api": "csp_XYQHiker",
    "jar": "https://gitlab.com/tenrecha/recha/-/raw/82ecd5637267c30d0fa740d4e618123b3cb5b1e8/jar/river-fman.jar;md5;ca48f92eac069c85a17e4ccf381d5f0a",
-   "ext": "./json/农民影视.json"
+   "ext": "./json/农民影视.json",
+   "parse": 0
   },
   {
    "key": "z910cc3cf7",
@@ -1949,7 +2124,8 @@
     "分类url": "https://www.olehdtv.com/index.php/vod/show/area/{area}/by/{by}/id/{cateId}/page/{catePg}/year/{year}.html",
     "分类": "電影$1#電視劇$2#綜藝$3#動漫$4",
     "地区": "大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "csp_YLSP",
@@ -1967,7 +2143,8 @@
     "分类url": "https://ylsp.tv/vodshow/{cateId}-{area}-{by}------{cateIPg}---{year}/",
     "分类": "電影$1#電視劇$2#綜藝$3#動漫$4",
     "地区": "大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他内地&港台&日韩&欧美国产&日本&欧美&其他"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Kan360",
@@ -1981,7 +2158,8 @@
     "fishjx": [
      "https://jx.xmflv.com/?url="
     ]
-   }
+   },
+   "parse": 0
   },
   {
    "key": "CZ",
@@ -2003,13 +2181,15 @@
      "https://www.czzy.site",
      "https://czzy.top"
     ]
-   }
+   },
+   "parse": 0
   },
   {
    "key": "ayf",
    "name": "[APP]愛壹帆",
    "type": 3,
-   "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/爱壹帆.py"
+   "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/爱壹帆.py",
+   "parse": 0
   },
   {
    "key": "奴娜",
@@ -2020,7 +2200,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.nntv.in/api.php/v1.vod"
+   "ext": "https://www.nntv.in/api.php/v1.vod",
+   "parse": 0
   },
   {
    "key": "gulu",
@@ -2038,7 +2219,8 @@
     "dataIv": "8R33VQSxzmCaHpEX",
     "init": "initV122",
     "ua": "Lavf/58.12.100"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zf7f19fd05",
@@ -2049,7 +2231,8 @@
    "changeable": 1,
    "api": "csp_Wwys",
    "jar": "https://gitlab.com/tenrecha/recha/-/raw/82ecd5637267c30d0fa740d4e618123b3cb5b1e8/jar/river-fman.jar;md5;ca48f92eac069c85a17e4ccf381d5f0a",
-   "ext": "https://vip.wwgz.cn:5200"
+   "ext": "https://vip.wwgz.cn:5200",
+   "parse": 0
   },
   {
    "key": "王子",
@@ -2063,7 +2246,8 @@
     "url": "https://app.95112475.xyz",
     "dataKey": "5a9w6x58dsq6z3a6",
     "dataIv": "5a9w6x58dsq6z3a6"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Rebo",
@@ -2075,7 +2259,8 @@
    "filterable": 0,
    "ext": {
     "url": "http://v.rbotv.cn"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zc57850cc9",
@@ -2096,7 +2281,8 @@
     "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
     "version": "1.0.0.3",
     "decrypt": "0"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "怀桑APP",
@@ -2112,7 +2298,8 @@
     "dataIv": "kj37zs29q22jk96t",
     "init": "initV122",
     "ua": "okhttp/3.10.0"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蓝鹰",
@@ -2128,7 +2315,8 @@
     "dataIv": "hagYExMdMkeWfemK",
     "init": "initV122",
     "ua": "okhttp/3.10.0"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蓝鸟",
@@ -2144,7 +2332,8 @@
     "dataIv": "oW5UxZ5kWVr1DI69",
     "init": "initV122",
     "ua": "okhttp/3.10.0"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "茉莉",
@@ -2158,7 +2347,8 @@
     "site": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
     "dataKey": "88689667dce61725",
     "dataIv": "88689667dce61725"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_哇哇APP",
@@ -2168,7 +2358,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "py_八天_APP",
@@ -2183,7 +2374,8 @@
     "api": "/api.php/getappapi",
     "datakey": "1111111111111111",
     "dataiv": "1111111111111111"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "FreeOK.py",
@@ -2192,7 +2384,8 @@
    "api": "./py/FreeOK.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "HonHon",
@@ -2207,7 +2400,8 @@
     "host": "https://short.fishcloud.top",
     "quality": "1080p",
     "danmu": false
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zfbabd5fbd",
@@ -2224,13 +2418,15 @@
     "编码": "UTF-8",
     "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
     "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "djjh",
    "name": "[短劇]短剧聚合",
    "type": 3,
-   "api": "./py/短剧聚合.py"
+   "api": "./py/短剧聚合.py",
+   "parse": 0
   },
   {
    "key": "z496790add",
@@ -2241,7 +2437,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "z4818b561d",
@@ -2253,7 +2450,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "parse": 0
   },
   {
    "key": "zb2a4ff2a3",
@@ -2262,7 +2460,8 @@
    "api": "./py/喜福短剧.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "zc627fc928",
@@ -2271,7 +2470,8 @@
    "api": "./py/悟圣短剧.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "py_西瓜卡通",
@@ -2280,7 +2480,8 @@
    "api": "./py/西瓜卡通.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "parse": 0
   },
   {
    "key": "花子",
@@ -2288,13 +2489,15 @@
    "type": 3,
    "api": "./py/huazi.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "MiFun",
    "name": "[動漫]MiFun",
    "type": 3,
-   "api": "./py/MiFun.py"
+   "api": "./py/MiFun.py",
+   "parse": 0
   },
   {
    "key": "py_元咲_APP",
@@ -2309,7 +2512,8 @@
     "api": "/api.php/getappapi",
     "datakey": "2c4h36abd96se10u",
     "dataiv": "2c4h36abd96se10u"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z60db6c19f",
@@ -2324,7 +2528,8 @@
     "api": "/api.php/getappapi",
     "datakey": "66dc309cbeeca454",
     "dataiv": "66dc309cbeeca454"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "zad3c026e4",
@@ -2339,7 +2544,8 @@
     "api": "/api.php/getappapi",
     "datakey": "nKfZ8KX6JTNWRzTD",
     "dataiv": "nKfZ8KX6JTNWRzTD"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_樱花",
@@ -2348,13 +2554,15 @@
    "api": "./py/樱花🔞.py",
    "searchable": 1,
    "filterable": 0,
-   "changeable": 1
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "ikbot",
    "name": "[採集]愛看機器人.py",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/爱看机器人.py"
+   "api": "https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/爱看机器人.py",
+   "parse": 0
   },
   {
    "key": "Music24bit",
@@ -2371,7 +2579,8 @@
      "邓紫棋",
      "薛之谦"
     ]
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z65d717cb8",
@@ -2381,7 +2590,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "zb72c853c1",
@@ -2394,7 +2604,8 @@
    "filterable": 1,
    "style": {
     "type": "list"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z156b224fd",
@@ -2420,7 +2631,8 @@
    "ext": "http://www.88kanqiu.one",
    "style": {
     "type": "list"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "TingBookJinXia",
@@ -2433,7 +2645,8 @@
    "ext": "https://m.ting15.com",
    "style": {
     "type": "list"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "drpyS_听友[听]",

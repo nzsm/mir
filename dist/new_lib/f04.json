@@ -10,49 +10,56 @@
    "quickSearch": 0,
    "filterable": 1,
    "indexs": 1,
-   "api": "./lib/apiv57uukw.js"
+   "api": "./lib/apiv57uukw.js",
+   "parse": 0
   },
   {
    "key": "🎒央视综合",
    "name": "🎒央视综合",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视综合.js"
+   "ext": "./js/🎒央视综合.js",
+   "parse": 0
   },
   {
    "key": "🎒央视经济",
    "name": "🎒央视经济",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视经济.js"
+   "ext": "./js/🎒央视经济.js",
+   "parse": 0
   },
   {
    "key": "🎒央视合集",
    "name": "🎒央视合集",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视合集.js"
+   "ext": "./js/🎒央视合集.js",
+   "parse": 0
   },
   {
    "key": "🎒央视新闻",
    "name": "🎒央视新闻",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视新闻.js"
+   "ext": "./js/🎒央视新闻.js",
+   "parse": 0
   },
   {
    "key": "🎒央视少儿",
    "name": "🎒央视少儿",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视少儿.js"
+   "ext": "./js/🎒央视少儿.js",
+   "parse": 0
   },
   {
    "key": "🎒央视大全",
    "name": "🎒央视大全",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🎒央视大全.js"
+   "ext": "./js/🎒央视大全.js",
+   "parse": 0
   },
   {
    "key": "山有木兮",
@@ -61,7 +68,8 @@
    "api": "./js/山有木兮.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "独播库",
@@ -70,7 +78,8 @@
    "api": "./js/独播库.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_白天鹅",
@@ -79,7 +88,8 @@
    "api": "./js/白天鹅[cat].js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "大米星球",
@@ -89,7 +99,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "短剧聚合",
@@ -98,7 +109,8 @@
    "api": "./js/短剧聚合.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "天天影院",
@@ -110,7 +122,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/天天影院.json"
+   "ext": "./json/天天影院.json",
+   "parse": 0
   },
   {
    "key": "短剧修复",
@@ -122,7 +135,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/短剧修复.json"
+   "ext": "./json/短剧修复.json",
+   "parse": 0
   },
   {
    "key": "短剧84",
@@ -134,7 +148,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/短剧84.json"
+   "ext": "./json/短剧84.json",
+   "parse": 0
   },
   {
    "key": "韩剧巴士",
@@ -146,7 +161,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/韩剧巴士.json"
+   "ext": "./json/韩剧巴士.json",
+   "parse": 0
   },
   {
    "key": "旺旺雪饼",
@@ -158,7 +174,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/旺旺雪饼.json"
+   "ext": "./json/旺旺雪饼.json",
+   "parse": 0
   },
   {
    "key": "奈飞好影院",
@@ -170,7 +187,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/奈飞好影院.json"
+   "ext": "./json/奈飞好影院.json",
+   "parse": 0
   },
   {
    "key": "米都影院",
@@ -182,7 +200,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/米都影院.json"
+   "ext": "./json/米都影院.json",
+   "parse": 0
   },
   {
    "key": "厂长资源",
@@ -190,73 +209,85 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/Lgexbpq.jar",
-   "ext": "./json/可可影视.json"
+   "ext": "./json/可可影视.json",
+   "parse": 0
   },
   {
    "key": "追影",
    "name": "追影",
    "type": 3,
-   "api": "./py/追影.py"
+   "api": "./py/追影.py",
+   "parse": 0
   },
   {
    "key": "影视工厂",
    "name": "影视工厂",
    "type": 3,
-   "api": "./py/影视工厂.py"
+   "api": "./py/影视工厂.py",
+   "parse": 0
   },
   {
    "key": "犀牛短剧",
    "name": "犀牛短剧",
    "type": 3,
-   "api": "./py/犀牛短剧.py"
+   "api": "./py/犀牛短剧.py",
+   "parse": 0
   },
   {
    "key": "厂长影视",
    "name": "厂长影视",
    "type": 3,
-   "api": "./py/厂长影视.py"
+   "api": "./py/厂长影视.py",
+   "parse": 0
   },
   {
    "key": "网飞TV",
    "name": "网飞TV",
    "type": 3,
-   "api": "./py/网飞TV.py"
+   "api": "./py/网飞TV.py",
+   "parse": 0
   },
   {
    "key": "看剧AI最终版",
    "name": "看剧AI最终版",
    "type": 3,
-   "api": "./py/看剧AI最终版.py"
+   "api": "./py/看剧AI最终版.py",
+   "parse": 0
   },
   {
    "key": "全能短剧",
    "name": "全能短剧",
    "type": 3,
-   "api": "./py/全能短剧.py"
+   "api": "./py/全能短剧.py",
+   "parse": 0
   },
   {
    "key": "剧圈圈",
    "name": "剧圈圈",
    "type": 3,
-   "api": "./py/剧圈圈.py"
+   "api": "./py/剧圈圈.py",
+   "parse": 0
   },
   {
    "key": "高清点播",
    "name": "高清点播",
    "type": 3,
-   "api": "./py/高清点播.py"
+   "api": "./py/高清点播.py",
+   "parse": 0
   },
   {
    "key": "七星聚合",
    "name": "七星聚合",
    "type": 3,
-   "api": "./py/七星聚合.py"
+   "api": "./py/七星聚合.py",
+   "parse": 0
   },
   {
    "key": "小苹果",
    "name": "小苹果",
    "type": 3,
-   "api": "./py/小苹果.py"
+   "api": "./py/小苹果.py",
+   "parse": 0
   },
   {
    "key": "✨麻花影视✨",
@@ -264,7 +295,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/1118.jar",
-   "ext": "./json/麻花影视.json"
+   "ext": "./json/麻花影视.json",
+   "parse": 0
   },
   {
    "key": "✨可可影视✨",
@@ -272,7 +304,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/Lgexbpq.jar",
-   "ext": "./json/可可影视.json"
+   "ext": "./json/可可影视.json",
+   "parse": 0
   },
   {
    "key": "可可影视💐",
@@ -321,13 +354,15 @@
     "分类": "电影$1#电视剧$2#综艺$4#动漫$3#短剧$6",
     "排序": "综合$1#最新$2#最热$3#评分$4",
     "二-c": "<script src=\"&&\"[包含:rdul][工具:源码#'截取'∬\"截取\"]"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "毒口条影视",
    "name": "毒口条影视",
    "type": 3,
-   "api": "./py/毒口条影视.py"
+   "api": "./py/毒口条影视.py",
+   "parse": 0
   },
   {
    "key": "py_采集之王",
@@ -338,7 +373,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_采集之王2",
@@ -349,7 +385,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_爱看机器",
@@ -360,7 +397,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "✨农民影视✨",
@@ -368,7 +406,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./lib/xyqxbpq.jar",
-   "ext": "./json/农民影视.json"
+   "ext": "./json/农民影视.json",
+   "parse": 0
   },
   {
    "key": "✨APP影院✨",
@@ -376,19 +415,22 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./lib/xyqxbpq.jar",
-   "ext": "./json/APP影院.json"
+   "ext": "./json/APP影院.json",
+   "parse": 0
   },
   {
    "key": "麒麟影视",
    "name": "麒麟影视",
    "type": 3,
-   "api": "./py/麒麟影视.py"
+   "api": "./py/麒麟影视.py",
+   "parse": 0
   },
   {
    "key": "百合影院",
    "name": "百合影院",
    "type": 3,
-   "api": "./py/百合影院.py"
+   "api": "./py/百合影院.py",
+   "parse": 0
   },
   {
    "key": "✨全看影视✨",
@@ -396,7 +438,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./lib/xyqxbpq.jar",
-   "ext": "./json/全看影视.json"
+   "ext": "./json/全看影视.json",
+   "parse": 0
   },
   {
    "key": "py_275听书",
@@ -406,7 +449,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_30剧集网",
@@ -416,7 +460,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_55影院",
@@ -426,7 +471,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_6080新视觉",
@@ -436,7 +482,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_6080影视",
@@ -446,7 +493,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_66大片网",
@@ -456,7 +504,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_808影院",
@@ -466,7 +515,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_99短剧网",
@@ -476,7 +526,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_爱看机器人",
@@ -486,7 +537,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_八度影院",
@@ -496,7 +548,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_八戒影视",
@@ -506,7 +559,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_八天电影",
@@ -516,7 +570,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_芭蕉剧场",
@@ -526,7 +581,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_白洋影院",
@@ -536,7 +592,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_百花影院",
@@ -546,7 +603,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_哔哩直播",
@@ -556,7 +614,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_采集聚合",
@@ -566,7 +625,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_蚕驰短剧",
@@ -576,7 +636,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_草莓影视",
@@ -586,7 +647,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_茶杯狐",
@@ -596,7 +658,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_厂长影视",
@@ -606,7 +669,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_厂长资源",
@@ -616,7 +680,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_初见影视",
@@ -626,7 +691,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_大白鲨影院",
@@ -636,7 +702,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_大马猴",
@@ -646,7 +713,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_大象短剧",
@@ -656,7 +724,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_袋鼠影视",
@@ -666,7 +735,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_低端影视",
@@ -676,7 +746,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_嘀嗒影视",
@@ -686,7 +757,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_第九短剧",
@@ -696,7 +768,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_第七影院",
@@ -706,7 +779,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_电影侠",
@@ -716,7 +790,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_蝶卡影视",
@@ -726,7 +801,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_动漫巴士",
@@ -736,7 +812,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_豆花影视",
@@ -746,7 +823,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_毒舌短剧",
@@ -756,7 +834,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_毒舌影视",
@@ -766,7 +845,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_独播库",
@@ -776,7 +856,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_短剧巴士",
@@ -786,7 +867,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_短剧大全",
@@ -796,7 +878,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_多多影视",
@@ -806,7 +889,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_多瑙影院",
@@ -816,7 +900,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_饭搭子影视",
@@ -826,7 +911,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_飞牛影视",
@@ -836,7 +922,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_枫叶4K",
@@ -846,7 +933,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_枫叶音乐",
@@ -856,7 +944,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_枫叶影院",
@@ -866,7 +955,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_高清点播",
@@ -876,7 +966,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_共和国动漫",
@@ -886,7 +977,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_共青春",
@@ -896,7 +988,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_咕噜咕噜",
@@ -906,7 +999,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_瓜子APP",
@@ -916,7 +1010,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_观风影视",
@@ -926,7 +1021,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_果果短剧",
@@ -936,7 +1032,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_韩小圈",
@@ -946,7 +1043,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_好剧屋",
@@ -956,7 +1054,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_河马剧场",
@@ -966,7 +1065,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_黑猫动漫",
@@ -976,7 +1076,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_红豆短剧",
@@ -986,7 +1087,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_华谊影视",
@@ -996,7 +1098,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_金牌APP",
@@ -1006,7 +1109,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_橘汁视频",
@@ -1016,7 +1120,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_剧下饭4K",
@@ -1026,7 +1131,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_剧OK",
@@ -1036,7 +1142,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_聚合直播",
@@ -1046,7 +1153,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_君念影院",
@@ -1056,7 +1164,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_咖啡直播",
@@ -1066,7 +1175,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_开端影视",
@@ -1076,7 +1186,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_开心短剧",
@@ -1086,7 +1197,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_开心影院",
@@ -1096,7 +1208,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_看剧AI",
@@ -1106,7 +1219,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_看戏影视",
@@ -1116,7 +1230,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_酷我音乐",
@@ -1126,7 +1241,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_麦田影院",
@@ -1136,7 +1252,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_美剧天堂",
@@ -1146,7 +1263,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_魔法影视",
@@ -1156,7 +1274,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_泥视频",
@@ -1166,7 +1285,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_农民影视",
@@ -1176,7 +1296,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_努努影院",
@@ -1186,7 +1307,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_泡泡影院",
@@ -1196,7 +1318,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_七味",
@@ -1206,7 +1329,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_奇点影视",
@@ -1216,7 +1340,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_奇优影院",
@@ -1226,7 +1351,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_麒麟影视",
@@ -1236,7 +1362,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_千千音乐",
@@ -1246,7 +1373,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_青空次元",
@@ -1256,7 +1384,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_青牛影视",
@@ -1266,7 +1395,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_青蛙影视",
@@ -1276,7 +1406,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_热播APP",
@@ -1286,7 +1417,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_骚火影视",
@@ -1296,7 +1428,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_山水影视",
@@ -1306,7 +1439,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_石榴短剧",
@@ -1316,7 +1450,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_视觉影院",
@@ -1326,7 +1461,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_手机影院",
@@ -1336,7 +1472,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_刷不停短剧",
@@ -1346,7 +1483,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_搜剧AI",
@@ -1356,7 +1494,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_兔岛影院",
@@ -1366,7 +1505,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_网飞猫",
@@ -1376,7 +1516,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_网飞TV",
@@ -1386,7 +1527,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_威视TV",
@@ -1396,7 +1538,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_未来影院",
@@ -1406,7 +1549,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_无极电影)",
@@ -1416,7 +1560,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_悟空影视",
@@ -1426,7 +1571,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_悟圣短剧",
@@ -1436,7 +1582,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_喜福短剧",
@@ -1446,7 +1593,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_夏日影院",
@@ -1456,7 +1604,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_仙腾影院",
@@ -1466,7 +1615,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_咸鱼影视",
@@ -1476,7 +1626,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_星辰影院",
@@ -1486,7 +1637,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_星梦Asmr",
@@ -1496,7 +1648,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_星芽短剧",
@@ -1506,7 +1659,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_兄弟影视",
@@ -1516,7 +1670,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_熊猫直播",
@@ -1526,7 +1681,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_一起影视",
@@ -1536,7 +1692,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_易听书网",
@@ -1546,7 +1703,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_音乐聚合",
@@ -1556,7 +1714,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_樱之空动漫",
@@ -1566,7 +1725,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_影子音乐",
@@ -1576,7 +1736,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_映刻短剧",
@@ -1586,7 +1747,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_悦听吧",
@@ -1596,7 +1758,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_云朵视频",
@@ -1606,7 +1769,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_在线短剧",
@@ -1616,7 +1780,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_真狼影视",
@@ -1626,7 +1791,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_枝枝影视",
@@ -1636,7 +1802,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_追光影视",
@@ -1646,7 +1813,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_追剧达人",
@@ -1656,7 +1824,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_追影",
@@ -1666,7 +1835,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_ASMR吧",
@@ -1676,7 +1846,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_CNFLIX",
@@ -1686,7 +1857,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_DJ呦呦",
@@ -1696,7 +1868,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_FoFo影院",
@@ -1706,7 +1879,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_ik4k影院",
@@ -1716,7 +1890,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_LIBVIO",
@@ -1726,7 +1901,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_MiFun动漫",
@@ -1736,7 +1912,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_pomo",
@@ -1746,7 +1923,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_vidhub",
@@ -1756,7 +1934,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_VS影院",
@@ -1766,7 +1945,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "py_ZIP0影视",
@@ -1776,7 +1956,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "✨饭搭子影院✨",
@@ -1809,7 +1990,8 @@
     "播放列表": "p:a",
     "播放标题": "p:a->text",
     "播放链接": "p:a->href"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "HGT影视",
@@ -1821,7 +2003,8 @@
     "简介": "小林子为您剧情介绍:+col-pd\">&&</p>",
     "分类url": "https://hgtvtv.com/video/{cateId}/area/{area}/class/{class}/page/{catePg}/year/{year}/",
     "分类": "短剧$duanju#电视剧$lianxuju#电影$dianying#动漫$dongman#综艺$zongyi"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "✨HGT影视✨",
@@ -1852,7 +2035,8 @@
     "播放列表": "p:a",
     "播放标题": "p:a->text",
     "播放链接": "p:a->href"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "秒看电影",
@@ -1864,13 +2048,15 @@
     "线路数组": "#ewave-playlist-&&</li>",
     "分类url": "https://miaokan8.cc/mk-kan/{cateId}-{area}--{class}-----{catePg}---{year}/",
     "分类": "短剧$duanju#电视剧$lianxuju#电影$dianying#动漫$dongman#综艺$zongyi#影视解说$yingshijieshuo"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "东方影院",
    "name": "东方影院",
    "type": 3,
-   "api": "./py/东方影院.py"
+   "api": "./py/东方影院.py",
+   "parse": 0
   },
   {
    "key": "APP影院",
@@ -1883,7 +2069,8 @@
    "filterable": 1,
    "ext": {
     "分类url": "https://www.appmovie.click/index.php/vod/show/area/{area}/by/{by}/id/{cateId}/page/{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "三三影院",
@@ -1896,7 +2083,8 @@
     "编码": "UTF-8",
     "分类url": "https://www.qiju.cc/;;!",
     "简介": "🍁风辰🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "无广告TV",
@@ -1916,7 +2104,8 @@
     "搜索url": "https://www.5ggtv.com/vodsearch/{wd}----------{pg}---.html",
     "分类url": "https://www.5ggtv.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$23#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "北京影院",
@@ -1949,7 +2138,8 @@
     "播放列表": "p:a",
     "播放标题": "p:a->text",
     "播放链接": "p:a->href"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "🌸可可影视",
@@ -1997,13 +2187,15 @@
     "搜索副标题": "tags\">&&</div>",
     "搜索图片": "{{图片前缀-c}}+data-original=\"&&\"",
     "搜索链接": "href=\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "58影视APP",
    "name": "58影视APP",
    "type": 3,
-   "api": "./py/58影视APP.py"
+   "api": "./py/58影视APP.py",
+   "parse": 0
   },
   {
    "key": "南瓜影院",
@@ -2027,7 +2219,8 @@
     "分类url": "https://www.jyhgdl.com/ngwushow/{cateId}-{area}-------{catePg}---.html",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#",
     "类型": "动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#记录片$13#悬疑片$14犯罪片$15#动画片$16#||国产剧$17#港台剧$18#日韩剧$20#欧美剧$21#海外剧$22#||大陆综艺$23#港台综艺$24#日韩综艺$25#欧美综艺$26#||国产动漫$27#日韩动漫$28#欧美动漫$29#其他动漫$30#||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "猪猪影院",
@@ -2039,7 +2232,8 @@
     "编码": "UTF-8",
     "分类": "恐怖片$39#动作片$6#喜剧片$7#爱情片$8#科幻片$9#剧情片$10#战争片$11#纪录片$12#热门短剧$40#国产剧$13#香港剧$14#韩国剧$15#欧美剧$16#台湾剧$22#日本剧$21#泰国剧$20#海外剧$23#综艺节目$3#樱花动漫$4#",
     "分类url": "http://www.zz1yy.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "低端影视",
@@ -2051,7 +2245,8 @@
     "编码": "UTF-8",
     "分类": "电影$dianying#电视剧$juji#动漫$dongman#",
     "分类url": "https://ddys.la/category/{cateId}-{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "影视仓库",
@@ -2064,7 +2259,8 @@
     "编码": "UTF-8",
     "分类url": "https://yscku.com/;;!",
     "简介": "🍁问天🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "五五影视",
@@ -2077,7 +2273,8 @@
     "编码": "UTF-8",
     "分类url": "https://www.wuwuys.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
     "分类": "电视剧$2#电影$1#综艺$3#动漫$4#短剧$5"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "xiaozhen",
@@ -2093,7 +2290,8 @@
     "线路标题": ">&&<",
     "分类url": "http://dyxz.tv/list/{cateId}_{catePg}.html",
     "分类": "电影$1#电视剧$2#动漫$3#综艺$4"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "快点播",
@@ -2105,7 +2303,8 @@
     "简介": "为您剧情介绍:+detail-content\" style=*>&&</span>",
     "分类url": "http://www.quickvod.cc/type/{cateId}/page/{catePg}.html",
     "分类": "电视剧$2#电影$1#动漫$4#综艺$3"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "cat_孜然影视",
@@ -2114,7 +2313,8 @@
    "api": "./js/cat_孜然影视.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_金帝影视",
@@ -2123,7 +2323,8 @@
    "api": "./js/cat_金帝影视.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_花花影院",
@@ -2132,7 +2333,8 @@
    "api": "./js/cat_花花影院.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_七味网",
@@ -2141,7 +2343,8 @@
    "api": "./js/cat_七味网.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_3Q影视",
@@ -2150,14 +2353,16 @@
    "api": "./js/cat_3Q影视.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "热播影视大全",
    "name": "热播影视大全|APP",
    "type": 3,
    "api": "./js/RJAPP.js",
-   "ext": "http://v.rbotv.cn"
+   "ext": "http://v.rbotv.cn",
+   "parse": 0
   },
   {
    "key": "飞流视频",
@@ -2172,7 +2377,8 @@
     "线路标题": ">&&<",
     "分类": "电影$151438147786375168#电视剧$151438147794763777#综艺$151438147807346691#动漫$151438147807346690#体育$151438147807346693#短剧$331153971999670710#",
     "分类url": "https://www.flixflop.com/explore/{cateId}?page={catePg}"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "新视觉2",
@@ -2202,7 +2408,8 @@
     "嗅探词": ".mp4#.m3u8#.flv",
     "分类url": "https://www.sitv.com.cn/sitv/play/list?pageNum={catePg}&pageSize=10&categoryId={cateId}",
     "分类": "电影$238#动画电影$240#剧集$242#少儿$2472"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "橘猫影视",
@@ -2229,7 +2436,8 @@
     "年份值": "*",
     "排序": "按最新&按最热&按评分",
     "排序值": "time&hits&score"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "天启影视",
@@ -2245,7 +2453,8 @@
     "播放链接": "href=\"&&\"",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#",
     "分类url": "https://www.tianqitv.net/vodlist/{cateId}?catid=0&type=&area=&year=&page={catePg}"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "🐱影视大全",
@@ -2258,7 +2467,8 @@
     "编码": "UTF-8",
     "分类url": "https://www.yingshiworld.com/;;!",
     "简介": "凯少爷水印广告勿信，谨防诈骗"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "😍星期六",
@@ -2299,7 +2509,8 @@
     "搜索链接": "href=\"&&\"",
     "筛选": "1",
     "类型": "动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#奇幻片$26#邵氏电影$29#||国产剧$13#港剧$14#台剧$21#欧美剧$16#韩剧$15#日剧$20#海外剧$23#记录片$22#泰剧$27#短剧$30#||空||空||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "华语影视",
@@ -2357,7 +2568,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "国产电视剧$guochanju#港台电视剧$gangtaiju#日韩电视剧$rihanju#欧美电视剧$oumeiju#泰国电视剧$taiguoju||动作电影$dongzuopian#喜剧电影$xijupian#爱情电影$aiqingpian#科幻电影$kehuanpian#恐怖电影$kongbupian#剧情电影$juqingpian#战争电影$zhanzhengpian#悬疑电影$xuanyipian#犯罪电影$fanzuipian#奇幻电影$qihuanpian#邵氏电影$shaoshidianying#古装电影$guzhuangpian#灾难电影$zainanpian#记录片$jilupian#历史片$lishipian||大陆综艺$daluzongyi#日韩综艺$rihanzongyi#港台综艺$gangtaizongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#日韩动漫$rihandongman#欧美动漫$oumeidongman||短剧$shuangwenduanju"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蓝光电影院",
@@ -2399,7 +2611,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作片$7#喜剧片$8#爱情片$9#科幻片$10#恐怖片$11#剧情片$12#战争片$29#纪录片$13||国产剧$14#港剧$15#台湾剧$16#韩剧$17#日剧$18#泰剧$31#欧美剧$19#海外剧$20||大陆综艺$21#日韩综艺$22#港台综艺$23#欧美综艺$24||国产动漫$25#日本动漫$26#欧美动漫$27#海外动漫$28||空||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "星星影视",
@@ -2440,7 +2653,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作片$7#喜剧片$8#爱情片$9#科幻片$10#恐怖片$11#剧情片$12#犯罪片$29#战争片$13||国产剧$14#港剧$15#台湾剧$16#短剧$40#韩剧$17#日剧$18#泰剧$31#欧美剧$19#海外剧$20||大陆综艺$21#日韩综艺$22#港台综艺$23#欧美综艺$24||国产动漫$25#日本动漫$26#欧美动漫$27#海外动漫$28||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z8d2d07be4",
@@ -2497,7 +2711,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作片$9#喜剧片$10#爱情片$11#犯罪片$13#恐怖片$14#科幻片$12#悬疑片$15#剧情片$18#动画片$19#战争片$20||国产剧$22#香港剧$23#台湾剧$24#欧美剧$25#日本剧$27#韩国剧$28#东南亚$29#其他剧$30||大陆综艺$31#港台综艺$32#日韩综艺$34#欧美综艺$36#其他综艺$37||国产动漫$38#日韩动漫$39#欧美动漫$40#其他动漫$41||女频恋爱$53#反转爽剧$54#脑洞悬疑$55#年代穿越$56#古装仙侠$57#现代都市$58"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "XBPQ_星辰",
@@ -2523,7 +2738,8 @@
     "搜索模式": "1",
     "分类url": "https://www.ruidehai.com/type/{cateId}/area/{area}/class/{class}/lang/{lang}/letter/{letter}/year/{year}.html",
     "分类": "伦理$1140#电影$1111#电视剧$1112#动漫$1114#综艺$1113"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "XBPQ_天天",
@@ -2549,7 +2765,8 @@
     "搜索模式": "1",
     "分类url": "http://www.toutiaonet.com/ttdy/{cateId}/area/{area}/lang/{lang}/letter/{lang}/year/{year}.html",
     "分类": "电影$dianying#电视剧$dianshiju#国产剧$guochan#福利$fuli"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "XBPQ_影视乐园",
@@ -2575,7 +2792,8 @@
     "搜索模式": "1",
     "分类url": "https://www.sylssk.com/show/{cateId}/letter/{letter}/page/{catePg}.html",
     "分类": "电影$dianying#电视剧$dianshiju#动漫$dongman#综艺$zongyi"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "努努影院",
@@ -2583,7 +2801,8 @@
    "type": 3,
    "api": "./py/努努影院.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "时代TV",
@@ -2593,7 +2812,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/时代TV.json"
+   "ext": "./json/时代TV.json",
+   "parse": 0
   },
   {
    "key": "红果影院",
@@ -2603,7 +2823,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/红果影院.json"
+   "ext": "./json/红果影院.json",
+   "parse": 0
   },
   {
    "key": "蜜蜂影库",
@@ -2615,7 +2836,8 @@
     "编码": "UTF-8",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#记录片$16#精品$17#",
     "分类url": "https://www.mifengyingku.com/vod-type-id-{cateId}-pg-{catePg}/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "太乙影视XYQHiker",
@@ -2685,7 +2907,8 @@
     "是否开启手动嗅探": "0",
     "手动嗅探视频链接关键词": ".mp4#.m3u8#.flv#obj/tos",
     "手动嗅探视频链接过滤词": ".html#=http#=https"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "滴答影视",
@@ -2742,7 +2965,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作$6#喜剧$7#爱情$8#科幻$9#恐怖$10#剧情$11#战争$12||国产剧$13#港台剧$14#日韩剧$15#海外剧$16||大陆综艺$17#港台综艺$18#日韩综艺$20#欧美综艺$21||国产动漫$24#日韩动漫$25#港台动漫$26#欧美动漫$27"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "豆花逍遥",
@@ -2789,7 +3013,8 @@
     "分类": "大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大",
     "分类值": "*",
     "筛选": "1"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "豆花影视",
@@ -2838,7 +3063,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$fanzuipian#纪录片$guzhangpian||国产剧$guochanju#港剧$gangju#台湾剧$taiwanju#韩剧$hanju#日剧$riju#泰剧$taiju#欧美剧$oumeiju#海外剧$haiwaiju||大陆综艺$daluzongyi#日韩综艺$rihanzongyi#港台综艺$gangtaizongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#日本动漫$ribendongman#欧美动漫$oumeidongman#海外动漫$haiwaidongman||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "KBu影视",
@@ -2896,7 +3122,8 @@
     "排序值": "time&hits&up&score&hits_week&hits_month",
     "筛选": "1",
     "类型": "动作片$dongzuo#喜剧片$xiju#科幻片$kehuan#恐怖片$kongbu#爱情片$aiqing#战争片$zhanzheng#剧情片$juqing||国产$guochan#韩剧$hanju#短剧$duanju#泰剧$taiju#美剧$meiju#港剧$gangju#日剧$riju#台剧$taibei||空||空||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "拉米影视",
@@ -2953,7 +3180,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "福利片$lunlipian#动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#犯罪片$fanzuipian#战争片$zhanzhengpian||国产剧$guochanju#港剧$gangju#台湾剧$taiwanju#韩剧$hanju#日剧$riju#泰剧$taiju#欧美剧$oumeiju#海外剧$haiwaiju||大陆综艺$daluzongyi#日韩综艺$rihanzongyi#港台综艺$gangtaizongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#日本动漫$ribendongman#欧美动漫$oumeidongman#海外动漫$haiwaidongman#里番动漫$lifandongman||女频恋爱$nupinlianai#反转爽剧$fanzhuanshuangju#脑洞悬疑$naodongxuanyi#古装仙侠$guzhuangxianxia#年代穿越$niandaichuanyue#现代都市$xiandaidushi||港台伦理$gangtailunli#韩国伦理$hanguolunli#西方伦理$xifanglunli#日本伦理$ribenlunli"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "片吧影视",
@@ -3010,7 +3238,8 @@
     "排序值": "time&hits&up&score",
     "筛选": "1",
     "类型": "动作片$5#喜剧片$6#恐怖片$7#科幻片$8#爱情片$9#剧情片$10#战争片$11||国产剧$13#港台剧$14#欧美剧$15#日韩剧$16#海外剧$17||节目秀$23#纪录片$12#赛事$26||动画电影$21#动画剧集$22"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "神马影视",
@@ -3067,7 +3296,8 @@
     "排序值": "addtime&hits&gold",
     "筛选": "1",
     "类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#战争片$zhanzhengpian#剧情片$juqingpian#纪录片$jilupian#动画片$donghuapian||国产剧$guocanju#香港剧$xianggangju#欧美剧$oumeiju#日本剧$ribenju#海外剧$haiwaiju#台湾剧$taiwanju#韩国剧$hanguoju#泰国剧$taiguoju#||空||空"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "爱你影视",
@@ -3133,7 +3363,8 @@
     "字母值": "*",
     "剧情": "喜剧&爱情&恐怖&动作&科幻&剧情&战争&警匪&犯罪&动画&奇幻&武侠&冒险&枪战&恐怖&悬疑&惊悚&经典&青春&文艺&微电影&古装&历史&运动&农村&儿童&网络电影||古装&战争&青春偶像&喜剧&家庭&犯罪&动作&奇幻&剧情&历史&经典&乡村&情景&商战&网剧&其他||选秀&情感&访谈&播报&旅游&音乐&美食&纪实&曲艺&生活&游戏互动&财经&求职||情感&科幻&热血&推理&搞笑&冒险&萝莉&校园&动作&机战&运动&战争&少年&少女&社会&原创&亲子&益智&励志&其他||重生民国&穿越现代&反转爽剧&言情总裁&现代都市&古装仙侠&悬疑烧脑",
     "剧情值": "*"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "秒播影院",
@@ -3194,21 +3425,24 @@
     "字母值": "*",
     "排序": "时间&人气&评分",
     "排序值": "time&hits&score"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "39影视",
    "name": "39影视",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/39影视.js"
+   "ext": "./js/39影视.js",
+   "parse": 0
   },
   {
    "key": "📺PTT优[📺]",
    "name": "📺PTT优[📺]",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/📺PTT优[📺].js"
+   "ext": "./js/📺PTT优[📺].js",
+   "parse": 0
   },
   {
    "key": "猎手影视",
@@ -3218,7 +3452,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "星河影视",
@@ -3228,7 +3463,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "飞快TV",
@@ -3237,7 +3473,8 @@
    "api": "./js/drpy2.min.js",
    "searchable": 1,
    "changeable": 1,
-   "ext": "./lib/飞快tv.js"
+   "ext": "./lib/飞快tv.js",
+   "parse": 0
   },
   {
    "key": "游子视频",
@@ -3254,7 +3491,8 @@
     "分类url": "https://youzisp.tv/vodshow/{cateId}--------{catePg}---.html",
     "分类": "电影$dianying#电视剧$dianshiju#纪录片$jilupian#动漫$dongman#综艺$zongyi",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "西瓜",
@@ -3269,7 +3507,8 @@
    "ext": {
     "分类url": "https://sszzyy.com/index.php/vod/type/id/{cateId}/page/{catePg}.html",
     "线路标题": "data-toggle=\"tab\">&&</a>"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "LIBVIO-xyq",
@@ -3279,7 +3518,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./lib/LIBVIO-xyq.json"
+   "ext": "./lib/LIBVIO-xyq.json",
+   "parse": 0
   },
   {
    "key": "4k影视",
@@ -3303,7 +3543,8 @@
     "播放标题": "🌹+>&&<",
     "播放链接": "href=\"&&\"",
     "跳转播放链接": "var player_*\"url\":\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "c5",
@@ -3317,7 +3558,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<",
     "分类ID": "/m/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "五一影视",
@@ -3339,7 +3581,8 @@
     "搜索url": "https://www.51kjy.com/vodsearch/{wd}----------{pg}---.html",
     "分类url": "https://www.51kjy.com/vodshow/{cateId}-{area}--{class}-{lang}-------{year}.html",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#动画片$35#短剧$36#动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#纪录片$24#国产剧$13#港剧$14#台剧$15#日剧$16#泰剧$20#韩剧$21"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "好影快看",
@@ -3354,7 +3597,8 @@
     "副标题": "<div class=\"module-item-note\">&&</div>",
     "线路标题": "data-dropdown-value=\"&&\"",
     "分类url": "https://www.hitv.app/show/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "麦田影视",
@@ -3369,7 +3613,8 @@
     "线路标题": "dianying\"></i>&&<span",
     "副标题": "<span class=\"public-list-prb hide ft2\">&&</span>",
     "分类url": "https://www.mtyy1.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "z7df1e7b2e",
@@ -3380,7 +3625,8 @@
    "ext": {
     "分类url": "https://kpkuang.bond/;;!",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "泥视频",
@@ -3391,7 +3637,8 @@
    "ext": {
     "分类url": "https://www.nivod.vip/;;!",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "剧屋",
@@ -3401,7 +3648,8 @@
    "api": "csp_XBPQ",
    "ext": {
     "分类url": "https://m.juwu.tv/vod-type/{cateId}.html;;"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "枝枝影视",
@@ -3415,7 +3663,8 @@
    "ext": {
     "副标题": "<div class=\"tag text-overflow\">&&</div>",
     "分类url": "http://zzoc.cc/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "影视大全",
@@ -3426,7 +3675,8 @@
    "ext": {
     "分类url": "https://www.yingshiworld.com/;;!",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Omofun动漫",
@@ -3442,70 +3692,80 @@
     "播放链接": "href=\"&&\"",
     "分类": "日漫$1#国漫$2#动画$5#剧场$24#特摄$4#美漫$3#",
     "分类url": "https://www.omofuna.com/type/{cateId}-{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "56动漫",
    "name": "56｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/56动漫.js"
+   "ext": "./js/56动漫.js",
+   "parse": 0
   },
   {
    "key": "NT动漫",
    "name": "NT｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/NT动漫.js"
+   "ext": "./js/NT动漫.js",
+   "parse": 0
   },
   {
    "key": "Anime1",
    "name": "A1｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/Anime1.js"
+   "ext": "./js/Anime1.js",
+   "parse": 0
   },
   {
    "key": "樱花动漫",
    "name": "樱花｜动漫",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./lib/樱花动漫.json"
+   "ext": "./lib/樱花动漫.json",
+   "parse": 0
   },
   {
    "key": "好看动漫",
    "name": "好看｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/好看动漫.js"
+   "ext": "./js/好看动漫.js",
+   "parse": 0
   },
   {
    "key": "奇米动漫",
    "name": "奇米｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/奇米动漫.js"
+   "ext": "./js/奇米动漫.js",
+   "parse": 0
   },
   {
    "key": "动漫岛",
    "name": "动漫岛｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/动漫岛.js"
+   "ext": "./js/动漫岛.js",
+   "parse": 0
   },
   {
    "key": "去看吧",
    "name": "去看吧｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/去看吧.js"
+   "ext": "./js/去看吧.js",
+   "parse": 0
   },
   {
    "key": "异世界",
    "name": "异世界｜动漫",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/异世界.js"
+   "ext": "./js/异世界.js",
+   "parse": 0
   },
   {
    "key": "悟空影视",
@@ -3521,7 +3781,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "永乐视频",
@@ -3536,7 +3797,8 @@
     "类型": "动作片$6#喜剧片$7#爱情片$8#科幻片$9#奇幻片$10#恐怖片$11#剧情片$12#战争片$20#动画片$26#悬疑片$22#冒险片$23#犯罪片$24#惊悚片$45#歌舞片$46#灾难片$47#网络片$48||国产剧$13#港台剧$14#日剧$15#韩剧$33#欧美剧$16#泰剧$34#新马剧$35#其他剧$25||内地综艺$27#港台综艺$28#日本综艺$29#韩国综艺$36#欧美综艺$30#新马泰综艺$37#其他综艺$38||国产动漫$31#日本动漫$32#韩国动漫$39#港台动漫$40#新马泰动漫$41#欧美动漫$42#其他动漫$43",
     "分类url": "https://www.ylys.tv/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}/",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "影梦影视",
@@ -3549,7 +3811,8 @@
     "编码": "UTF-8",
     "分类url": "https://m.yingmeng.net/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
     "分类": "电影$1#电视剧$2#动漫$3#综艺$4#短剧$35#体育$39#电影解说$44"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蓝光影院",
@@ -3560,7 +3823,8 @@
    "ext": {
     "分类": "电影$1#电视剧$2#动漫$20#综艺$24#豆瓣TOP250$-1",
     "分类url": "https://www.languang.pro/vodshow/{cateId}-{area}-{by}-{class}--{letter}---{catePg}---{year}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "鬼片之家",
@@ -3571,7 +3835,8 @@
    "ext": {
     "分类": "鬼片大全$1#电视剧$2#动漫$4",
     "分类url": "https://www.guipian365.com/vodshow/{cateId}{class}--{by}---{letter}---{catePg}---.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "面包网",
@@ -3587,7 +3852,8 @@
     "线路数组": "hl-tabs-btnhl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "看戏网",
@@ -3603,7 +3869,8 @@
     "线路数组": "hl-tabs-btnhl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "MX动漫",
@@ -3619,7 +3886,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "大鱼影视",
@@ -3635,7 +3903,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "特看网",
@@ -3651,7 +3920,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷??水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "量子影视",
@@ -3667,7 +3937,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "青柠影院",
@@ -3683,7 +3954,8 @@
     "线路数组": "hl-tabs-btnhl-slide-swiper&&</a>",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "美益达影剧",
@@ -3699,7 +3971,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "统一影视",
@@ -3715,7 +3988,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "热播之家",
@@ -3731,7 +4005,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "哆啦新番社",
@@ -3758,7 +4033,8 @@
     "分类": "全部$0#动画$20#剧场版$21#MV$22#预告片$23#直播$27#同人$25#民间$26#目录$28#中篇$30",
     "剧情": "哆啦A梦新番$1#新哆啦A梦 台湾配音$2#哆啦A梦剧场版$3#最新预告片$6#剧场版集合$7#哆啦A梦MV$4#哆啦A梦七小子集合$11#生日特别篇$19#哆啦A梦生日特别篇$12#哆啦美生日特别篇$14#大雄生日特别篇$13#静香生日特别篇$15#胖虎生日特别篇$16#小夫生日特别篇$17#24小时直播$24#哆啦A梦中篇附映$29#哆啦A梦大山版 - 哆啦a梦1979版国语旧版 - 旧版$31#哆啦A梦大山修复&补档区$32#藤子·F·不二雄【其它动画】$33",
     "排序": "全部$0#完结$2#连载$1#待定$-1"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "OmoFun动漫",
@@ -3774,7 +4050,8 @@
     "线路数组": "hl-tabs-btn hl-slide-swiper&&</a >",
     "线路标题": "🍁凯少爷🍁祝您观影愉快🍁",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "红果短剧能看全集",
@@ -3785,7 +4062,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_七猫短剧",
@@ -3796,7 +4074,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_小七猫短剧",
@@ -3807,7 +4086,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_七猫色短剧",
@@ -3818,7 +4098,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "黄瓜",
@@ -3829,7 +4110,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_黄果剧场",
@@ -3840,7 +4122,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_奥特曼",
@@ -3851,7 +4134,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "短剧粉",
@@ -3865,7 +4149,8 @@
     "线路标题": ">&&<",
     "分类": "现代都市$21#女频爱恋$2#反转爽剧$3#年代穿越$5#脑洞悬疑$4#古装仙侠$20#",
     "分类url": "https://www.djfen.cc/list/{cateId}-{catePg}/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "cat_锦鲤短剧",
@@ -3874,7 +4159,8 @@
    "api": "./js/cat_锦鲤短剧.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_红果短剧",
@@ -3883,7 +4169,8 @@
    "api": "./js/cat_红果短剧.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_星芽短剧",
@@ -3892,7 +4179,8 @@
    "api": "./js/cat_星芽短剧.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "netshort短剧",
@@ -3900,7 +4188,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/netshort.json"
+   "ext": "./json/netshort.json",
+   "parse": 0
   },
   {
    "key": "168短剧",
@@ -3908,7 +4197,8 @@
    "type": 3,
    "api": "./py/168短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "PTT短剧",
@@ -3916,7 +4206,8 @@
    "type": 3,
    "api": "./py/PTT短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "五五短剧",
@@ -3924,7 +4215,8 @@
    "type": 3,
    "api": "./py/五五短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "星芽短剧",
@@ -3932,7 +4224,8 @@
    "type": 3,
    "api": "./py/星芽短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "热播短剧",
@@ -3940,7 +4233,8 @@
    "type": 3,
    "api": "./py/热播短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "牛牛短剧",
@@ -3948,7 +4242,8 @@
    "type": 3,
    "api": "./py/牛牛短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "短剧大全",
@@ -3956,7 +4251,8 @@
    "type": 3,
    "api": "./py/短剧大全.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "短剧网站",
@@ -3964,7 +4260,8 @@
    "type": 3,
    "api": "./py/短剧网站.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "花生短剧",
@@ -3972,7 +4269,8 @@
    "type": 3,
    "api": "./py/花生短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "软鸭短剧",
@@ -3980,7 +4278,8 @@
    "type": 3,
    "api": "./py/软鸭短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "锦鲤短剧",
@@ -3988,7 +4287,8 @@
    "type": 3,
    "api": "./py/锦鲤短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "zec81c3633",
@@ -3996,7 +4296,8 @@
    "type": 3,
    "api": "./py/集百短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "河马短剧",
@@ -4004,7 +4305,8 @@
    "type": 3,
    "api": "./py/河马短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "西饭短剧",
@@ -4012,7 +4314,8 @@
    "type": 3,
    "api": "./py/西饭短剧.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "z5d4d7188d",
@@ -4022,7 +4325,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/PTT短剧.json"
+   "ext": "./json/PTT短剧.json",
+   "parse": 0
   },
   {
    "key": "一起看短剧",
@@ -4032,7 +4336,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/一起看短剧.json"
+   "ext": "./json/一起看短剧.json",
+   "parse": 0
   },
   {
    "key": "七味短剧",
@@ -4042,7 +4347,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/七味短剧.json"
+   "ext": "./json/七味短剧.json",
+   "parse": 0
   },
   {
    "key": "乾坤短剧",
@@ -4052,7 +4358,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/乾坤短剧.json"
+   "ext": "./json/乾坤短剧.json",
+   "parse": 0
   },
   {
    "key": "五点短剧-xyq",
@@ -4062,7 +4369,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/五点短剧-xyq.json"
+   "ext": "./json/五点短剧-xyq.json",
+   "parse": 0
   },
   {
    "key": "五点短剧",
@@ -4072,7 +4380,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/五点短剧.json"
+   "ext": "./json/五点短剧.json",
+   "parse": 0
   },
   {
    "key": "优短剧",
@@ -4082,7 +4391,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/优短剧.json"
+   "ext": "./json/优短剧.json",
+   "parse": 0
   },
   {
    "key": "z4b574517b",
@@ -4092,7 +4402,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/全能短剧.json"
+   "ext": "./json/全能短剧.json",
+   "parse": 0
   },
   {
    "key": "八戒短剧",
@@ -4102,7 +4413,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/八戒短剧.json"
+   "ext": "./json/八戒短剧.json",
+   "parse": 0
   },
   {
    "key": "唐人街短剧",
@@ -4112,7 +4424,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/唐人街短剧.json"
+   "ext": "./json/唐人街短剧.json",
+   "parse": 0
   },
   {
    "key": "天龙短剧",
@@ -4122,7 +4435,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/天龙短剧.json"
+   "ext": "./json/天龙短剧.json",
+   "parse": 0
   },
   {
    "key": "奶茶短剧",
@@ -4132,7 +4446,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/奶茶短剧.json"
+   "ext": "./json/奶茶短剧.json",
+   "parse": 0
   },
   {
    "key": "安迪短剧",
@@ -4142,7 +4457,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/安迪短剧.json"
+   "ext": "./json/安迪短剧.json",
+   "parse": 0
   },
   {
    "key": "开尔短剧",
@@ -4152,7 +4468,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/开尔短剧.json"
+   "ext": "./json/开尔短剧.json",
+   "parse": 0
   },
   {
    "key": "微云短剧",
@@ -4162,7 +4479,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/微云短剧.json"
+   "ext": "./json/微云短剧.json",
+   "parse": 0
   },
   {
    "key": "明星短剧",
@@ -4172,7 +4490,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/明星短剧.json"
+   "ext": "./json/明星短剧.json",
+   "parse": 0
   },
   {
    "key": "有听网-xyq",
@@ -4182,7 +4501,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/有听网-xyq.json"
+   "ext": "./json/有听网-xyq.json",
+   "parse": 0
   },
   {
    "key": "毒舌短剧",
@@ -4192,7 +4512,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/毒舌短剧.json"
+   "ext": "./json/毒舌短剧.json",
+   "parse": 0
   },
   {
    "key": "深港音乐汇mp3",
@@ -4202,7 +4523,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/深港音乐汇mp3.json"
+   "ext": "./json/深港音乐汇mp3.json",
+   "parse": 0
   },
   {
    "key": "z2db80252d",
@@ -4212,7 +4534,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/热播短剧.json"
+   "ext": "./json/热播短剧.json",
+   "parse": 0
   },
   {
    "key": "电影100短剧",
@@ -4222,7 +4545,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/电影100短剧.json"
+   "ext": "./json/电影100短剧.json",
+   "parse": 0
   },
   {
    "key": "番茄短剧1",
@@ -4232,7 +4556,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/番茄短剧1.json"
+   "ext": "./json/番茄短剧1.json",
+   "parse": 0
   },
   {
    "key": "白羊短剧",
@@ -4242,7 +4567,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/白羊短剧.json"
+   "ext": "./json/白羊短剧.json",
+   "parse": 0
   },
   {
    "key": "短剧王",
@@ -4252,7 +4578,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/短剧王.json"
+   "ext": "./json/短剧王.json",
+   "parse": 0
   },
   {
    "key": "稀饭短剧",
@@ -4262,7 +4589,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/稀饭短剧.json"
+   "ext": "./json/稀饭短剧.json",
+   "parse": 0
   },
   {
    "key": "网飞短剧",
@@ -4272,7 +4600,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/网飞短剧.json"
+   "ext": "./json/网飞短剧.json",
+   "parse": 0
   },
   {
    "key": "老王短剧",
@@ -4282,7 +4611,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/老王短剧.json"
+   "ext": "./json/老王短剧.json",
+   "parse": 0
   },
   {
    "key": "趣映坊短剧",
@@ -4292,7 +4622,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/趣映坊短剧.json"
+   "ext": "./json/趣映坊短剧.json",
+   "parse": 0
   },
   {
    "key": "追剧短剧1",
@@ -4302,7 +4633,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/追剧短剧1.json"
+   "ext": "./json/追剧短剧1.json",
+   "parse": 0
   },
   {
    "key": "追剧短剧2",
@@ -4312,7 +4644,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/追剧短剧2.json"
+   "ext": "./json/追剧短剧2.json",
+   "parse": 0
   },
   {
    "key": "闪闪音乐网",
@@ -4322,7 +4655,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/闪闪音乐网.json"
+   "ext": "./json/闪闪音乐网.json",
+   "parse": 0
   },
   {
    "key": "麦田短剧",
@@ -4332,7 +4666,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/麦田短剧.json"
+   "ext": "./json/麦田短剧.json",
+   "parse": 0
   },
   {
    "key": "次元城动画",
@@ -4340,7 +4675,8 @@
    "type": 3,
    "api": "./py/次元城动画.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "戏 曲",
@@ -4350,7 +4686,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/Blixq.json"
+   "ext": "./json/Blixq.json",
+   "parse": 0
   },
   {
    "key": "相声小品",
@@ -4360,7 +4697,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/Blixs.json"
+   "ext": "./json/Blixs.json",
+   "parse": 0
   },
   {
    "key": "潮 汕",
@@ -4370,7 +4708,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/Bli潮汕.json"
+   "ext": "./json/Bli潮汕.json",
+   "parse": 0
   },
   {
    "key": "演唱会",
@@ -4380,7 +4719,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/演唱会.json"
+   "ext": "./json/演唱会.json",
+   "parse": 0
   },
   {
    "key": "MTV",
@@ -4394,7 +4734,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./json/MTV.json"
+   "ext": "./json/MTV.json",
+   "parse": 0
   },
   {
    "key": "🅱️哔哩哔哩",
@@ -4404,7 +4745,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/Bili.json"
+   "ext": "./json/Bili.json",
+   "parse": 0
   },
   {
    "key": "csp_Bili短剧",
@@ -4414,7 +4756,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1,
-   "ext": "./json/Bili短剧.json"
+   "ext": "./json/Bili短剧.json",
+   "parse": 0
   },
   {
    "key": "影视解说",
@@ -4424,7 +4767,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/影视解说.json"
+   "ext": "./json/影视解说.json",
+   "parse": 0
   },
   {
    "key": "csp_XYQHiker_兔小贝",
@@ -4435,7 +4779,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/兔小贝.json",
-   "jar": "./jar/csp_XYQHiker_兔小贝.jar"
+   "jar": "./jar/csp_XYQHiker_兔小贝.jar",
+   "parse": 0
   },
   {
    "key": "csp_XYQHiker_兔小贝2",
@@ -4446,7 +4791,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/兔小贝2.json",
-   "jar": "./jar/csp_XYQHiker_兔小贝.jar"
+   "jar": "./jar/csp_XYQHiker_兔小贝.jar",
+   "parse": 0
   },
   {
    "key": "csp_XYQHiker_童趣",
@@ -4457,7 +4803,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/播视童趣.json",
-   "jar": "./jar/csp_XYQHiker_兔小贝.jar"
+   "jar": "./jar/csp_XYQHiker_兔小贝.jar",
+   "parse": 0
   },
   {
    "key": "幼儿启蒙",
@@ -4468,7 +4815,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/幼儿启蒙.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "益智",
@@ -4479,7 +4827,8 @@
    "quickSearch": 0,
    "filterable": 0,
    "ext": "./json/益智动画.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "幼小衔接",
@@ -4490,7 +4839,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/幼小衔接.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小灯塔",
@@ -4501,7 +4851,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/小灯塔百科.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小灯塔科学",
@@ -4512,7 +4863,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/小灯塔科学.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小灯塔地理",
@@ -4523,7 +4875,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/小灯塔地理.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小灯塔国学",
@@ -4534,7 +4887,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/小灯塔国学.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小灯塔人文",
@@ -4545,7 +4899,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/小灯塔人文.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童拼音",
@@ -4556,7 +4911,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童拼音.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童识字",
@@ -4567,7 +4923,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童识字.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童英语",
@@ -4578,7 +4935,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童英语.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童硬笔",
@@ -4589,7 +4947,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童硬笔.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童思维",
@@ -4600,7 +4959,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童思维.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童口才",
@@ -4611,7 +4971,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童口才.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童编程",
@@ -4622,7 +4983,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童编程.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "儿童武术",
@@ -4633,7 +4995,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/儿童武术.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "兴趣培养",
@@ -4644,7 +5007,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/兴趣培养.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "小学",
@@ -4655,7 +5019,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/哔哩哔哩小学.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "初中",
@@ -4666,7 +5031,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/哔哩哔哩初中.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "高中",
@@ -4677,35 +5043,40 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "./json/哔哩哔哩高中.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "腾讯",
    "name": "🎅🏻 | 少儿频道1",
    "type": 3,
    "api": "./api/drpy2.min.js",
-   "ext": "./js/腾讯.js"
+   "ext": "./js/腾讯.js",
+   "parse": 0
   },
   {
    "key": "芒果",
    "name": "👼🏻 | 少儿频道2",
    "type": 3,
    "api": "./api/drpy2.min.js",
-   "ext": "./js/忙果.js"
+   "ext": "./js/忙果.js",
+   "parse": 0
   },
   {
    "key": "奇艺",
    "name": "🧚 | 少儿频道3",
    "type": 3,
    "api": "./api/drpy2.min.js",
-   "ext": "./js/异兽.js"
+   "ext": "./js/异兽.js",
+   "parse": 0
   },
   {
    "key": "优酷",
    "name": "🧜‍| 少儿频道4",
    "type": 3,
    "api": "./api/drpy2.min.js",
-   "ext": "./js/优酷.js"
+   "ext": "./js/优酷.js",
+   "parse": 0
   },
   {
    "key": "ysjd",
@@ -4716,7 +5087,8 @@
    "quickSearch": 0,
    "filterable": 0,
    "ext": "./json/央视经典.json",
-   "jar": ""
+   "jar": "",
+   "parse": 0
   },
   {
    "key": "dr_兔小贝",
@@ -4730,7 +5102,8 @@
    },
    "searchable": 0,
    "quickSearch": 0,
-   "changeable": 0
+   "changeable": 0,
+   "parse": 0
   },
   {
    "key": "少儿教育",
@@ -4744,7 +5117,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./lib/少儿教育.json"
+   "ext": "./lib/少儿教育.json",
+   "parse": 0
   },
   {
    "key": "小学课堂",
@@ -4758,7 +5132,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./lib/小学课堂.json"
+   "ext": "./lib/小学课堂.json",
+   "parse": 0
   },
   {
    "key": "初中课堂",
@@ -4772,7 +5147,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./lib/初中课堂.json"
+   "ext": "./lib/初中课堂.json",
+   "parse": 0
   },
   {
    "key": "高中教育",
@@ -4786,7 +5162,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./lib/高中课堂.json"
+   "ext": "./lib/高中课堂.json",
+   "parse": 0
   },
   {
    "key": "秋名山直播",
@@ -4796,7 +5173,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./js/秋名山直播.js"
+   "ext": "./js/秋名山直播.js",
+   "parse": 0
   },
   {
    "key": "熊猫直播",
@@ -4807,7 +5185,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_自定义PY总控自由加",
@@ -4818,7 +5197,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_jable免翻无敌版",
@@ -4829,7 +5209,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_jable_失效自愈版",
@@ -4840,14 +5221,16 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "牛牛APP",
    "name": "牛牛APP",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/牛牛app.js"
+   "ext": "./js/牛牛app.js",
+   "parse": 0
   },
   {
    "key": "py_含鲍玫瑰",
@@ -4858,7 +5241,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_avple",
@@ -4869,7 +5253,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "py_小学生",
@@ -4880,7 +5265,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "zc2430e88c",
@@ -4891,7 +5277,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "z14850bf4b",
@@ -4902,7 +5289,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "十一合一",
@@ -4914,7 +5302,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/十一合一.json"
+   "ext": "./json/十一合一.json",
+   "parse": 0
   },
   {
    "key": "超级涩",
@@ -4926,7 +5315,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/超级涩.json"
+   "ext": "./json/超级涩.json",
+   "parse": 0
   },
   {
    "key": "迷妹网",
@@ -4938,7 +5328,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/迷妹网.json"
+   "ext": "./json/迷妹网.json",
+   "parse": 0
   },
   {
    "key": "擦边",
@@ -4950,7 +5341,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/擦边.json"
+   "ext": "./json/擦边.json",
+   "parse": 0
   },
   {
    "key": "色狼屋",
@@ -4962,7 +5354,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/色狼屋.json"
+   "ext": "./json/色狼屋.json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_erozyx(二级)",
@@ -4974,7 +5367,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_erozyx(二级).json"
+   "ext": "./json/🔞才是源动力_erozyx(二级).json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_百撸影视",
@@ -4986,7 +5380,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_百撸影视.json"
+   "ext": "./json/🔞才是源动力_百撸影视.json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_成人影院",
@@ -4998,7 +5393,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_成人影院.json"
+   "ext": "./json/🔞才是源动力_成人影院.json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_最佳射手",
@@ -5010,7 +5406,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_最佳射手.json"
+   "ext": "./json/🔞才是源动力_最佳射手.json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_极乐禁区(修复二级翻页bug)",
@@ -5022,7 +5419,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_极乐禁区(修复二级翻页bug).json"
+   "ext": "./json/🔞才是源动力_极乐禁区(修复二级翻页bug).json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_花与酒",
@@ -5034,7 +5432,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_花与酒.json"
+   "ext": "./json/🔞才是源动力_花与酒.json",
+   "parse": 0
   },
   {
    "key": "🔞才是源动力_隐秘之靴",
@@ -5046,67 +5445,78 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/🔞才是源动力_隐秘之靴.json"
+   "ext": "./json/🔞才是源动力_隐秘之靴.json",
+   "parse": 0
   },
   {
    "key": "神秘影院",
    "name": "神秘影院",
    "type": 3,
-   "api": "./py/神秘影院.py"
+   "api": "./py/神秘影院.py",
+   "parse": 0
   },
   {
    "key": "七七",
    "name": "七七",
    "type": 3,
-   "api": "./py/七七.py"
+   "api": "./py/七七.py",
+   "parse": 0
   },
   {
    "key": "5x5x",
    "name": "5x5x",
    "type": 3,
-   "api": "./py/5x5x.py"
+   "api": "./py/5x5x.py",
+   "parse": 0
   },
   {
    "key": "宝贝妹妹",
    "name": "宝贝妹妹",
    "type": 3,
-   "api": "./py/宝贝妹妹.py"
+   "api": "./py/宝贝妹妹.py",
+   "parse": 0
   },
   {
    "key": "z78fc286a2",
    "name": "葡萄5区",
    "type": 3,
-   "api": "./py/葡萄5区.py"
+   "api": "./py/葡萄5区.py",
+   "parse": 0
   },
   {
    "key": "黄瓜视频",
    "name": "黄瓜视频",
    "type": 3,
-   "api": "./py/黄瓜视频.py"
+   "api": "./py/黄瓜视频.py",
+   "parse": 0
   },
   {
    "key": "真实人妻",
    "name": "真实人妻",
    "type": 3,
-   "api": "./py/真实人妻.py"
+   "api": "./py/真实人妻.py",
+   "parse": 0
   },
   {
    "key": "甜蜜桃源",
    "name": "甜蜜桃源",
    "type": 3,
-   "api": "./py/甜蜜桃源.py"
+   "api": "./py/甜蜜桃源.py",
+   "parse": 0
   },
   {
    "key": "AV岛",
    "name": "AV岛",
    "type": 3,
-   "api": "./py/AV岛.py"
+   "api": "./py/AV岛.py",
+   "parse": 0
   },
   {
    "key": "丝丝AV",
    "name": "丝丝AV",
    "type": 3,
-   "api": "./py/丝丝AV.py"
+   "api": "./py/丝丝AV.py",
+   "parse": 0
   },
   {
    "key": "发廊妹",
@@ -5118,7 +5528,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/发廊妹.json"
+   "ext": "./json/发廊妹.json",
+   "parse": 0
   },
   {
    "key": "小土豆",
@@ -5130,7 +5541,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/小土豆.json"
+   "ext": "./json/小土豆.json",
+   "parse": 0
   },
   {
    "key": "xvideos",
@@ -5142,7 +5554,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/xvideos.json"
+   "ext": "./json/xvideos.json",
+   "parse": 0
   },
   {
    "key": "大王影库",
@@ -5154,7 +5567,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/大王影库.json"
+   "ext": "./json/大王影库.json",
+   "parse": 0
   },
   {
    "key": "草榴",
@@ -5166,7 +5580,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/草榴.json"
+   "ext": "./json/草榴.json",
+   "parse": 0
   },
   {
    "key": "七合一",
@@ -5178,7 +5593,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/七合一.json"
+   "ext": "./json/七合一.json",
+   "parse": 0
   },
   {
    "key": "探花AV色花堂91大神",
@@ -5190,7 +5606,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/探花AV色花堂91大神.json"
+   "ext": "./json/探花AV色花堂91大神.json",
+   "parse": 0
   },
   {
    "key": "missavt二级",
@@ -5202,7 +5619,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/missavt二级.json"
+   "ext": "./json/missavt二级.json",
+   "parse": 0
   },
   {
    "key": "禁片天堂_xbpq",
@@ -5214,7 +5632,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/禁片天堂.json"
+   "ext": "./json/禁片天堂.json",
+   "parse": 0
   },
   {
    "key": "桃花源",
@@ -5226,7 +5645,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/桃花源.json"
+   "ext": "./json/桃花源.json",
+   "parse": 0
   },
   {
    "key": "粉妹",
@@ -5238,7 +5658,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/粉妹.json"
+   "ext": "./json/粉妹.json",
+   "parse": 0
   },
   {
    "key": "姐姐",
@@ -5250,7 +5671,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/姐姐.json"
+   "ext": "./json/姐姐.json",
+   "parse": 0
   },
   {
    "key": "十八斤",
@@ -5262,7 +5684,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/十八斤.json"
+   "ext": "./json/十八斤.json",
+   "parse": 0
   },
   {
    "key": "91大赛",
@@ -5274,7 +5697,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/91大赛.json"
+   "ext": "./json/91大赛.json",
+   "parse": 0
   },
   {
    "key": "青柠视频",
@@ -5286,7 +5710,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/青柠视频.json"
+   "ext": "./json/青柠视频.json",
+   "parse": 0
   },
   {
    "key": "zhornyhub",
@@ -5298,7 +5723,8 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "ext": "./json/zhornyhub.json"
+   "ext": "./json/zhornyhub.json",
+   "parse": 0
   },
   {
    "key": "㊙18JAV女优",
@@ -5311,7 +5737,8 @@
    },
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/女优.json"
+   "ext": "./json/女优.json",
+   "parse": 0
   },
   {
    "key": "jable选女优",
@@ -5325,7 +5752,8 @@
    },
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/jable选女优.json"
+   "ext": "./json/jable选女优.json",
+   "parse": 0
   },
   {
    "key": "jable二级",
@@ -5338,7 +5766,8 @@
    },
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/jable二级.json"
+   "ext": "./json/jable二级.json",
+   "parse": 0
   },
   {
    "key": "隐秘之靴",
@@ -5361,7 +5790,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.75
-   }
+   },
+   "parse": 0
   },
   {
    "key": "隐秘之穴",
@@ -5373,7 +5803,8 @@
     "分类url": "https://vkzgtqlfh.yinmi33.vip/vodtype/{cateId}-{catePg}.html",
     "链接": "href=\"&&\"[替换:voddetail>>vodplay#.html>>-1-1.html]",
     "直接播放": "1"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "推特",
@@ -5384,7 +5815,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "狐狸精",
@@ -5395,7 +5827,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "Hanime",
@@ -5406,7 +5839,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "茄子视频",
@@ -5418,7 +5852,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/茄子视频.json"
+   "ext": "./json/茄子视频.json",
+   "parse": 0
   },
   {
    "key": "jable全分类",
@@ -5430,7 +5865,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/jable全分类.json"
+   "ext": "./json/jable全分类.json",
+   "parse": 0
   },
   {
    "key": "miss",
@@ -5442,7 +5878,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/miss.json"
+   "ext": "./json/miss.json",
+   "parse": 0
   },
   {
    "key": "x-ero-anime",
@@ -5454,7 +5891,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/x-ero-anime.json"
+   "ext": "./json/x-ero-anime.json",
+   "parse": 0
   },
   {
    "key": "8x8x",
@@ -5466,7 +5904,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/8x8x.json"
+   "ext": "./json/8x8x.json",
+   "parse": 0
   },
   {
    "key": "瓜子社区",
@@ -5478,7 +5917,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/瓜子社区.json"
+   "ext": "./json/瓜子社区.json",
+   "parse": 0
   },
   {
    "key": "truvaze",
@@ -5490,7 +5930,8 @@
     "ratio": 1.05
    },
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/truvaze.json"
+   "ext": "./json/truvaze.json",
+   "parse": 0
   },
   {
    "key": "csp_xBPQ_搞aa",
@@ -5502,7 +5943,8 @@
    "filterable": 0,
    "playerType": 2,
    "jar": "./jar/Lgexbpq.jar",
-   "ext": "./json/X(Twitter)黑料.json"
+   "ext": "./json/X(Twitter)黑料.json",
+   "parse": 0
   },
   {
    "key": "cat_123TV",
@@ -5511,7 +5953,8 @@
    "api": "./js/cat_123TV.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "cat_AVHUB",
@@ -5520,7 +5963,8 @@
    "api": "./js/AVHUB.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "禁片天堂",
@@ -5531,7 +5975,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "蒜鸟",
@@ -5542,7 +5987,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/蒜鸟.json"
+   "ext": "./json/蒜鸟.json",
+   "parse": 0
   },
   {
    "key": "91jav2",
@@ -5553,7 +5999,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/91jav2.json"
+   "ext": "./json/91jav2.json",
+   "parse": 0
   },
   {
    "key": "语言",
@@ -5564,7 +6011,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/语言.json"
+   "ext": "./json/语言.json",
+   "parse": 0
   },
   {
    "key": "Caosp_xbpq",
@@ -5601,7 +6049,8 @@
     "搜索图片": "p:img->data-original",
     "搜索标题": "p:->alt",
     "搜索链接": "p:->href"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Caosp",
@@ -5612,21 +6061,24 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/Caosp.json"
+   "ext": "./json/Caosp.json",
+   "parse": 0
   },
   {
    "key": "🈲Pornhub[🈲]",
    "name": "🈲Pornhub[🈲]",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🈲Pornhub[🈲].js"
+   "ext": "./js/🈲Pornhub[🈲].js",
+   "parse": 0
   },
   {
    "key": "Missav🔥🔞",
    "name": "Missav🔥🔞",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/Missav.js"
+   "ext": "./js/Missav.js",
+   "parse": 0
   },
   {
    "key": "小编私藏版",
@@ -5658,7 +6110,8 @@
     "播放列表": "{&&}",
     "播放标题": "在线播放",
     "播放链接": "url\":\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "18JAV几类",
@@ -5669,7 +6122,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/18JAV几类.json"
+   "ext": "./json/18JAV几类.json",
+   "parse": 0
   },
   {
    "key": "18JAV女优",
@@ -5680,7 +6134,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/18JAV女优.json"
+   "ext": "./json/18JAV女优.json",
+   "parse": 0
   },
   {
    "key": "文明强国",
@@ -5691,7 +6146,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/文明强国.json"
+   "ext": "./json/文明强国.json",
+   "parse": 0
   },
   {
    "key": "乐哥最爱擦B短剧",
@@ -5702,7 +6158,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/乐哥最爱擦B短剧.json"
+   "ext": "./json/乐哥最爱擦B短剧.json",
+   "parse": 0
   },
   {
    "key": "极乐禁区搜索",
@@ -5712,7 +6169,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/极乐禁区搜索.json"
+   "ext": "./json/极乐禁区搜索.json",
+   "parse": 0
   },
   {
    "key": "极乐国产禁区",
@@ -5737,7 +6195,8 @@
     "分类数组": "<dd&&/dd>",
     "分类标题": ">&&</a",
     "分类ID": "/vodtype/&&/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "绿草AV",
@@ -5762,7 +6221,8 @@
     "搜索url": "https://w.lvcao.lat/?m=video_search*{wd}*{pg}",
     "分类url": "https://w.lvcao.lat/?m=video_list*{cateId}*{catePg};;z",
     "分类": "中文字幕$5#主播秀色$2#性感人妻$7#欧美情色$9#日本无码$4#精品推荐$1#日本有码$3#强奸乱伦$8#童颜巨乳$6#网曝系列$16#日本片商$14#丝袜OL$12#自拍偷拍$13#三级伦理$10#剧情介绍$15#卡通动漫$11#同性恋$17#探花嫖娼$18#凌辱快感$26#明星换脸$24#国产丝袜$21#国产乱伦$23#主奴调教$25#国产人妻$19#国产SM$20#麻豆传媒$22#多人群交$27#角色剧情$28#港台辣妹$29#重口性癖$30#变性伪娘$31#VR视角$32#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "youporn",
@@ -5770,7 +6230,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/youporn.json"
+   "ext": "./json/youporn.json",
+   "parse": 0
   },
   {
    "key": "pornhub",
@@ -5778,7 +6239,8 @@
    "type": 3,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./json/pornhub.json"
+   "ext": "./json/pornhub.json",
+   "parse": 0
   },
   {
    "key": "快播AV",
@@ -5800,7 +6262,8 @@
     "搜索模式": "1",
     "搜索url": "https://www.kuaibojq.com/vod/search/page/{pg}/wd/{wd}/",
     "分类url": "https://www.kuaibojq.com/maotype/{cateId}-{catePg}/;;z"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蜜桃AV",
@@ -5825,7 +6288,8 @@
     "搜索url": "https://20260313bb-bnm.mitaoava02.top/index.php/vod/search/page/{pg}/wd/{wd}.html",
     "分类url": "https://20260313bb-bnm.mitaoava02.top/index.php/vod/type/id/{cateId}/page/{catePg}.html",
     "分类": "国产无码$guochanwuma#国产口爆$yazhoukoujiao#日韩无码$rihanwuma#亚洲群交$yazhouqunjiao#国产热门$guochanremen#海边偷拍$haibiantoupai#偷情车震$touqingchezhen#污污动漫$wuwudongman#拉拉群交$lalaqunjiao#Gay群交$gayqunjiao#欧美精选$oumeijingxuan#自慰手淫$ziweishouyin#N女群欢$nnvqunhuan#美臀诱惑$meitunyouhuo#麻豆传媒$madouchuanmei#天美传媒$tianmeichuanmei#皇家华人$huangjiahuaren#精东影业$jingdongyingye#起点传媒$qidianchuanmei#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "WhosTV",
@@ -5854,7 +6318,8 @@
     "分类数组": "<a&&</a>",
     "分类标题": ">&&<",
     "分类ID": "/frames/type-other/label-&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "✨WhosTV✨",
@@ -5865,7 +6330,8 @@
    "filterable": 1,
    "api": "./py/WhosTV.py",
    "order_num": 5,
-   "ext": ""
+   "ext": "",
+   "parse": 0
   },
   {
    "key": "Whos",
@@ -5893,14 +6359,16 @@
     "播放链接": "href=\"&&\"",
     "跳转播放链接": "<sourcesrc=\"&&\"",
     "分类": "服装$clothes#地点$location#特写$closeup#姿势$pose#行为$action#表情$expression#道具$prop#其他$other#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "三上悠亚🔥",
    "name": "三上悠亚🔥",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/三上悠亚.json"
+   "ext": "./json/三上悠亚.json",
+   "parse": 0
   },
   {
    "key": "操能力",
@@ -5930,7 +6398,8 @@
     "简介": "菜佬湿📢:本资源来源于网络🚓侵权请联系删除",
     "搜索模式": "1",
     "搜索url": "https://87toswfz.caonengli16.cc/vodsearch/{wd}----------{pg}---.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "MISSAV",
@@ -5948,7 +6417,8 @@
     "嗅探词": ".mp4#.m3u8",
     "分类url": "https://missav.run/tag/{cateId}/page-{catePg}",
     "分类": "亲属$亲属#集团进犯$集团进犯#进犯$进犯#无码流出$无码流出#耻辱$耻辱#台湾模特儿$台湾模特儿#动画$动画#透过偶像$透过偶像#吃猫$吃猫#围裙$围裙#仅限运送$仅限运送#新人登场$新人登场#金发$金发#千条$千条#原来的$原来的#恶心$恶心#不要戴保险套$不要戴保险套#恶心$恶心#甜屁股$甜屁股#性感的腿$性感的腿#学校老师$学校老师#透过偶像$透过偶像#不要戴保险套$不要戴保险套#德米$德米#恭佑$恭佑#盐吹$盐吹#原来的$原来的#长发$长发#醉$醉#精液$精液#无毛的$无毛的#色情明星$色情明星#狗狗式$狗狗式#骑马$骑马#强●$强●#皮肤黑$皮肤黑#羞耻和屈辱$羞耻和屈辱#爱情喜剧$爱情喜剧#触手$触手#药物和壮阳药$药物和壮阳药#药物和壮阳药$药物和壮阳药#漂亮的胸部$漂亮的胸部#经典作品$经典作品#女战士$女战士#套装商品$套装商品#台湾模特儿$台湾模特儿#福袋$福袋#女服务生$女服务生#套装商品$套装商品#新女儿 / 妻子和孩子$新女儿 / 妻子和孩子#裸体衣服$裸体衣服#丈夫和妻子$丈夫和妻子#体内射精$体内射精#添加$添加#混乱$混乱#无限现实$无限现实#牛犊$牛犊#单一作品$单一作品#放置Play$放置Play#萝莉型$萝莉型#极端风暴潮$极端风暴潮#排尿$排尿#打手枪$打手枪#深喉咙$深喉咙#孤$孤#高清晰度$高清晰度#黑帮$黑帮# 女牛仔 $ 女牛仔 # 大乳房 $ 大乳房 #其他学生$其他学生# 业余 $ 业余 # 自慰 $ 自慰 # 肛门 $ 肛门 # 美丽的胸部 $ 美丽的胸部 # 美丽的女孩 $ 美丽的女孩 # 中出 $ 中出 #催眠洗脑$催眠洗脑#艺人$艺人#羞耻和屈辱$羞耻和屈辱#空中小姐 CA$空中小姐 CA#不穿内裤$不穿内裤#旧金山$旧金山#高清 (HD)$高清 (HD)#娇小$娇小#●伦$●伦#16小时以上$16小时以上#同性恋$同性恋#新娘 / 年轻的妻子$新娘 / 年轻的妻子#暨在嘴里$暨在嘴里#轮●$轮●#食屎$食屎#羞辱的快感$羞辱的快感#蜡烛$蜡烛#面试$面试#天堂电视$天堂电视#虚拟现实$虚拟现实# 耻辱 $ 耻辱 #外遇妻子/ NTR / 戴绿帽子$外遇妻子/ NTR / 戴绿帽子#演技$演技#迷你 / 小型$迷你 / 小型#口球$口球#AV OPEN 2015 熟女部门$AV OPEN 2015 熟女部门#痛骂$痛骂#妈妈朋友$妈妈朋友#暗黑系$暗黑系#日式服装/浴衣$日式服装/浴衣#爱情喜剧$爱情喜剧#大明经销有限公司$大明经销有限公司#新娘/ 年轻的妻子$新娘/ 年轻的妻子#外国人$外国人#金发$金发#偷窥$偷窥#外遇妻子 / NTR / 戴绿帽子$外遇妻子 / NTR / 戴绿帽子#医院和诊所$医院和诊所#女王$女王#高品质 VR$高品质 VR#妻子的出轨 / NTR / 戴绿帽子$妻子的出轨 / NTR / 戴绿帽子#妻子的出轨/ NTR / 戴绿帽子$妻子的出轨/ NTR / 戴绿帽子#高品质VR$高品质VR#成熟女人 / 已婚女人$成熟女人 / 已婚女人#小便 / 失禁$小便 / 失禁#协力作品$协力作品#如何$如何#附赠视频仅适用于 MGS$附赠视频仅适用于 MGS#附赠视频仅适用于MGS$附赠视频仅适用于MGS#亚洲女优$亚洲女优#魔法少女$魔法少女#变身女英雄$变身女英雄#40岁$40岁#成熟女人/已婚女人$成熟女人/已婚女人#泡泡袜$泡泡袜#Prestige20周年特别项目$Prestige20周年特别项目#不穿内裤$不穿内裤#清洁口交$清洁口交#特摄$特摄#浴衣$浴衣#重印$重印#偷窥$偷窥#触手$触手#女导游$女导游#其他$其他#灯笼裤$灯笼裤#学校泳装$学校泳装#风俗习惯$风俗习惯#蜡烛$蜡烛#女忍者$女忍者#子宫镜$子宫镜#调教奴隶$调教奴隶#独立制片$独立制片#泡泡袜$泡泡袜#暨在嘴里$暨在嘴里#铁杆$铁杆#仅限于DMM分发$仅限于DMM分发#极致高潮$极致高潮#性教育$性教育#纤腰$纤腰#啦啦队$啦啦队#美丽的胸部$美丽的胸部#玩$玩#内射精$内射精#表面积$表面积#弹射$弹射#家庭主妇$家庭主妇#成熟的女人$成熟的女人#单一作品$单一作品#呕吐$呕吐#年轻的妻子$年轻的妻子#第一枪$第一枪#口头射击$口头射击#员工推！性交时的反应太色情的素人$员工推！性交时的反应太色情的素人#格斗$格斗#D罩杯$D罩杯#高跟鞋$高跟鞋#性骚扰者$性骚扰者#空中小姐CA$空中小姐CA#女战士$女战士#格斗家$格斗家#动漫人物$动漫人物#整洁的$整洁的#女服务生$女服务生#爷爷$爷爷#变性$变性#痛骂$痛骂#排尿/失禁$排尿/失禁#美丽的屁股$美丽的屁股#柔软身体$柔软身体#名人$名人#子宫$子宫#合作作品$合作作品#接待员$接待员#金发$金发#惊悚$惊悚#养女$养女#残虐$残虐#裙子单声道$裙子单声道#社团活动经理$社团活动经理#淫荡的坏女人$淫荡的坏女人#高挑美艳$高挑美艳#下属或同事$下属或同事#早泄$早泄#无码流出$无码流出#限时优惠$限时优惠#长发$长发#啡发$啡发#连身裙$连身裙#秘书$秘书#异物插入$异物插入#3D$3D#旅馆主人$旅馆主人#体育$体育#赛车女郎$赛车女郎#孕妇$孕妇#伴侣交换$伴侣交换#黑发$黑发#情色写真$情色写真#体操服$体操服#车震$车震#商务服装$商务服装#裸体围裙$裸体围裙#监禁$监禁#洗澡$洗澡#最佳，综合$最佳，综合#仅限送货$仅限送货#拳头$拳头#面具$面具#高品质VR$高品质VR#喝尿$喝尿#抓痒$抓痒#颜面骑乘$颜面骑乘#连裤袜的事$连裤袜的事#日式服装/浴衣$日式服装/浴衣#艺人$艺人#户外$户外#逆搭讪$逆搭讪#戴绿帽子$戴绿帽子#伪娘$伪娘#脏话$脏话#即时插入$即时插入#恶作剧$恶作剧#运动服$运动服#模特儿$模特儿#广告偶像$广告偶像#只送货的业余爱好者$只送货的业余爱好者#校园故事$校园故事#假阳具$假阳具#运动员$运动员#后入$后入#偶像艺人$偶像艺人#粪便$粪便#外国女优$外国女优#妈妈朋友$妈妈朋友#内衣$内衣#怀孕$怀孕#多个故事$多个故事#恋足$恋足#洗澡$洗澡#恋爱$恋爱#黑人男优$黑人男优#傲娇$傲娇#岳母$岳母#企划$企划#舔阴$舔阴#诊所$诊所#年轻妻子$年轻妻子#联谊会$联谊会#酷刑$酷刑#艾曼纽$艾曼纽#女同性恋接吻$女同性恋接吻#乱伦$乱伦#不戴胸围$不戴胸围#乱交$乱交#女教师$女教师#讲师$讲师#母亲$母亲#脏话$脏话#极限高潮$极限高潮#清纯$清纯#吹单声道$吹单声道#海关$海关#后宫$后宫#原创$原创#古铜色$古铜色#四十岁$四十岁#纪录片$纪录片#女优合集$女优合集#各种职业$各种职业#自慰辅助$自慰辅助#主观视角$主观视角#骑乘$骑乘#灌肠$灌肠#皮肤白$皮肤白#捆绑$捆绑#鼻钩$鼻钩#强制口交$强制口交#多人运动$多人运动#多人颜射$多人颜射#羞耻$羞耻#女大学生$女大学生#变性者$变性者#女同性恋$女同性恋#搭讪$搭讪#约会$约会#美丽的成熟女人$美丽的成熟女人#附赠视频仅适用于MGS$附赠视频仅适用于MGS#小只马$小只马#猫女$猫女#恋物癖$恋物癖#女医生$女医生#淫乱$淫乱#单体作品$单体作品#肛门$肛门#大特写$大特写#G罩杯$G罩杯#独家$独家#苗条$苗条#娃娃脸$娃娃脸#仅送货$仅送货#泳装$泳装#朋友$朋友#其他学生$其他学生#美丽的屁股$美丽的屁股#H罩杯$H罩杯#洛丽塔$洛丽塔#绑起来$绑起来#奴隶$奴隶#孕妇$孕妇#医院和诊所$医院和诊所#黑发$黑发#婆婆$婆婆#皮肤白$皮肤白#期间限定$期间限定#轮奸$轮奸#复刻$复刻#模型系统$模型系统#浴衣/日式服装$浴衣/日式服装#管理员推荐作品$管理员推荐作品#漂亮的猫$漂亮的猫#美丽肌肤/美白$美丽肌肤/美白#最好的$最好的#赛车女郎$赛车女郎#告白体验$告白体验#瑜伽$瑜伽#整洁的$整洁的#特摄$特摄#姊姊$姊姊#超薄格$超薄格#FANZA 独家发售$FANZA 独家发售#低成本影片$低成本影片#假阳具$假阳具#强奸$强奸#女性观众$女性观众#学校泳装$学校泳装#催眠洗脑$催眠洗脑#调教奴隶$调教奴隶#面试$面试#口头射击$口头射击#五十$五十#洛丽塔$洛丽塔#震蛋$震蛋#美丽的女人$美丽的女人#8KVR$8KVR#高品质VR$高品质VR#户外$户外#接待员$接待员#格斗$格斗#旅馆主人$旅馆主人#大乳房$大乳房#亚洲女优$亚洲女优#女导游$女导游#新娘$新娘#如何$如何#连身裙$连身裙#子宫镜$子宫镜#侮辱$侮辱#恋爱$恋爱#非常相似$非常相似#格斗家$格斗家#饮尿$饮尿#早泄$早泄#伴侣交换$伴侣交换#最佳，综合$最佳，综合#靴子$靴子#外国女优$外国女优#正太$正太#啦啦队$啦啦队#肌肉$肌肉#巫女$巫女#社团活动经理$社团活动经理#男潮吹$男潮吹#自慰辅助$自慰辅助#变身女英雄$变身女英雄#古铜色$古铜色#讲师$讲师#秘书$秘书#怀孕$怀孕#异物插入$异物插入#女搜查官$女搜查官#爷爷$爷爷#走光$走光#脏话$脏话#女性向$女性向#人偶$人偶#逆搭讪$逆搭讪#裸体围裙$裸体围裙#伯母$伯母#泡泡浴$泡泡浴#猫女$猫女#拳头$拳头#约会$约会#子宫$子宫#御宅$御宅#运动员$运动员#女医生$女医生#迷你/小型$迷你/小型#虚拟现实$虚拟现实#裙子单声道$裙子单声道#大小姐$大小姐#鼻钩$鼻钩#幻想$幻想#呕吐$呕吐#拷问$拷问#模特儿$模特儿#大明经销有限公司$大明经销有限公司#灌肠$灌肠#运动服$运动服#薄格$薄格#德里赫鲁$德里赫鲁#体育$体育#性感$性感#商务服装$商务服装#白人$白人#后入$后入#69$69#F罩杯$F罩杯#诊所$诊所#天堂电视$天堂电视#小乳房$小乳房#只送货的业馀爱好者$只送货的业馀爱好者#广告偶像$广告偶像#夫妻$夫妻#指法$指法#小便/失禁$小便/失禁#年轻的妻子$年轻的妻子#柔软身体$柔软身体#校园故事$校园故事#即时插入$即时插入#女优合集$女优合集#吹单声道$吹单声道#高中女生$高中女生#原创$原创#好屁股$好屁股#帖子$帖子#连裤袜的事$连裤袜的事#纤腰$纤腰#海关$海关#艾曼纽$艾曼纽#酒店$酒店#养女$养女#三十$三十#女教师$女教师#联谊会$联谊会#后宫$后宫#排便$排便#粪便$粪便#大公鸡$大公鸡#三十岁$三十岁#清纯$清纯#超级乳房$超级乳房#昏迷$昏迷#下属或同事$下属或同事#M女$M女#残酷$残酷#舞蹈$舞蹈#颜面骑乘$颜面骑乘#E杯$E杯#第一枪$第一枪#不戴胸围$不戴胸围#女上司$女上司#女主播$女主播#婊子$婊子#恶作剧$恶作剧#巨乳偏好$巨乳偏好#风吕$风吕#大特写$大特写#抓痒$抓痒#黑人男优$黑人男优#胖妹$胖妹#自慰$自慰#四十岁$四十岁#极致高潮$极致高潮#车震$车震#SM$SM#娃娃脸$娃娃脸#短裙$短裙#残忍的$残忍的#回春按摩$回春按摩#泳装$泳装#背部$背部#舔阴$舔阴#主观视角$主观视角#撒尿$撒尿#水手服$水手服#M女人$M女人#指插$指插#年轻妻子$年轻妻子#美丽的成熟女人$美丽的成熟女人#肛门$肛门#辣妹$辣妹#新娘/年轻的妻子$新娘/年轻的妻子#40岁$40岁#仅限送货$仅限送货#羞耻$羞耻#女大学生$女大学生#野外露出$野外露出#捆绑$捆绑#按摩棒$按摩棒#3P、4P$3P、4P#内衣$内衣#手淫$手淫#迷你裙$迷你裙#附赠视频仅适用于MGS$附赠视频仅适用于MGS#全高清(FHD)$全高清(FHD)#极限高潮$极限高潮#偶像艺人$偶像艺人#爆汗$爆汗#出道作$出道作#小只马$小只马#多人运动$多人运动#猥亵$猥亵#处女$处女#婚纱$婚纱#丑男$丑男#瞬间插入$瞬间插入#综艺$综艺#4小时以上$4小时以上#球队经理$球队经理#医生$医生#感恩$感恩#家政妇$家政妇#纹身$纹身#萝莉$萝莉#店铺盗窃$店铺盗窃#家庭教师$家庭教师#节日主题$节日主题#女同欢愉$女同欢愉#年龄差$年龄差#错过末班车$错过末班车#魔镜号$魔镜号#性骚扰者$性骚扰者#兽耳$兽耳#强奸$强奸#凌辱强暴$凌辱强暴#痉挛$痉挛#青梅竹马$青梅竹马#时间停止$时间停止#媚药$媚药#短发$短发#节日主题$节日主题#综艺$综艺#女性观众$女性观众#兽耳$兽耳#店铺盗窃$店铺盗窃#软体$软体#下雨天$下雨天#魔镜号$魔镜号#洗浴场$洗浴场#偶像$偶像#排尿$排尿#球队经理$球队经理#泥醉$泥醉#长身$长身#旗袍$旗袍#错过末班车$错过末班车#纹身$纹身#黑肉$黑肉#汽车$汽车#监狱$监狱#主播$主播#痉挛$痉挛#泳池$泳池#童贞$童贞#便利店$便利店#时间停止$时间停止#过膝袜$过膝袜#厕所$厕所#黑人$黑人#丑男$丑男#巨汉$巨汉#录像$录像#学校$学校#青梅竹马$青梅竹马#角色扮演$角色扮演#萝莉$萝莉#眼镜娘$眼镜娘#空姐$空姐#家政妇$家政妇#泡姬$泡姬#逃犯$逃犯#电车$电车#家庭教师$家庭教师#女同欢愉$女同欢愉#痴汉$痴汉#媚药$媚药#婚纱$婚纱#图书馆$图书馆#一日十回$一日十回#瞬间插入$瞬间插入#感谢祭$感谢祭#强奸$强奸#运动装$运动装#老师$老师#贫乳$贫乳#脚交$脚交#医生$医生#肉丝$肉丝#风俗娘$风俗娘#丝袜美腿$丝袜美腿#无码解放$无码解放#吊带袜$吊带袜#轮奸$轮奸#搜查官$搜查官#凌辱强暴$凌辱强暴#调教$调教#年龄差$年龄差#主奴调教$主奴调教#寡妇$寡妇#出轨$出轨#盗摄偷拍$盗摄偷拍#处女作/引退作$处女作/引退作#捆绑$捆绑#直接开啪$直接开啪#渔网$渔网#黑丝$黑丝#丝袜$丝袜#制服诱惑$制服诱惑#诱惑$诱惑#情侣$情侣#角色剧情$角色剧情#男友视角$男友视角#玩具$玩具#情色写真$情色写真#剧情$剧情#各种职业$各种职业#多个故事$多个故事#4小时以上$4小时以上#合集$合集#独家$独家#单体作品$单体作品#纪录片$纪录片#美容按摩$美容按摩#4K$4K#高清$高清#自拍$自拍#企划$企划#全高清 (FHD)$全高清 (FHD)#仅送货$仅送货#中文字幕$中文字幕#男友视角$男友视角#软件$软件#处女作/引退作$处女作/引退作#录像$录像#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "黄区py",
@@ -5959,7 +6429,8 @@
    "quickSearch": 1,
    "filterable": 0,
    "changeable": 1,
-   "playerType": 2
+   "playerType": 2,
+   "parse": 0
   },
   {
    "key": "自己乐博",
@@ -5970,7 +6441,8 @@
    "ext": {
     "分类url": "https://tnjx.91555.cyou/site_8/{cateId}-{catePg}/;;!",
     "分类": "国产情色(75127)$250#韩国伦理(5404)$260#日本无码(54586)$251#精品推荐(6948)$262#欧美情色(15217)$256"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "XVIDEOS",
@@ -6006,7 +6478,8 @@
     "搜索url": "https://www.xvv1deos.com/?k={wd}&p={catePg}",
     "分类url": "https://www.xvv1deos.com/c/{cateId}/{catePg}[https://www.xvv1deos.com/c/{cateId}]",
     "分类": "阿拉伯$Arab-159#成熟$Mature-38#出轨背叛/火辣妻子$Cuckold-237#调教$Femdom-235#肛交$Anal-12#褐发$Brunette-25#黑人$Black_Woman-30#紅髮$Redhead-31#家庭乱搞$Fucked_Up_Family-81#金髮$Blonde-20#巨屌$Big_Cock-34#巨乳$Big_Tits-23#巨臀$Big_Ass-24#口交$Blowjob-15#拉丁裔$Latina-16#辣媽$Milf-19#裂开$Gapes-167#美臀$Ass-14#女同$Lesbian-26#胖女$bbw-51#喷出$Squirting-56#拳交$Fisting-165#羣交$Gangbang-69#少女$Teen-13#射顏$Cumshot-18#摄像頭$Cam_Porn-58#雙性戀$Bi_Sexual-62#絲襪$Stockings-28#塗油$Oiled-22#性感内衣$Lingerie-83#亞洲的$Asian_Woman-32#业余$Amateur-65#異族$Interracial-27#印度的$Indian-89#中出$Creampie-40#自慰$Solo_and_Masturbation-33#AI（人工智能）$AI-239#ASMR$ASMR-229"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "OXOX",
@@ -6022,7 +6495,8 @@
     "编码": "UTF-8",
     "分类url": "https://www.oxoxvideos2.top/video/category/{cateId}?page={catePg};;z",
     "分类": "国产乱伦$国产乱伦#国产主播$国产主播#无码流出$无码流出#自拍偷拍$自拍偷拍#主奴调教$主奴调教#乱伦调教$乱伦调教#网曝事件$网曝事件#人妻素人$人妻素人#清纯学生$清纯学生#传媒探花$传媒探花#野外露出$野外露出#港台辣妹$港台辣妹#足浴撩妹$足浴撩妹#a i 换脸$a i 换脸#人妻熟女$人妻熟女#丝袜美腿$丝袜美腿#多人群交$多人群交#重口性癖$重口性癖#制服丝袜$制服丝袜#角色剧情$角色剧情#欧美激情$欧美激情#制服诱惑$制服诱惑#精品推荐$精品推荐#中文字幕$中文字幕#凌辱快感$凌辱快感#变性伪娘$变性伪娘#反差母狗$反差母狗#女同性恋$女同性恋#韩国三级$韩国三级#白嫩少女$白嫩少女#黑丝美腿$黑丝美腿#粉嫩小穴$粉嫩小穴#白虎嫩妹$白虎嫩妹#连续高潮$连续高潮#敏感$敏感#自慰喷水$自慰喷水#极品少妇$极品少妇#中学生$中学生#清纯可爱$清纯可爱#极品长腿$极品长腿#小萝莉$小萝莉#痉挛$痉挛#淫水流出$淫水流出#丝袜高跟$丝袜高跟#自慰高潮$自慰高潮#校花自慰$校花自慰#学生嫩妹$学生嫩妹#一线天$一线天#超级粉嫩$超级粉嫩#清纯小妹$清纯小妹#极品推荐$极品推荐#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "JAVDAY",
@@ -6064,13 +6538,15 @@
     "跳转解析": "",
     "搜索请求头": "User-Agent$MOBILE_UA",
     "搜索url": "https://javday.app/search/page/{pg}/wd/{wd}/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "大洋马",
    "name": "大洋马",
    "type": 3,
-   "api": "./py/大洋马.py"
+   "api": "./py/大洋马.py",
+   "parse": 0
   },
   {
    "key": "csp_吃瓜影视",
@@ -6083,7 +6559,8 @@
     "主页url": "https://www.chiguafilm.com/",
     "分类": "电影$1#连续剧$2#综艺$3#动漫$4#午夜$24",
     "分类url": "https://www.chiguafilm.com/index.php/vod/show/area/{area}/by/time/id/{cateId}/page/{catePg}/year/{year}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "段老师",
@@ -6113,7 +6590,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<[不包含:首页#标签]",
     "分类ID": "data-nav=\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "😍草民",
@@ -6132,7 +6610,8 @@
     "分类": "国产&有码&无码&欧美&传媒&探花&中文&动漫&国产BT&日本BT&",
     "分类值": "30077&40077&50077&60077&70077&80077&90077&100077&20098&30098&",
     "分类url": "https://www.caomin2022.com/list.php?id={cateId}&page={catePg};;z"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "hsck_123",
@@ -6142,7 +6621,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/hsck_123.json"
+   "ext": "./json/hsck_123.json",
+   "parse": 0
   },
   {
    "key": "黑客",
@@ -6152,7 +6632,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/黑客.json"
+   "ext": "./json/黑客.json",
+   "parse": 0
   },
   {
    "key": "四色",
@@ -6161,7 +6642,8 @@
    "api": "./py/四色.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "M豆HD",
@@ -6216,7 +6698,8 @@
     "搜索副标题": "right\">&&</",
     "搜索链接": "href=\"&&\"",
     "筛选": "1"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "那个搜索",
@@ -6239,14 +6722,16 @@
     "分类标题": "li>&&</li",
     "分类ID": "href=\"/index.php/vod/type/id/&&.html\"",
     "分类": "国产$1#日韩$2#传媒$3#无码$4#有码$5#中字$6#动漫$7#欧美$8#伦理$9#女优$10#制服$11#黑料$12#自拍$13#偷拍$14#直播$15#师生$16#少女$17#熟女$18#强奸$19#巨乳$20#换脸$21#同性$22#重口$23#人妖$24#SM$25#VR$26#解说$27#综合$28#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "国产片商",
    "name": "国产片商",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/国产片商.js"
+   "ext": "./js/国产片商.js",
+   "parse": 0
   },
   {
    "key": "py_avjoy",
@@ -6259,14 +6744,16 @@
    "style": {
     "type": "rect",
     "ratio": 1.33
-   }
+   },
+   "parse": 0
   },
   {
    "key": "5X社区",
    "name": "5X社区",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/5X社区.js"
+   "ext": "./js/5X社区.js",
+   "parse": 0
   },
   {
    "key": "麻豆魔法",
@@ -6292,7 +6779,8 @@
     "分类标题": ">&&<",
     "分类ID": "/index.php/vod/type/id/&&.html",
     "简介": "一定🉐多吃枸杞"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "千宫媚",
@@ -6317,7 +6805,8 @@
     "链接": "href=\"&&\"",
     "分类url": "https://qmg153.cc/vodtype/{cateId}--{catePg}.html;;z",
     "分类": "国产视频$1#中文字幕$2#无码视频$3#欧美视频$4#成人动漫$5#福利姬$6#AV解说$7#JAV中文字幕$8#JAV黑丝诱惑$9#JAV素人搭讪$10#三级伦理$11#偷拍自拍$12#探花主播$13#国产自拍$14#国产传媒$15#日本无码$16#日本有码$17#日本字幕$18#日韩视频$19#情趣综艺$20#黑料吃瓜$21#女同系列$22#番号视频$23#JAV日本有码$24#韩国主播$31#91精选$51#日本AV$52#"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "姐姐滴滴",
@@ -6331,7 +6820,8 @@
    "ext": {
     "分类url": "https://jiejie.jiejieb31.fun/jiejie/vod/type/id/{cateId}/page/{catePg}.html;;z",
     "分类": "国产视频$1#网曝吃瓜$2#日本无码$3#日本有码$4#无码中字$5#有码中字$6#欧美视频$7#成人动漫$8"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "乐哥四虎",
@@ -6341,7 +6831,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "黑料弹幕版",
@@ -6349,7 +6840,8 @@
    "type": 3,
    "api": "./py/黑料弹幕版.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "爆料记者",
@@ -6373,7 +6865,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<",
     "分类ID": "/vodtype/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "七猫啊啊啊",
@@ -6382,7 +6875,8 @@
    "api": "./py/七猫高清H.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "乐哥传媒",
@@ -6393,7 +6887,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "order_num": 0,
-   "ext": ""
+   "ext": "",
+   "parse": 0
   },
   {
    "key": "51吸瓜动态",
@@ -6401,7 +6896,8 @@
    "type": 3,
    "api": "./py/51吸瓜动态版.py",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "parse": 0
   },
   {
    "key": "py_51吸瓜动态版",
@@ -6410,7 +6906,8 @@
    "api": "./py/51吸瓜动态版.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+   "parse": 0
   },
   {
    "key": "妲己",
@@ -6421,7 +6918,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "order_num": 0,
-   "ext": ""
+   "ext": "",
+   "parse": 0
   },
   {
    "key": "py_lav",
@@ -6430,7 +6928,8 @@
    "api": "./py/py_lav.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "集多花都",
@@ -6439,7 +6938,8 @@
    "api": "./py/集多花都.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "parse": 0
   },
   {
    "key": "leakAV",
@@ -6450,7 +6950,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/leakAV.json"
+   "ext": "./json/leakAV.json",
+   "parse": 0
   },
   {
    "key": "万部看片",
@@ -6461,7 +6962,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/万部看片.json"
+   "ext": "./json/万部看片.json",
+   "parse": 0
   },
   {
    "key": "黑猫AV",
@@ -6472,7 +6974,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/黑猫AV.json"
+   "ext": "./json/黑猫AV.json",
+   "parse": 0
   },
   {
    "key": "自由鸟",
@@ -6483,7 +6986,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/自由鸟.json"
+   "ext": "./lib/自由鸟.json",
+   "parse": 0
   },
   {
    "key": "83视频",
@@ -6494,7 +6998,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/83视频.json"
+   "ext": "./lib/83视频.json",
+   "parse": 0
   },
   {
    "key": "公子别走",
@@ -6505,7 +7010,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/公子别走.json"
+   "ext": "./lib/公子别走.json",
+   "parse": 0
   },
   {
    "key": "桃花",
@@ -6516,7 +7022,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/桃花.json"
+   "ext": "./lib/桃花.json",
+   "parse": 0
   },
   {
    "key": "淫岛专场",
@@ -6527,7 +7034,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/淫岛专场.json"
+   "ext": "./lib/淫岛专场.json",
+   "parse": 0
   },
   {
    "key": "超级精品",
@@ -6538,7 +7046,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/超级精品.json"
+   "ext": "./lib/超级精品.json",
+   "parse": 0
   },
   {
    "key": "黑哥天美",
@@ -6550,7 +7059,8 @@
    "changeable": 1,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./lib/黑哥天美.json"
+   "ext": "./lib/黑哥天美.json",
+   "parse": 0
   },
   {
    "key": "晴川",
@@ -6569,28 +7079,32 @@
     "编码": "UTF-8",
     "主页url": "https://api.fczy888.me",
     "分类url": "https://api.fczy888.me/types/{cateId}"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "蜜桃视频",
    "name": "蜜桃视频",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/蜜桃视频.js"
+   "ext": "./js/蜜桃视频.js",
+   "parse": 0
   },
   {
    "key": "麻豆波波",
    "name": "麻豆波波",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/麻豆波.js"
+   "ext": "./js/麻豆波.js",
+   "parse": 0
   },
   {
    "key": "🈲溏心女优🈲",
    "name": "🈲溏心女优🈲",
    "type": 3,
    "api": "./js/drpy2.min.js",
-   "ext": "./js/🈲溏心女优🈲.js"
+   "ext": "./js/🈲溏心女优🈲.js",
+   "parse": 0
   },
   {
    "key": "88吃瓜",
@@ -6604,7 +7118,8 @@
    "ext": {
     "分类url": "https://cn1.88chigua.com/short/label_related_list/{cateId};;z",
     "分类": "美女正妹$Ug_pu_kskqY%3D#排行$otDa4t6lDDQ%3D#国产AV$1Bd0Zzp8D_E%3D#门事件$3QW8lOdBcls%3D#大象传媒$F16wCJ3LmWY%3D#情趣综艺$-0S1LwkskU4%3D"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "111",
@@ -6615,7 +7130,8 @@
    "ext": {
     "分类url": "https://9yqtk6fq.jibada21.xyz/vodtype/{cateId}-{catePg}.html;;!",
     "分类": "黑料吃瓜$69#国产精品$70#华语AV$71#乱伦精品$72#SM调教$25#女同性恋$26#日韩无码$56#中文字幕$62#学生合集$73#探花约炮$74#精品动漫$75#主播网红$76#日本无码$77#日本有码$78#VR视角$84#欧美大片$85#国产自拍$55#主播诱惑$63#探花约炮$58#偷拍偷窥$60#网曝吃瓜$57#抖阴短片$65#传媒剧情$64#日韩主播$61#AV解说$80#换脸明星$81#强奸乱伦$12#女优明星$20#欧美激情$21#重口激情$22#三级伦理$23#剧情动漫$24"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "教师妈妈",
@@ -6626,7 +7142,8 @@
    "ext": {
     "分类url": "https://m.jsmm70.buzz/welcome/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z",
     "分类": "国产视频$6#制服诱惑$13#中文字幕$7#国产传媒$8#日本有码$9#日本无码$10#欧美无码$11#强奸乱伦$12#伦理三级$23#人妖系列$30#韩国主播$31#国产主播$14#激情动漫$15#明星换脸$16#抖阴视频$20#女优明星$21#网曝黑料$22#AV解说$24#SM调教$25#萝莉少女$26"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "泄密视频",
@@ -6642,7 +7159,8 @@
     "链接": "href=\"&&\"[替换:info>>play]",
     "分类url": "https://xiemiwangwhduk.buzz/type/{cateId}/{catePg};;z",
     "分类": "91视频$392#热点专题$1175#精选传媒$1150#国产传媒$158#91仓库$246#特色仓库$316#精品资源$161#番号大全$165#热门视频$177#大众精品$164#随机推荐$15"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "五马抖音",
@@ -6667,7 +7185,8 @@
     "标题": "title=\"&&\"",
     "图片": "data-original=\"&&\"",
     "链接": "href=\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "18JTV",
@@ -6680,7 +7199,8 @@
     "直接播放": "1",
     "分类": "国产$1#日韩$2#欧美$3#伦理$4#动漫$16#另类$39#",
     "分类url": "https://5x5x.me/t/{cateId}-{catePg}/"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "py_BadNews",
@@ -6749,7 +7269,8 @@
    "ext": {
     "分类": "国产$34#自拍$21#学生$24#传媒$43#网红$27#高清$30#百合$39#家庭$23#黑料$25",
     "分类url": "http://337096.xyz/vodtype/{cateId}.html;;!"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "🍊以茎制洞",
@@ -6770,7 +7291,8 @@
     "图片": "data-original=\"&&\"",
     "副标题": "✨+多看少撸管+✨",
     "链接": "href=\"&&\""
-   }
+   },
+   "parse": 0
   },
   {
    "key": "辣妹",
@@ -6780,7 +7302,8 @@
    "ext": {
     "分类": "自拍偷拍$66#AI换脸$67#国产传媒$86#探花系列$87#国产主播$61#网曝黑料$83#动漫精品$58#情色乱伦$59#VR视角$85#福利视频$69#中文字幕$56#制服诱惑$63#黑丝诱惑$93#三级伦理$65#岛国素人$89#变态另类$60#日本无码$54#AV解说$82",
     "分类url": "https://www.xwuma.com/lmc/{cateId}-{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "风流视频",
@@ -6793,7 +7316,8 @@
     "直接播放": "1",
     "分类": "日韩$1#偷拍$21#无码$22#自拍$23#巨乳$24#华人$25#嫩模$26#剧情$27#动漫$28#熟女$29#丝袜$30#欧美$32#有码$33#制服$34#口交$35#三级$31#",
     "分类url": "https://hekody.flsp8.boats/vodtype/{cateId}-{catePg}.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "91速播",
@@ -6804,7 +7328,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./lib/91速播.json"
+   "ext": "./lib/91速播.json",
+   "parse": 0
   },
   {
    "key": "乐哥最色",
@@ -6815,7 +7340,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/乐哥最色.json"
+   "ext": "./json/乐哥最色.json",
+   "parse": 0
   },
   {
    "key": "乐哥深夜淫视🐯",
@@ -6826,7 +7352,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/乐哥深夜淫视🐯.json"
+   "ext": "./json/乐哥深夜淫视🐯.json",
+   "parse": 0
   },
   {
    "key": "乐哥偷拍群🐱",
@@ -6837,7 +7364,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/乐哥偷拍群🐱.json"
+   "ext": "./json/乐哥偷拍群🐱.json",
+   "parse": 0
   },
   {
    "key": "youjizz",
@@ -6848,7 +7376,8 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/youjizz.json"
+   "ext": "./json/youjizz.json",
+   "parse": 0
   },
   {
    "key": "NTR淫妻录",
@@ -6860,7 +7389,8 @@
    "changeable": 1,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./lib/NTR淫妻录.json"
+   "ext": "./lib/NTR淫妻录.json",
+   "parse": 0
   },
   {
    "key": "91JAV2",
@@ -6871,7 +7401,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./lib/91JAV.json"
+   "ext": "./lib/91JAV.json",
+   "parse": 0
   },
   {
    "key": "白玉馒头",
@@ -6882,7 +7413,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./lib/白玉馒头.json"
+   "ext": "./lib/白玉馒头.json",
+   "parse": 0
   },
   {
    "key": "魔法少女",
@@ -6903,7 +7435,8 @@
     "分类url": "https://q9r0s1t2.bymt61.buzz/vodtype/{cateId}-{catePg}.html",
     "分类": "天美传媒$23#蜜桃传媒$24#皇家华人$25#精东影业$27#91制片厂$22#星空传媒$26#麻豆视频$21#兔子先生$30#mini传媒$33#玩偶姐姐$32#杏吧原创$31#萝莉社$38#大象传媒$34#性视界$39#糖心Vlog$37#开心鬼传媒$35#国产精品$169#华语AV$170#黑料吃瓜$171#金发欧美$172#禁漫天堂$173#学生合集$174#乱伦专区$175#探花约炮$176#日本无码$44#制服诱惑$47#国产视频$40#国产传媒$42#中文字幕$41#强奸乱伦$46#日本有码$43#欧美无码$45#明星换脸$50#女优明星$52#国产主播$48#网曝黑料$53#伦理三级$54#激情动漫$49#AV解说$55#抖阴视频$51#SM调教$56#女同性恋$59#极品媚黑$58#网红头条$60#VR视角$63#人妖系列$61#韩国主播$62#萝莉少女$57",
     "搜索url": "https://q9r0s1t2.bymt61.buzz/vodsearch/{wd}----------{pg}---.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "PornLuLu",
@@ -6914,7 +7447,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./lib/PornLuLu.json"
+   "ext": "./lib/PornLuLu.json",
+   "parse": 0
   },
   {
    "key": "18j",
@@ -6926,7 +7460,8 @@
    "changeable": 1,
    "api": "csp_XBPQ",
    "jar": "./jar/XBPQ.jar",
-   "ext": "./lib/18j.json"
+   "ext": "./lib/18j.json",
+   "parse": 0
   },
   {
    "key": "瓜瓜",
@@ -6940,7 +7475,8 @@
     "分类url": "https://tv-skyairav.cc/tag?tid={cateId}&idx={catePg}&sort={by}",
     "分类": "巨乳$1#女同$2#姐姐$4#高画$6#女优$8#人妻$9#泳装$10#角色$11#熟女$12#按摩$13#无码$14#中出$15#白虎$16#自拍$17#乳交$18#舔鲍$19#体位$20#口射$21#美女$22#美腿$23#口交$24#痴女$25#手枪$26#摩棒$27#自慰$28#无套$29#骑乘$30#玩具$31#面接$32#潮吹$33#强迫$34#淫语$35#乱交$38#素人$39#窈窕$40#萝莉$42#背后$43#码破$48#寝取$59#中文$58#颜射$68#欧美$65#妈妈$70#亚洲$72#女仆$69#不伦$94#巨根$111#美女$120#处男$122#处女$132#学生$146#吞精$150#近亲$151#人妖$152#姊妹$164#迷姦$166#搭訕$167#多汗$168#早洩$180#後宮$181#新娘$190#露褲$192#出道$198#迷你$204#童顔$202#女醫$201#潤滑$213#黑髮$218#輕虐$226#合輯$230#千金$235#監禁$237#野外$239#情侶$241#溫泉$242#偷窺$246#黑人$252#私處$256#動畫$257#推荐$260#3D畫$262#寡婦$276#學園$275#交換$279#花嫁$280#感谢$282#4K$283#女司$286#體育$288#喝尿$295#孕婦$303#戀愛$326#女性$327#初撮$345#搜查$372#癡漢$505#強暴$516#偷拍$559#絲襪$471#時停$420#騷癢$418#女服$419#常位$597#妹系$635#輪姦$682#緊縛$690#爛醉$697",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "色播聚合",
@@ -6950,7 +7486,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "parse": 0
   },
   {
    "key": "黄色仓库",
@@ -6973,7 +7510,8 @@
     "播放标题": ">&&</a>",
     "分类": "国产$gc#无码$wz#有码$yz#欧美$om#动画$dm",
     "分类url": "https://hsck123.26img.com/?type={cateId}&p={catePg}"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "Missav",
@@ -6987,7 +7525,8 @@
     "site": "https://missav.ai",
     "cfgo": "./lib/cf-proxy-linux-arm64",
     "proxy": {}
-   }
+   },
+   "parse": 0
   },
   {
    "key": "夜夜新郎",
@@ -6995,7 +7534,8 @@
    "type": 3,
    "searchable": 0,
    "api": "http://tv.aisimu.cn/tv/lib/livevod.js",
-   "ext": "./lib/夜夜新郎.json"
+   "ext": "./lib/夜夜新郎.json",
+   "parse": 0
   },
   {
    "key": "xxys",
@@ -7005,7 +7545,8 @@
    "api": "csp_XBPQ",
    "ext": {
     "分类url": "https://www.xwuma.com;;!"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "麻豆cm",
@@ -7022,7 +7563,8 @@
     "分类url": "https://dser.mdfhw.cyou/index.php/vodtype/{cateId}-{catePg}.html",
     "分类": "门事件$25#自拍偷拍$57#日本$2#VR$3#韩国$4#动漫$6#三级片$11#主播秀$12#国模$28#传媒$160#自慰群交$21#女神学生$16#亚洲$58#中文$9#人妖$31#女同$33",
     "标题": "title=\"&&\"[不包含:登录]"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "++教师妈妈2",
@@ -7037,7 +7579,8 @@
     "主页url": "https://m.jsmm70.buzz/welcome/?https://w8psobw8jp8zq2b.52crs264.xyz/",
     "分类url": "https://m.jsmm70.buzz/welcome/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z",
     "分类数组": "<li&&li>"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "91精品🔞",
@@ -7060,7 +7603,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<",
     "分类ID": "/cn/home/web/index.php/vod/type/id/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "飞机视频🔞",
@@ -7083,7 +7627,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": "title=\"&&\"",
     "分类ID": "/cn/home/web/index.php/vod/type/id/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "望春视频🔞",
@@ -7106,7 +7651,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<",
     "分类ID": "/vodtype/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "爱豆传媒",
@@ -7132,7 +7678,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": ">&&<",
     "分类ID": "/index.php/vod/show/id/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "++教师妈妈",
@@ -7158,7 +7705,8 @@
     "分类数组": "<li&&li>",
     "分类标题": ">&&</a>[不包含:黄色仓库]",
     "分类ID": "/welcome/index.php/vod/type/id/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "教师",
@@ -7169,7 +7717,8 @@
    "ext": {
     "分类url": "https://m.jsmm70.buzz/;;!",
     "简介": "🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "🍉黄色仓库",
@@ -7193,7 +7742,8 @@
     "分类数组": "<a&&/a>",
     "分类标题": "</span>&&<",
     "分类ID": "/vodtype/&&.html"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "天天动漫",
@@ -7207,7 +7757,8 @@
     "线路标题": "<span>&&</span>",
     "分类": "中国动漫$1#日本动漫$2#欧美动漫$3#里番动漫$6#其它动漫$4#动漫电影$5#",
     "分类url": "https://www.ttdm2.me/vod-show/{cateId}--------{catePg}---./"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "天天动漫2",
@@ -7250,7 +7801,8 @@
     "字母值": "*",
     "排序": "按最新&按最热&按评分",
     "排序值": "time&hits&score"
-   }
+   },
+   "parse": 0
   },
   {
    "api": "https://learnpython.ggff.net/HLBTY",
@@ -7342,7 +7894,8 @@
       "loadUrl": "https://supjav.com/zh/page/${pg:-1}?s=${key}"
      }
     }
-   }
+   },
+   "parse": 0
   },
   {
    "key": "10万部",
@@ -7360,7 +7913,8 @@
     "链接": "href=\"&&\"",
     "分类": "色情电影$pussy#",
     "分类url": "https://www.movzer.com/categories/492/{cateId}?hl=zh&p{catePg}"
-   }
+   },
+   "parse": 0
   },
   {
    "key": "采集合集",
