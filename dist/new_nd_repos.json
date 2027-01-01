@@ -1,7 +1,6 @@
 [
  {
-  "name": "01 玩偶盘（165站）",
-  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar",
+  "name": "玩偶盘（165站）",
   "sites": [
    {
     "key": "立播弹幕",
@@ -1210,7 +1209,7 @@
    {
     "key": "zc67cb60c2",
     "name": "Libvio",
-    "type": "3",
+    "type": 3,
     "api": "csp_Dora",
     "searchable": "1",
     "quickSearch": "1",
@@ -2310,11 +2309,11 @@
     "filterable": 1,
     "ext": "./lib/womf.json"
    }
-  ]
+  ],
+  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
  },
  {
-  "name": "02 其他网盘（156站）",
-  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar",
+  "name": "其他网盘（156站）",
   "sites": [
    {
     "key": "木偶玩偶1",
@@ -4746,11 +4745,11 @@
     "type": 4,
     "api": "http://by.bfzyapi.com/api.php/provide/vod"
    }
-  ]
+  ],
+  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
  },
  {
-  "name": "03 主流网盘（141站）",
-  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar",
+  "name": "主流网盘（141站）",
   "sites": [
    {
     "key": "阿里云盘",
@@ -6456,11 +6455,11 @@
      "share": "./lib/115合集.json"
     }
    }
-  ]
+  ],
+  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
  },
  {
-  "name": "04 磁力（131站）",
-  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar",
+  "name": "磁力（131站）",
   "sites": [
    {
     "key": "80S",
@@ -7819,11 +7818,11 @@
     "type": 3,
     "api": "https://xhdwc.tk/js/lf_p2p1_min.js"
    }
-  ]
+  ],
+  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
  },
  {
-  "name": "05 小众网盘（64站）",
-  "spider": "https://daili.korice.eu.org/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/PG/pg.jar",
+  "name": "小众网盘（64站）",
   "sites": [
    {
     "key": "zeb5c199d1",
@@ -9003,6 +9002,7 @@
     "timeout": 60,
     "ext": "./lib/tokenm.json$$$./lib/pikpakclass.a1.json$$$./lib/pikpakclass.a1.json.txt.gz"
    }
-  ]
+  ],
+  "spider": "https://daili.korice.eu.org/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/PG/pg.jar"
  }
 ]
