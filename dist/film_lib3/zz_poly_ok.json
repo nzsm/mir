@@ -1,0 +1,36 @@
+{
+ "name": "通用模板站（实测可用）",
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/pylocal/engine_pg.jar",
+ "sites": [
+  {
+   "key": "poly_tutu",
+   "name": "兔兔影视·通用模板",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/pylocal/py2/poly_html.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "{\"candidates\": [\"https://m.hairuiyy.com\", \"https://www.hairuiyy.com\"], \"base\": \"https://m.hairuiyy.com\", \"rule\": {\"home_path\": \"/\", \"cat_node\": \"//ul[contains(@class,'stui-header__menu')]/li/a\", \"cat_name\": \"./text()\", \"cat_link\": \"./@href\", \"list\": \"//div[contains(@class,'stui-vodlist__box')]\", \"title\": \".//a[contains(@class,'stui-vodlist__thumb')]/@title\", \"pic\": \".//a[contains(@class,'stui-vodlist__thumb')]/@data-original\", \"link\": \".//a[contains(@class,'stui-vodlist__thumb')]/@href\", \"detail_eps\": \"//ul[contains(@class,'stui-content__playlist')]/li/a\", \"ep_name\": \"./text()\", \"ep_link\": \"./@href\", \"search_path\": \"/index.php/ajax/suggest?mid=1&wd={key}\", \"search_mode\": \"suggest\", \"detail_by_id\": \"/drui/{id}.html\", \"page_mode\": \"query\"}}"
+  },
+  {
+   "key": "poly_hn",
+   "name": "红牛资源·动态模板",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/pylocal/py2/poly_dynamic.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "{\"candidates\": [\"https://www.hongniuzy2.com\"], \"base\": \"https://www.hongniuzy2.com\"}"
+  },
+  {
+   "key": "poly_jk",
+   "name": "鸡坤资源·动态模板",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/pylocal/py2/poly_dynamic.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "{\"candidates\": [\"https://jkunzyapi.com\"], \"base\": \"https://jkunzyapi.com\"}"
+  }
+ ]
+}
