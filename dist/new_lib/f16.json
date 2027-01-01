@@ -1,5 +1,5 @@
 {
- "name": "综合合集A（473站）",
+ "name": "综合合集A（468站）",
  "sites": [
   {
    "name": "📚资源网https://fzl.xo.je",
@@ -2640,19 +2640,6 @@
    }
   },
   {
-   "key": "大奶子资源",
-   "name": "大奶子资源",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1,
-   "parse": 0
-  },
-  {
    "key": "花影视",
    "name": "花影视",
    "type": 3,
@@ -3438,14 +3425,6 @@
    "parse": 0
   },
   {
-   "key": "采集┃baidu",
-   "name": "采集┃🎬百度",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-   "playurl": "https://jx.jxbdzyw.com/m3u8/?url=",
-   "parse": 0
-  },
-  {
    "key": "采集┃bibili 资源",
    "name": "采集┃🎬789哔哩",
    "type": 1,
@@ -3455,29 +3434,6 @@
    "filterable": 1,
    "searchable": 1,
    "changeable": 1,
-   "parse": 0
-  },
-  {
-   "key": "采集┃金鹰",
-   "name": "采集┃金鹰",
-   "type": 1,
-   "api": "https://jyzyapi.com/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "",
-   "playerUrl": "",
-   "hide": 0,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11; SM-G973F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Mobile Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
-    "Cache-Control": "no-cache",
-    "Connection": "close"
-   },
-   "timeout": 10000,
-   "retry": 2,
    "parse": 0
   },
   {
@@ -3491,52 +3447,6 @@
    "changeable": 1,
    "ext": "",
    "playerUrl": "",
-   "hide": 0,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11; SM-G973F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Mobile Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
-    "Cache-Control": "no-cache",
-    "Connection": "close"
-   },
-   "timeout": 10000,
-   "retry": 2,
-   "parse": 0
-  },
-  {
-   "key": "采集┃虎牙",
-   "name": "采集┃🎬虎牙",
-   "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "",
-   "playerUrl": "https://huyajx.com/play/?url=",
-   "hide": 0,
-   "header": {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 11; SM-G973F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Mobile Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
-    "Cache-Control": "no-cache",
-    "Connection": "close"
-   },
-   "timeout": 10000,
-   "retry": 2,
-   "parse": 0
-  },
-  {
-   "key": "采集┃光速",
-   "name": "采集┃🎬光速",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": "",
-   "playerUrl": "https://www.gszyv.com/m3u8/?url=",
    "hide": 0,
    "header": {
     "User-Agent": "Mozilla/5.0 (Linux; Android 11; SM-G973F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Mobile Safari/537.36",
