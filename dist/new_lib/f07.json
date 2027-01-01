@@ -1,5 +1,5 @@
 {
- "name": "recha-movie（375站）",
+ "name": "recha-movie（379站）",
  "sites": [
   {
    "key": "z9ad1276ae",
@@ -1208,10 +1208,10 @@
    "ext": "./lib/低端.js"
   },
   {
-   "key": "z0db9f846f",
+   "key": "zf97df3dfa",
    "name": "🥇｜樂美｜高清◎秒播(無廣告)",
    "type": 1,
-   "api": "http://mi.moxmi.top:81/api.php/provide/vod/?ac=list",
+   "api": "http://mi.moxmi.top:81/api.php/provide/vod/",
    "playUrl": "json:http://iid.moxmi.top:81/gg.php?url=",
    "searchable": 1,
    "quickSearch": 1,
@@ -3970,10 +3970,20 @@
    "filterable": 1
   },
   {
-   "key": "z4f16ae48b",
+   "key": "z835cff114",
+   "name": "🧲｜菠菜｜無廣",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod/",
+   "playerType": 2,
+   "searchable": 1,
+   "changeable": 1,
+   "parse": 0
+  },
+  {
+   "key": "z8e091950a",
    "name": "🧲｜天涯｜無廣",
    "type": 1,
-   "api": "https://api.tufun.top/api.php/provide/vod/?ac=list",
+   "api": "https://api.tufun.top/api.php/provide/vod/",
    "playUrl": "json:http://apijx.tufun.top/api/?key=aHj2CX8jmkJ68NXQyY&url=",
    "searchable": 1,
    "changeable": 1,
@@ -4068,6 +4078,16 @@
    "quickSearch": 1,
    "filterable": 1,
    "jar": "./lib/jar0423.jar;md5;f5f25556deaf4016a82345864b16cd81"
+  },
+  {
+   "key": "zc2ad87723",
+   "name": "🧲｜天涯｜高清◎順播(無廣告)",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 1,
+   "parse": 0
   },
   {
    "key": "z22cf99be2",
@@ -4169,6 +4189,44 @@
    "parse": 0
   },
   {
+   "key": "z873fbe365",
+   "name": "🧲｜豪華｜高清◎秒播(浮水印廣告)",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "悬疑片",
+    "犯罪片",
+    "奇幻片",
+    "记录片",
+    "动画片",
+    "内地剧",
+    "香港剧",
+    "台湾剧",
+    "日剧",
+    "韩剧",
+    "欧美剧",
+    "马泰剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫"
+   ],
+   "parse": 0
+  },
+  {
    "key": "z3f0f5b7d3",
    "name": "🧲｜飘零｜高清◎秒播(浮水印廣告)",
    "type": 1,
@@ -4222,10 +4280,10 @@
    "parse": 0
   },
   {
-   "key": "zc2648680b",
+   "key": "zfca47adbb",
    "name": "🧲｜魔都｜高清◎秒播(浮水印廣告+成人動畫)",
    "type": 1,
-   "api": "https://www.moduzy.com/api.php/provide/vod/?ac=list",
+   "api": "https://www.moduzy.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
@@ -4341,10 +4399,10 @@
    "parse": 0
   },
   {
-   "key": "z560dd9a7e",
+   "key": "z43ac8418f",
    "name": "🧲｜索尼｜高清◎秒播(浮水印廣告)",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
@@ -4384,10 +4442,10 @@
    "parse": 0
   },
   {
-   "key": "z4b45a1990",
+   "key": "zddaa042cf",
    "name": "🧲｜無盡｜高清◎秒播(浮水印廣告)",
    "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -4465,6 +4523,33 @@
    "filterable": 1,
    "playUrl": "https://mtjiexi.cc:966/?url=",
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn/",
+   "parse": 0
+  },
+  {
+   "key": "zaba1c0000",
+   "name": "🧲｜光速｜高清◎慢播(浮水印廣告)",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "爱情片",
+    "科幻片",
+    "战争片",
+    "剧情片",
+    "恐怖片",
+    "喜剧片",
+    "大陆剧",
+    "港澳剧",
+    "台湾剧",
+    "欧美剧",
+    "动漫电影",
+    "韩剧",
+    "日剧",
+    "泰剧"
+   ],
    "parse": 0
   },
   {

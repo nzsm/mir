@@ -1,108 +1,6 @@
 {
- "name": "综合合集G（479站）",
+ "name": "综合合集G（480站）",
  "sites": [
-  {
-   "name": "🎬拜拜|短剧",
-   "key": "z2bd91bdfd",
-   "type": 3,
-   "api": "csp_BddjAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "genre": "shortdrama"
-  },
-  {
-   "name": "🎬围观|短剧",
-   "key": "z6d2a709f5",
-   "type": 3,
-   "api": "csp_WgdjAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "genre": "shortdrama"
-  },
-  {
-   "name": "🎬喵喵|短剧",
-   "key": "z41600da16",
-   "type": 3,
-   "api": "csp_QmdjAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "genre": "shortdrama"
-  },
-  {
-   "name": "🎬星星|短剧",
-   "key": "zcf1013865",
-   "type": 3,
-   "api": "csp_XydjAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "genre": "shortdrama"
-  },
-  {
-   "name": "🌍爱瓜|墙外",
-   "key": "z64b275e59",
-   "type": 3,
-   "api": "csp_AiGuaAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0
-  },
-  {
-   "name": "🌍U视|墙外",
-   "key": "z3a51a5753",
-   "type": 3,
-   "api": "csp_YspAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0
-  },
-  {
-   "name": "🌍欧乐|墙外",
-   "key": "zbc943ef0e",
-   "type": 3,
-   "api": "csp_OlyyAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0
-  },
-  {
-   "name": "🌍壹帆|墙外",
-   "key": "z310a6366d",
-   "type": 3,
-   "api": "csp_AiyfAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0
-  },
-  {
-   "name": "📡Bili|Live",
-   "key": "Bilive",
-   "type": 3,
-   "api": "csp_BiliveAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.433
-   }
-  },
-  {
-   "name": "📡虎牙|Live",
-   "key": "zd429ba74d",
-   "type": 3,
-   "api": "csp_HuyaLiveAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.433
-   }
-  },
   {
    "name": "🏆瓜子|体育",
    "key": "GuaziLive",
@@ -1027,6 +925,44 @@
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#",
     "分类url": "https://www.4f7lw7.cn/4f7lw7tp/{cateId}-{catePg}.html"
    }
+  },
+  {
+   "key": "天涯",
+   "name": "🍎天涯🔹蓝光",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "爱情片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "动画片",
+    "国产剧",
+    "欧美剧",
+    "香港剧",
+    "韩国剧",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "伦理"
+   ],
+   "parse": 0
   },
   {
    "key": "聚合采集",
@@ -5553,6 +5489,113 @@
    "filterable": 1,
    "timeout": 60,
    "ext": "./lib/tokenm.json$$$noproxy$$$1"
+  },
+  {
+   "key": "csp_HDmoli[盘]",
+   "name": "csp_HDmoli[盘]",
+   "type": 3,
+   "api": "csp_Moli",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/moli.json"
+  },
+  {
+   "key": "csp_影巢影视[盘]",
+   "name": "csp_影巢影视[盘]",
+   "type": 3,
+   "api": "csp_Hdh",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 120,
+   "ext": "./lib/hdhive.txt"
+  },
+  {
+   "key": "csp_皮皮虾[盘]",
+   "name": "csp_皮皮虾[盘]",
+   "type": 3,
+   "api": "csp_Ppxzy",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$https://ppxzy.ink$$$proxy$$$1"
+  },
+  {
+   "key": "csp_校长影视[盘]",
+   "name": "csp_校长影视[盘]",
+   "type": 3,
+   "api": "csp_XiaoZhang",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$https://xzyshd.com$$$proxy$$$1"
+  },
+  {
+   "key": "csp_影搜[盘]",
+   "name": "csp_影搜[盘][搜]",
+   "type": 3,
+   "api": "csp_YingSo",
+   "timeout": 60,
+   "ext": "./lib/tokenm.json"
+  },
+  {
+   "key": "csp_混合盘[盘]",
+   "name": "csp_混合盘[盘][搜]",
+   "type": 3,
+   "api": "csp_HunHePan",
+   "timeout": 60,
+   "ext": "./lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "csp_PanSearch[盘]",
+   "name": "csp_PanSearch[盘][搜]",
+   "type": 3,
+   "api": "csp_PanSearch",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$null$$$proxy"
+  },
+  {
+   "key": "csp_盘友圈[盘]",
+   "name": "csp_盘友圈[盘][搜]",
+   "type": 3,
+   "api": "csp_Panyq",
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$site$$$proxy"
+  },
+  {
+   "key": "csp_易搜[盘]",
+   "name": "csp_易搜[盘][搜]",
+   "type": 3,
+   "api": "csp_YiSo",
+   "timeout": 60,
+   "ext": "./lib/yiso.txt",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  },
+  {
+   "key": "csp_秒搜[盘]",
+   "name": "csp_秒搜[盘][搜]",
+   "type": 3,
+   "api": "csp_MiaoSou",
+   "timeout": 60,
+   "ext": "./lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
   }
  ]
 }

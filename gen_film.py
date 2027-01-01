@@ -42,6 +42,22 @@ def stable_key(name, api, idx):
     return 'z' + h
 
 
+def norm_api(api):
+    """去掉 api 里自带的 ac= 参数。
+    原因：播放器搜索是硬拼 ?ac=detail&wd=，若 api 已带 ?ac=list 会变成
+    ?ac=list?ac=detail&wd= 参数错乱，搜索整条废掉且返回不带图。
+    只剥 ac 参数，其他参数（type/at/xml 等）原样保留。
+    """
+    if not api or not isinstance(api, str):
+        return api
+    a, sep, q = api.partition('?')
+    if not sep or not q:
+        return api
+    keep = [p for p in q.split('&') if p and not re.match(r'^ac\s*=', p)]
+    out = a + ('?' + '&'.join(keep) if keep else '')
+    return out.rstrip('?')
+
+
 def is_placeholder(site):
     name = str(site.get('name') or '')
     api = site.get('api')
@@ -116,7 +132,9 @@ def load_previous():
         except Exception:
             continue
         for s in o.get('sites') or []:
-            prev[(str(s.get('name')), str(s.get('api')))] = s
+            s2 = dict(s)
+            s2['api'] = norm_api(s2.get('api'))
+            prev[(str(s2.get('name')), str(s2.get('api')))] = s2
     return prev
 
 
@@ -131,6 +149,7 @@ def build():
             if is_placeholder(s):
                 continue
             s = fix_type(dict(s))
+            s['api'] = norm_api(s.get('api'))
             rows.append({'owner': owner, 'cfg': cfg, 'spider': spider, 'site': s})
     # 2) 全局去重（name, api）
     uniq = OrderedDict()

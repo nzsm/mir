@@ -1,5 +1,5 @@
 {
- "name": "实测可播·真片（159站）",
+ "name": "实测可播·真片（124站）",
  "sites": [
   {
    "key": "ze4efc5b1b",
@@ -58,74 +58,6 @@
    "parse": 0
   },
   {
-   "key": "laosebizy.com",
-   "name": "💕老色逼(直连)",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1,
-   "jar": "https://daili.korice.eu.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar;md5;988ca838860b1f359a048e2b177cd8a0",
-   "parse": 0
-  },
-  {
-   "key": "z09c12a05c",
-   "name": "🧲｜菠菜｜無廣",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-   "playerType": 2,
-   "searchable": 1,
-   "changeable": 1,
-   "parse": 0
-  },
-  {
-   "key": "ze15914e1a",
-   "name": "🧲｜天涯｜高清◎順播(無廣告)",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 1,
-   "parse": 0
-  },
-  {
-   "key": "z097a0ee8c",
-   "name": "🧲｜豪華｜高清◎秒播(浮水印廣告)",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "悬疑片",
-    "犯罪片",
-    "奇幻片",
-    "记录片",
-    "动画片",
-    "内地剧",
-    "香港剧",
-    "台湾剧",
-    "日剧",
-    "韩剧",
-    "欧美剧",
-    "马泰剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫"
-   ],
-   "parse": 0
-  },
-  {
    "key": "z8c7ce56e1",
    "name": "🧲｜金鹰｜高清◎秒播(浮水印廣告)",
    "type": 1,
@@ -143,33 +75,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
-  },
-  {
-   "key": "z89f9cfcf0",
-   "name": "🧲｜光速｜高清◎慢播(浮水印廣告)",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "爱情片",
-    "科幻片",
-    "战争片",
-    "剧情片",
-    "恐怖片",
-    "喜剧片",
-    "大陆剧",
-    "港澳剧",
-    "台湾剧",
-    "欧美剧",
-    "动漫电影",
-    "韩剧",
-    "日剧",
-    "泰剧"
-   ],
    "parse": 0
   },
   {
@@ -388,97 +293,6 @@
    "parse": 0
   },
   {
-   "key": "zf415bd471",
-   "name": "[採集]菠菜",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-   "playerType": 2,
-   "searchable": 1,
-   "changeable": 1,
-   "parse": 0
-  },
-  {
-   "key": "z773ab37f2",
-   "name": "[採集]天涯順播",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "欧美剧",
-    "韩国剧",
-    "日本剧",
-    "港台剧",
-    "台湾剧",
-    "泰国剧",
-    "纪录片",
-    "海外剧",
-    "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
-    "国产",
-    "日韩",
-    "欧美",
-    "动画片",
-    "港台",
-    "女频恋爱",
-    "反转爽剧",
-    "古装仙侠",
-    "年代穿越",
-    "脑洞悬疑",
-    "现代都市"
-   ],
-   "parse": 0
-  },
-  {
-   "key": "vod_豪华",
-   "name": "[採集]豪華(浮水印廣告)",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜劇片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "劇情片",
-    "战争片",
-    "悬疑片",
-    "犯罪片",
-    "奇幻片",
-    "记录片",
-    "动画片",
-    "内地劇",
-    "香港劇",
-    "台湾劇",
-    "日劇",
-    "韩劇",
-    "欧美劇",
-    "马泰劇",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "中国",
-    "日本",
-    "欧美"
-   ],
-   "parse": 0
-  },
-  {
    "key": "vod_红牛",
    "name": "[採集]红牛(浮水印廣告)",
    "type": 1,
@@ -486,33 +300,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
-  },
-  {
-   "key": "z5aab9947f",
-   "name": "[採集]光速慢播(浮水印廣告)",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "爱情片",
-    "科幻片",
-    "战争片",
-    "劇情片",
-    "恐怖片",
-    "喜劇片",
-    "大陆劇",
-    "港澳劇",
-    "台湾劇",
-    "欧美劇",
-    "电影",
-    "韩劇",
-    "日劇",
-    "泰劇"
-   ],
    "parse": 0
   },
   {
@@ -552,41 +339,6 @@
    "parse": 0
   },
   {
-   "key": "z3ccb5a27d",
-   "name": "🈲 成人频道[豪华]🌈",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8?ac=list",
-   "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "伦理片"
-   ],
-   "parse": 0
-  },
-  {
-   "key": "yayazy",
-   "name": "🔞鸭鸭资源🌈",
-   "type": 1,
-   "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "categories": [],
-   "style": {
-    "type": "rect",
-    "ratio": 1.8
-   },
-   "parse": 0
-  },
-  {
-   "key": "jkun资源",
-   "name": "🔞jkun资源🌈",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "zc4647e3a7",
    "name": "🔞老色逼资源🌈",
    "type": 1,
@@ -602,44 +354,6 @@
    "api": "http://www.9191md.me/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "三哥",
-   "name": "🌾三哥",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "科幻片",
-    "奇幻片",
-    "恐怖片",
-    "战争片",
-    "悬疑片",
-    "犯罪片",
-    "动画片",
-    "爱情片",
-    "剧情片",
-    "记录片",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫",
-    "内地剧",
-    "香港剧",
-    "台湾剧",
-    "日剧",
-    "韩剧",
-    "欧美剧",
-    "马泰剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺"
-   ],
    "parse": 0
   },
   {
@@ -720,14 +434,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "playurl": "https://hhjiexi.com/play/?url=",
-   "parse": 0
-  },
-  {
-   "key": "采集┃baidu",
-   "name": "采集┃🎬百度",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-   "playurl": "https://jx.jxbdzyw.com/m3u8/?url=",
    "parse": 0
   },
   {
@@ -1234,28 +940,10 @@
    "parse": 0
   },
   {
-   "key": "z87e968f34",
-   "name": "暴风资源",
-   "type": 1,
-   "api": "https://apibfzy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "z4eb7aed08",
    "name": "厂长资源",
    "type": 1,
    "api": "https://api.changzhang.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "z996e58f7d",
-   "name": "电影天堂",
-   "type": 1,
-   "api": "https://dyttzy.tv/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "parse": 0
@@ -1297,15 +985,6 @@
    "parse": 0
   },
   {
-   "key": "百度资源",
-   "name": "百度资源",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "虎牙资源",
    "name": "虎牙资源",
    "type": 1,
@@ -1323,91 +1002,10 @@
    "parse": 0
   },
   {
-   "key": "U酷资源",
-   "name": "U酷资源",
-   "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "母鸡资源",
-   "name": "母鸡资源",
-   "type": 1,
-   "api": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "zf93fca039",
-   "name": "360资源",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "极速资源",
-   "name": "极速资源",
-   "type": 1,
-   "api": "https://www.jisuzy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "豪华资源",
-   "name": "豪华资源",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "金鹰点播",
-   "name": "金鹰点播",
-   "type": 1,
-   "api": "https://jinyingzy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "z8ef77b86f",
-   "name": "光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "鲸鱼资源",
    "name": "鲸鱼资源",
    "type": 1,
    "api": "https://jyzyapi.com/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "三哥资源",
-   "name": "三哥资源",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "极品资源",
-   "name": "极品资源",
-   "type": 1,
-   "api": "https://jipinvip1.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "parse": 0
@@ -1453,34 +1051,6 @@
    "name": "155资源",
    "type": 1,
    "api": "https://155api.com/api.php/provide/vod/at/json/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "大奶资源",
-   "name": "大奶资源",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod/?ac=list/",
-   "playUrl": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "红桃视频",
-   "name": "红桃视频",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "changeable": 1,
-   "parse": 0
-  },
-  {
-   "key": "嘿嘿资源",
-   "name": "嘿嘿资源",
-   "type": 1,
-   "api": "https://api.heiapi.cc/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "parse": 0
@@ -1792,15 +1362,6 @@
    "parse": 0
   },
   {
-   "key": "🔞百花_CMS",
-   "name": "🔞百花┃CMS",
-   "type": 1,
-   "api": "https://bhziyuan.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "🔞155_CMS",
    "name": "🔞155┃CMS",
    "type": 1,
@@ -1819,15 +1380,6 @@
    "parse": 0
   },
   {
-   "key": "🔞黑料X_CMS",
-   "name": "🔞黑料X┃CMS",
-   "type": 1,
-   "api": "https://www.heiliaozyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
    "key": "黑色影视",
    "name": "💞黑色影视💞",
    "type": 1,
@@ -1840,16 +1392,6 @@
    "name": "淘片资源",
    "type": 1,
    "api": "https://taopianapi.com/cjapi/mc10/vod/json/m3u8.html",
-   "playUrl": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "z65a1507af",
-   "name": "天涯资源",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
@@ -1989,44 +1531,6 @@
    "parse": 0
   },
   {
-   "key": "天涯",
-   "name": "🍎天涯🔹蓝光",
-   "type": 1,
-   "api": "https://tyyszyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "科幻片",
-    "恐怖片",
-    "爱情片",
-    "剧情片",
-    "战争片",
-    "记录片",
-    "动画片",
-    "国产剧",
-    "欧美剧",
-    "香港剧",
-    "韩国剧",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "伦理"
-   ],
-   "parse": 0
-  },
-  {
    "key": "z322be28dd",
    "name": "[资]红牛资源",
    "type": 1,
@@ -2054,7 +1558,7 @@
    "parse": 0
   },
   {
-   "key": "zd77ab3d65",
+   "key": "豪华资源",
    "name": "🔥豪华",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
@@ -2145,29 +1649,10 @@
    "parse": 0
   },
   {
-   "key": "采集┃百度",
-   "name": "采集┃百度资源",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 0,
-   "parse": 0
-  },
-  {
    "key": "z307c2c9ff",
    "name": "采集┃魔都",
    "type": 1,
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8/",
-   "parse": 0
-  },
-  {
-   "key": "xml_火狐",
-   "name": "采集┃火狐",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
    "parse": 0
   },
   {
@@ -2268,7 +1753,7 @@
    "parse": 0
   },
   {
-   "key": "z1598ba9b6",
+   "key": "百度资源",
    "name": "百度资源(切)",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod/",
