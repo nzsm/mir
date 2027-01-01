@@ -21,7 +21,7 @@
    "name": "立播旧jar",
    "type": 3,
    "api": "csp_Libvio",
-   "jar": "./jar/YHxs.jar",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/YHxs.jar",
    "searchable": 1,
    "filterable": 1,
    "changeable": 1,
@@ -37,7 +37,7 @@
    "name": "木偶旧jar",
    "type": 3,
    "api": "csp_Wobg",
-   "jar": "./jar/YHxs.jar",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/YHxs.jar",
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 1,
@@ -3160,7 +3160,7 @@
    "name": "采集|弹幕",
    "type": 3,
    "api": "csp_HBcms10",
-   "jar": "./jar/HBPQ.jar",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar",
    "ext": "https://360zy.com/api.php/provide/vod/"
   },
   {
@@ -3168,7 +3168,7 @@
    "name": "采集|360",
    "type": 3,
    "api": "csp_HB360",
-   "jar": "./jar/HBPQ.jar"
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar"
   },
   {
    "key": "番茄短剧",
@@ -5517,5 +5517,5 @@
    "ext": "./js/ss.js"
   }
  ],
- "spider": "./spider.jar"
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
 }

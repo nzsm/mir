@@ -16,7 +16,7 @@
 8. 只增不删：把上一次生成的站并进来，上一版里这一版没有的站，放进"历史保留"仓，
    一个都不丢。
 """
-import json, os, glob, re, hashlib
+import json, os, glob, re, hashlib, urllib.parse
 from collections import Counter, OrderedDict
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -56,6 +56,38 @@ def norm_api(api):
     keep = [p for p in q.split('&') if p and not re.match(r'^ac\s*=', p)]
     out = a + ('?' + '&'.join(keep) if keep else '')
     return out.rstrip('?')
+
+
+RAW_JAR = 'https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/'
+JAR_DIR = os.path.join(DIST, 'jars')
+
+
+def jar_basename(v):
+    b = str(v).split(';')[0].split('?')[0]
+    try:
+        b = urllib.parse.unquote(b)
+    except Exception:
+        pass
+    return os.path.basename(b)
+
+
+def fix_jar(v):
+    """把相对路径引擎改成线上绝对地址。
+    上游写的是 ./jar/x.jar、./lib/x.jar 这种相对它自己仓根目录的路径，
+    站搬过来以后这些文件不在新位置，播放器 404 就报 jar load err。
+    处理：改写成 dist/jars/ 下的绝对地址；本地没有这个文件的返回 None，
+    由调用方删掉该字段（少一个自定义引擎，也不要挂必然 404 的地址）。
+    同时去掉 md5 校验段，避免同名不同版本导致校验失败。
+    """
+    if not v:
+        return None
+    s = str(v)
+    if s.startswith('http'):
+        return s
+    b = jar_basename(s)
+    if not b or not os.path.exists(os.path.join(JAR_DIR, b)):
+        return None
+    return RAW_JAR + b
 
 
 def is_placeholder(site):
@@ -150,6 +182,12 @@ def build():
                 continue
             s = fix_type(dict(s))
             s['api'] = norm_api(s.get('api'))
+            if 'jar' in s:
+                fj = fix_jar(s.get('jar'))
+                if fj:
+                    s['jar'] = fj
+                else:
+                    s.pop('jar', None)
             rows.append({'owner': owner, 'cfg': cfg, 'spider': spider, 'site': s})
     # 2) 全局去重（name, api）
     uniq = OrderedDict()
@@ -286,7 +324,9 @@ def build():
         nm = tag(('带壳 · ' if r['shell'] else '') + r['nm'], len(r['sites']))
         obj = {'name': nm, 'sites': r['sites']}
         if r.get('spider'):
-            obj['spider'] = r['spider']
+            fsp = fix_jar(r['spider'])
+            if fsp:
+                obj['spider'] = fsp
         fn = 'f%02d.json' % i
         json.dump(obj, open(os.path.join(LIB, fn), 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=1)
