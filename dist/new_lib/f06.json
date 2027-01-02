@@ -1684,7 +1684,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "ext": "./ext/saohuo.json"
+   "ext": "./ext/saohuo.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z71de3e0bb",
@@ -1692,7 +1693,8 @@
    "type": 3,
    "api": "csp_Local",
    "searchable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "z898528cfa",
@@ -1739,7 +1741,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
+   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "za64f86891",
@@ -1749,7 +1752,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
+   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "z25a34f666",
@@ -1758,7 +1762,8 @@
    "api": "csp_Push",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd"
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "z6eeda0380",
@@ -1776,7 +1781,8 @@
    "type": 3,
    "api": "csp_Local",
    "searchable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "zc6aab77da",
@@ -2909,7 +2915,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./ext/trenjie.json"
+   "ext": "./ext/trenjie.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "Xinsj",
@@ -2919,7 +2926,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://www.hdmyy.com/"
+   "ext": "https://www.hdmyy.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/888a64f65aab54892980ded5c6da9a6e.jar"
   },
   {
    "key": "zde2602fbf",
@@ -3052,7 +3060,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "./ext/bilibili.json"
+   "ext": "./ext/bilibili.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "*蛋蛋视频",
@@ -3090,7 +3099,8 @@
     "class": "YoutubeSpider1",
     "ext": "PL动作片#PL科幻片#PD沙雕穿越#中国动漫#PL小说#PL宝宝巴士#新闻直播#PL动物#PL风光#放松#PD短剧#PL战争剧#萌宝短剧#经典音乐#PL海洋#太空#穿越短剧"
    },
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "油管jar",
@@ -3106,7 +3116,8 @@
    "ext": {
     "class": "YoutubeSpider"
    },
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "ze37d7e5de",
@@ -3122,14 +3133,16 @@
    "ext": {
     "class": "Music1"
    },
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "za41680e4d",
    "name": "本地服务管理",
    "type": 3,
    "api": "csp_ProxySpider",
-   "ext": "ServerManager"
+   "ext": "ServerManager",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "本地数据库",
@@ -3145,7 +3158,8 @@
    "ext": {
     "class": "Sjk"
    },
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "PY聚合",
@@ -3158,7 +3172,8 @@
    "ext": {
     "class": "PY",
     "ext": "py"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "JS聚合",
@@ -3171,7 +3186,8 @@
    "ext": {
     "class": "PY",
     "ext": "js"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "听书go",
@@ -3207,7 +3223,8 @@
    "changeable": 1,
    "ext": {
     "class": "DL"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "数据暴露",
@@ -3233,7 +3250,8 @@
    "ext": {
     "class": "FileSpider",
     "ext": "/storage/emulated/0/lz/wj/直播/"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "PTT",
@@ -3247,7 +3265,8 @@
    "changeable": 1,
    "ext": {
     "class": "PTT"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "服务器油管go",
@@ -3394,7 +3413,8 @@
    "changeable": 1,
    "ext": {
     "class": "Bilibili"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pro.jar"
   },
   {
    "key": "哔哩go",
@@ -3457,7 +3477,8 @@
    "type": 3,
    "api": "csp_XMVideo",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/182.jar"
   },
   {
    "key": "步兵Emby",
@@ -3478,49 +3499,56 @@
    "name": "🔞海角网[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/海角网.json"
+   "ext": "./json/海角网.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "多杏",
    "name": "🔞多杏tv[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/多杏tv.json"
+   "ext": "./json/多杏tv.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "降龙十八掌",
    "name": "🔞降龙十八掌[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/降龙十八掌.json"
+   "ext": "./json/降龙十八掌.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "蜜桃",
    "name": "🔞蜜桃[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/蜜桃.json"
+   "ext": "./json/蜜桃.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "91吃瓜",
    "name": "🔞91吃瓜[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/91吃瓜.json"
+   "ext": "./json/91吃瓜.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "51吃瓜",
    "name": "🔞51吃瓜[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/51吃瓜.json"
+   "ext": "./json/51吃瓜.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "montv",
    "name": "🔞MonTV[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/montv.json"
+   "ext": "./json/montv.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "熄灯",
@@ -3531,14 +3559,16 @@
    "filterable": 1,
    "changeable": 1,
    "api": "csp_XBPQ",
-   "ext": "./json/熄灯.json"
+   "ext": "./json/熄灯.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "X采集",
    "name": "🔞X采集[xbpq]🪜",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/X采集.json"
+   "ext": "./json/X采集.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "91情报局",
@@ -3546,35 +3576,40 @@
    "type": 3,
    "api": "csp_XBPQ",
    "searchable": 1,
-   "ext": "./json/91情报.json"
+   "ext": "./json/91情报.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "ze51de856b",
    "name": "🔞花都[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/花都.json"
+   "ext": "./json/花都.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "爱了爱了",
    "name": "🔞爱了爱了[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/爱了爱了.json"
+   "ext": "./json/爱了爱了.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "XSMJAV",
    "name": "🔞XSMJAV[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/XSMJAV.json"
+   "ext": "./json/XSMJAV.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "茶余瓜报",
    "name": "🔞茶余瓜报[xbpq]",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "./json/茶余瓜报.json"
+   "ext": "./json/茶余瓜报.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "z277935b17",

@@ -1,5 +1,5 @@
 {
- "name": "🐞小苹果源（16站）",
+ "name": "🐞小苹果源（15站）",
  "sites": [
   {
    "key": "csp_apple",
@@ -29,7 +29,8 @@
    "api": "csp_LiteApple",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/aa5a0e6d6d6b65b4262036e1aa38d26f.jar"
   },
   {
    "key": "z74b58d3cd",
@@ -56,16 +57,6 @@
   {
    "key": "小苹果",
    "name": "🍏小苹果",
-   "type": 3,
-   "api": "csp_LiteApple",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/aa5a0e6d6d6b65b4262036e1aa38d26f.jar"
-  },
-  {
-   "key": "z65be71913",
-   "name": "🍎苹果",
    "type": 3,
    "api": "csp_LiteApple",
    "searchable": 1,
@@ -151,7 +142,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$https://www.yjys01.com/$$$proxy$$$1"
+   "ext": "./lib/tokenm.json$$$https://www.yjys01.com/$$$proxy$$$1",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "za42ed291a",

@@ -1,5 +1,5 @@
 {
- "name": "自用仓（1625站）",
+ "name": "自用仓（1610站）",
  "sites": [
   {
    "key": "酷我-4",
@@ -15341,33 +15341,23 @@
    "name": "豆瓣｜首页",
    "type": 3,
    "api": "csp_Douban",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "预告",
    "name": "新片｜预告",
    "type": 3,
    "api": "csp_DouBan",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pk07_xq.jar"
   },
   {
    "key": "z2ba3bb8c2",
    "name": "本地｜视频",
    "type": 3,
-   "api": "csp_LocalFile"
-  },
-  {
-   "key": "配置中心",
-   "name": "配置｜中心",
-   "type": 3,
-   "api": "csp_Config",
-   "searchable": 0,
-   "changeable": 0,
-   "indexs": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.597
-   }
+   "api": "csp_LocalFile",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "天天影视",
@@ -15792,12 +15782,6 @@
    "ext": "./js/爱奇艺.js"
   },
   {
-   "key": "三六零",
-   "name": "三六零｜视频",
-   "type": 3,
-   "api": "csp_SP360"
-  },
-  {
    "key": "木偶",
    "name": "木偶｜4K弹幕",
    "type": 3,
@@ -16135,7 +16119,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./XYQHiker/短剧屋.json"
+   "ext": "./XYQHiker/短剧屋.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "满分",
@@ -16145,7 +16130,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://111.173.115.215:9118/icciu_api.php/v1.vod"
+   "ext": "http://111.173.115.215:9118/icciu_api.php/v1.vod",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "起点",
@@ -16155,7 +16141,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://172.83.156.150:1010/api.php/app/"
+   "ext": "http://172.83.156.150:1010/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "好感",
@@ -16165,7 +16152,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://cs.hgyx.vip/api2/api.php/app/"
+   "ext": "https://cs.hgyx.vip/api2/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "ze3f931779",
@@ -16211,19 +16199,15 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.czzymovie.com/"
+   "ext": "https://www.czzymovie.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "云播影视",
    "name": "云播｜影视",
    "type": 3,
-   "api": "csp_Tvyb"
-  },
-  {
-   "key": "奇优影视",
-   "name": "奇优｜影视",
-   "type": 3,
-   "api": "csp_Qiyou"
+   "api": "csp_Tvyb",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "全网影视",
@@ -16275,22 +16259,14 @@
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
-   "key": "低端影视",
-   "name": "低端｜影视",
-   "type": 3,
-   "api": "csp_Ddys",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "来看影视",
    "name": "来看｜影视",
    "type": 3,
    "api": "csp_Lkdy",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "快看影视",
@@ -16316,7 +16292,8 @@
    "api": "csp_Ikanbot",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "耐看影视",
@@ -16358,7 +16335,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./XYQHiker/农民影视.json"
+   "ext": "./XYQHiker/农民影视.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "盒子影视",
@@ -16368,7 +16346,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./XYQHiker/盒子影视.json"
+   "ext": "./XYQHiker/盒子影视.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "剧圈圈",
@@ -16458,7 +16437,8 @@
    "name": "巴士｜动漫",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "./XYQHiker/巴士动漫.json"
+   "ext": "./XYQHiker/巴士动漫.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "好看动漫",
@@ -16564,7 +16544,8 @@
    "gridview": 3,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "哔哩合集",
@@ -16582,7 +16563,8 @@
    "ext": {
     "json": "./json/哔哩合集.json",
     "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "哔哩哔哩演唱会",
@@ -16599,7 +16581,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "哔哩哔哩听书",
@@ -16616,7 +16599,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "哔哩哔哩相声",
@@ -16633,7 +16617,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "哔哩哔哩小品",
@@ -16650,7 +16635,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "哔哩哔哩戏曲",
@@ -16667,21 +16653,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
-  },
-  {
-   "key": "急救教学",
-   "name": "急救｜教学",
-   "type": 3,
-   "api": "csp_FirstAid",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 3.8
    },
-   "gridview": "0-0-4.1"
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "养生堂",
@@ -16703,7 +16676,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://9877.kstore.space/Market/single.json"
+   "ext": "https://9877.kstore.space/Market/single.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z83cbe5c48",
@@ -16712,7 +16686,8 @@
    "api": "csp_Push",
    "searchable": 0,
    "filterable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "♦云独家4k测试♦",
@@ -17502,13 +17477,15 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://v.aikanbot.com"
+   "ext": "http://v.aikanbot.com",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z2d490c819",
    "name": "本地┃视频",
    "type": 3,
-   "api": "csp_LocalFile"
+   "api": "csp_LocalFile",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zcd95447ab",
@@ -17608,7 +17585,8 @@
    "type": 3,
    "api": "csp_SaoHuo",
    "playerType": 2,
-   "ext": "https://shdy5.us"
+   "ext": "https://shdy5.us",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "私人影视",
@@ -17644,7 +17622,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://d.kstore.dev/download/11474/market.json"
+   "ext": "https://d.kstore.dev/download/11474/market.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "检查更新",
@@ -17653,7 +17632,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "changeable": 0,
-   "ext": "https://9877.kstore.space/Market/market.json"
+   "ext": "https://9877.kstore.space/Market/market.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "小虎斑检查更新",
@@ -17662,7 +17642,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "changeable": 0,
-   "ext": "https://8924.kstore.space/huban/mark.json"
+   "ext": "https://8924.kstore.space/huban/mark.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "天神版本信息",
@@ -17672,7 +17653,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://gitee.com/iy-cpu/iy/raw/master/天神小屋.json"
+   "ext": "https://gitee.com/iy-cpu/iy/raw/master/天神小屋.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "颜笙本地更新",
@@ -17681,7 +17663,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "indexs": 0,
-   "ext": "https://alist20260329.tencent.codeon.cn/d/UC/%E6%8E%A5%E5%8F%A3%E6%B5%8B%E8%AF%95/%E5%9C%A8%E7%BA%BF%E6%9B%B4%E6%96%B0.txt?sign=C6HHLPPjLLR2polK35kGxxI1zic32W5DfywbdFN5Jjo=:0"
+   "ext": "https://alist20260329.tencent.codeon.cn/d/UC/%E6%8E%A5%E5%8F%A3%E6%B5%8B%E8%AF%95/%E5%9C%A8%E7%BA%BF%E6%9B%B4%E6%96%B0.txt?sign=C6HHLPPjLLR2polK35kGxxI1zic32W5DfywbdFN5Jjo=:0",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "本地包更新",
@@ -17691,7 +17674,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://d.kstore.dev/download/4684/666.json"
+   "ext": "https://d.kstore.dev/download/4684/666.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "失眠┃Market",
@@ -17701,21 +17685,24 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "http://110.42.36.65:5223/json/Smdy.php?file=Appstore"
+   "ext": "http://110.42.36.65:5223/json/Smdy.php?file=Appstore",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "欧┃Market1",
    "name": "欧┃應用商店",
    "type": 3,
    "api": "csp_Market",
-   "ext": "http://123.yy.xn--dkw.xn--6qq986b3xl/zm/sd.php"
+   "ext": "http://123.yy.xn--dkw.xn--6qq986b3xl/zm/sd.php",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "雷蒙┃Market1",
    "name": "雷蒙┃應用商店",
    "type": 3,
    "api": "csp_Market",
-   "ext": "https://github.moeyy.xyz/https://github.com/n3rddd/N3RD/blob/master/JN/N3RD/T/market.json"
+   "ext": "https://github.moeyy.xyz/https://github.com/n3rddd/N3RD/blob/master/JN/N3RD/T/market.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "本地更新",
@@ -17725,14 +17712,16 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://gitee.com/liu_wuyou/box/raw/master/jk/bdgx.js"
+   "ext": "https://gitee.com/liu_wuyou/box/raw/master/jk/bdgx.js",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "自┃Market2",
    "name": "自┃本地杂货铺",
    "type": 3,
    "api": "csp_Market",
-   "ext": "./lib/market.json"
+   "ext": "./lib/market.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "本地采集包更新",
@@ -17742,7 +17731,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://github.moeyy.xyz/https://raw.githubusercontent.com/wokaotianshi123/wokaotianshi123.github.io/refs/heads/main/pglblb/gengxin.json"
+   "ext": "https://github.moeyy.xyz/https://raw.githubusercontent.com/wokaotianshi123/wokaotianshi123.github.io/refs/heads/main/pglblb/gengxin.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "红豆视频",
@@ -17752,7 +17742,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://hongdouv.cute6.cn/icciu_api.php/v1.vod"
+   "ext": "http://hongdouv.cute6.cn/icciu_api.php/v1.vod",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "星马视",
@@ -17762,7 +17753,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://xingma.apidge.com/icciu_api.php/v1.vod"
+   "ext": "http://xingma.apidge.com/icciu_api.php/v1.vod",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "小城",
@@ -17772,7 +17764,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://v.cute6.cn/api.php/v1.vod"
+   "ext": "http://v.cute6.cn/api.php/v1.vod",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "热剧",
@@ -17782,7 +17775,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.rebovod.com/api.php/app/"
+   "ext": "https://www.rebovod.com/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "天天美剧",
@@ -17792,7 +17786,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.ttmja.com/api.php/app/"
+   "ext": "https://www.ttmja.com/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "龙门",
@@ -17802,7 +17797,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://movie.iqinu.com/api.php/v1.vod/"
+   "ext": "http://movie.iqinu.com/api.php/v1.vod/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "金鹰克隆",
@@ -19712,7 +19708,8 @@
     "导演": "导演:&&/",
     "播放列表": "<a&&/a>",
     "倒序": "1"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "XBPQ┃北觅影视",
@@ -19723,7 +19720,8 @@
     "播放列表": "<a&&/a>",
     "分类url": "https://v.luttt.com/vodshow/{cateId}-{area}--{class}-----{catePg}---{year}/",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#纪录片$33"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "XBPQ┃米兔┃音乐",
@@ -19763,7 +19761,8 @@
     "搜索副标题": "artist",
     "搜索链接": "rid",
     "搜索链接前缀": "https://www.qqmp3.vip/api/kw.php?rid="
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "zc1aa2b0b6",
@@ -24632,7 +24631,8 @@
    "searchable": 0,
    "type": 3,
    "status": 1,
-   "ext": "ziyong┃本地$./live/ziyong.txt#siyong┃本地$./live/siyong.txt#电台┃本地$./live/电台.txt#MV┃本地$./live/MTV.txt#电台┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/main/Radio.m3u#16万•MV$https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt#live$http://woniuxs.free.nf/live.txt#猫TV直播②$http://rihou.cc:567/gggg.nzk#itvlist$https://github.moeyy.xyz/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt#无界$https://www.xn--rgv465a.top/live/live.txt#「体育」订阅$https://smart.pendy.dpdns.org/m3u/judy.m3u"
+   "ext": "ziyong┃本地$./live/ziyong.txt#siyong┃本地$./live/siyong.txt#电台┃本地$./live/电台.txt#MV┃本地$./live/MTV.txt#电台┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/main/Radio.m3u#16万•MV$https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt#live$http://woniuxs.free.nf/live.txt#猫TV直播②$http://rihou.cc:567/gggg.nzk#itvlist$https://github.moeyy.xyz/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt#无界$https://www.xn--rgv465a.top/live/live.txt#「体育」订阅$https://smart.pendy.dpdns.org/m3u/judy.m3u",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/888a64f65aab54892980ded5c6da9a6e.jar"
   },
   {
    "key": "csp_PTT",
@@ -24641,7 +24641,8 @@
    "api": "csp_PTT",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/custom_spider.jar"
   },
   {
    "key": "Tg|豆瓣",
@@ -24656,16 +24657,8 @@
     "channelUsername": "xx123pan,Q66Share,bdwpzhpd,alyp_TV,ucpanpan,ucquark,tianyirigeng,shares_115,oneonefivewpfx,cloud189_group,tianyi_pd2,hao115,guaguale115,yunpanchat,ydypzyfx,tgsearchers,zaihuayun,PanjClub,NewQuark,Mbox115,yunpanpan,kuakeyun,Quark_Movies,qixingzhenren,alyp_4K_Movies,yunpanshare,shareAliyun,alyp_1",
     "commonConfig": "./lib/peizhi.json",
     "filter": "./lib/douban.json"
-   }
-  },
-  {
-   "key": "csp_Gz360",
-   "name": "🍉瓜子",
-   "type": 3,
-   "api": "csp_Gz360",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "csp_Siren",
@@ -24684,7 +24677,8 @@
    "api": "csp_Lkdy",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "csp_SaoHuo",
@@ -24695,7 +24689,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://shdy5.us"
+   "ext": "https://shdy5.us",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "csp_Qiyou",
@@ -24704,7 +24699,8 @@
    "api": "csp_Qiyou",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "csp_Jiaozi",
@@ -24713,7 +24709,8 @@
    "api": "csp_Jiaozi",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "csp_Czsapp",
@@ -24724,7 +24721,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.czzymovie.com/"
+   "ext": "https://www.czzymovie.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_Fantuan",
@@ -24745,7 +24743,8 @@
    "api": "csp_Kuaikan",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_Ikanbot",
@@ -24754,7 +24753,8 @@
    "api": "csp_Ikanbot",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_Jianpian",
@@ -24764,7 +24764,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/jianpian.json"
+   "ext": "./json/jianpian.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "csp_xlys",
@@ -24774,7 +24775,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://v.xlys.ltd.ua"
+   "ext": "https://v.xlys.ltd.ua",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/Yoursmile.jar"
   },
   {
    "key": "csp_Mp4Mov",
@@ -24794,7 +24796,8 @@
    "api": "csp_New6v",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_DyGod",
@@ -24803,7 +24806,8 @@
    "api": "csp_DyGod",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/aa5a0e6d6d6b65b4262036e1aa38d26f.jar"
   },
   {
    "key": "csp_QnMp4",
@@ -24812,7 +24816,8 @@
    "api": "csp_QnMp4",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/aa5a0e6d6d6b65b4262036e1aa38d26f.jar"
   },
   {
    "key": "csp_SeedHub",
@@ -24831,7 +24836,8 @@
    "api": "csp_MeijuTT",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zccf5c2915",
@@ -24841,7 +24847,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.meijumi.net/"
+   "ext": "https://www.meijumi.net/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_BLSGod",
@@ -24850,7 +24857,8 @@
    "api": "csp_BLSGod",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z7791846ed",
@@ -24860,7 +24868,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_Ysj",
@@ -24869,7 +24878,8 @@
    "api": "csp_Ysj",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "csp_Dm84",
@@ -24879,7 +24889,8 @@
    "api": "csp_Dm84",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "csp_AppXY",
@@ -24902,7 +24913,8 @@
    "gridview": 3,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "csp_Kugou",
@@ -24917,7 +24929,8 @@
       "type_id": "kugou"
      }
     ]
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "csp_BookTing",
@@ -24943,7 +24956,8 @@
    "style": {
     "type": "rect",
     "ratio": 3.8
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "zaeb578b05",
@@ -24956,7 +24970,8 @@
     "commonConfig": "./lib/peizhi.json",
     "siteUrl": "https://tv.yydsys.top",
     "filter": "./json/wogg.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/clean_真心真语0204.jar"
   },
   {
    "key": "片库",
@@ -24969,7 +24984,8 @@
    "ext": {
     "siteUrl": "https://www.qwnull.com",
     "commonConfig": "./lib/peizhi.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/myer.jar"
   },
   {
    "key": "z92441ed89",
@@ -24982,7 +24998,8 @@
     "commonConfig": "./lib/peizhi.json",
     "siteUrl": "http://feimaoai.site",
     "filter": "./json/wogg.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/clean_真心真语0204.jar"
   },
   {
    "key": "zfdf739e83",
@@ -24995,7 +25012,8 @@
     "commonConfig": "./lib/peizhi.json",
     "siteUrl": "https://woog.nxog.eu.org",
     "filter": "./json/wogg.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/clean_真心真语0204.jar"
   },
   {
    "key": "星剧社",
@@ -25008,7 +25026,8 @@
    "ext": {
     "siteUrl": "https://1.star2.cn",
     "commonConfig": "./lib/peizhi.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/Yoursmile.jar"
   },
   {
    "key": "盘Ta",
@@ -25021,7 +25040,8 @@
    "ext": {
     "siteUrl": "https://www.91panta.cn/",
     "commonConfig": "./lib/peizhi.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "Youtube",
@@ -25038,7 +25058,8 @@
     "commonConfig": "./lib/peizhi.json",
     "json": "./json/youtube.json",
     "cookie": "https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/json/youtubecookie.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar"
   },
   {
    "key": "TgYunPan|本地",
@@ -25052,7 +25073,8 @@
     "count": 4,
     "channelUsername": "xx123pan,Q66Share,bdwpzhpd,alyp_TV,ucpanpan,ucquark,tianyirigeng,shares_115,oneonefivewpfx,cloud189_group,tianyi_pd2,hao115,guaguale115,yunpanchat,ydypzyfx,tgsearchers,zaihuayun,PanjClub,NewQuark,Mbox115,yunpanpan,kuakeyun,Quark_Movies,qixingzhenren,alyp_4K_Movies,yunpanshare,shareAliyun,alyp_1",
     "commonConfig": "./lib/peizhi.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "zfb34111d3",
@@ -25063,7 +25085,8 @@
    "quickSearch": 0,
    "ext": {
     "commonConfig": "./lib/peizhi.json"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "游戏直播",
@@ -25072,7 +25095,8 @@
    "api": "csp_Living",
    "searchable": 1,
    "changeable": 0,
-   "ext": "https://lemonlive25.pages.dev"
+   "ext": "https://lemonlive25.pages.dev",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/星河音樂.jar"
   },
   {
    "key": "Notice",
@@ -25759,7 +25783,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://38.47.213.61:41271/mogai_api.php/v1.vod"
+   "ext": "http://38.47.213.61:41271/mogai_api.php/v1.vod",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "z4b9b8d33a",
@@ -25769,7 +25794,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.rebovod.com/api.php/app/"
+   "ext": "https://www.rebovod.com/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "zce2d2deb5",
@@ -26165,7 +26191,8 @@
     "线路数组": "#playlist&&</a>[不包含:CKplayer]",
     "分类url": "https://www.weimakj.com/weitype/{cateId}-{catePg}.html",
     "分类": "短剧$27"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "z96f21ff50",
@@ -26205,7 +26232,8 @@
     "搜索副标题": "artist",
     "搜索链接": "rid",
     "搜索链接前缀": "https://www.qqmp3.vip/api/kw.php?rid="
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "JS┃直转点",
@@ -26394,7 +26422,8 @@
    "name": "果果1 • 短剧",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://www.mochadj.com/;;"
+   "ext": "https://www.mochadj.com/;;",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "果果短剧2",
@@ -26403,7 +26432,8 @@
    "api": "csp_XBPQ",
    "ext": {
     "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "爱剧",
@@ -26438,7 +26468,8 @@
     "副标题": "fas fa-user\">&&</span>",
     "分类url": "https://www.duanlaoshi.cc/{cateId}/index_{catePg}.html[https://www.duanlaoshi.cc/{cateId}/index.html]",
     "分类": "都市$dushiduanju#穿越$chuanyueduanju#悬疑$xuanyiduanju#重生$chongshengduanju#霸总$bazongduanju"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "XBPQ┃3",
@@ -26493,29 +26524,6 @@
     "ratio": 0.7
    },
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pk30_pg.jar"
-  },
-  {
-   "key": "zcfbd993e0",
-   "name": "Youtube",
-   "type": 3,
-   "api": "csp_Youtube",
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0,
-   "timeout": 120,
-   "ext": {
-    "token": "./lib/tokenm.json",
-    "json": "./lib/youtube.json",
-    "type": "直播#新闻#剧集#电影#综艺#纪录片#音乐#体育#动物#风光#放松#4K#HDR#movie#music#documentary#bbc documentary#national geographic documentary",
-    "keywords": "排行榜,HOT,TRENDS,热门话题,热门趋势,热门综艺,热门电影,热门电视剧,小姐姐",
-    "codecs": "",
-    "proxy": "proxy",
-    "danmu": true
-   },
-   "style": {
-    "type": "rect",
-    "ratio": 1.77
-   }
   },
   {
    "key": "TGYunPanLocal",
@@ -26665,7 +26673,8 @@
    "changeable": 0,
    "filterable": 0,
    "timeout": 60,
-   "ext": "./lib/tokenm.json$$$./lib/pikpakclass.a.json$$$./lib/pikpakclass.a.json.txt.gz"
+   "ext": "./lib/tokenm.json$$$./lib/pikpakclass.a.json$$$./lib/pikpakclass.a.json.txt.gz",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "zd2d2a2fc5",
@@ -27383,7 +27392,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "KhY021WelCEl+6MsvwnzaLK5sgGhHBhBszPP7EvqSfdVqJTIDGrV0xPZiB/0I8O9mrMKS+cdzxqKP83dFJJyyyb8D0J0ZVtM/ds4xb/4dA=="
+   "ext": "KhY021WelCEl+6MsvwnzaLK5sgGhHBhBszPP7EvqSfdVqJTIDGrV0xPZiB/0I8O9mrMKS+cdzxqKP83dFJJyyyb8D0J0ZVtM/ds4xb/4dA==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/888a64f65aab54892980ded5c6da9a6e.jar"
   },
   {
    "key": "潇┃图图",
@@ -27391,7 +27401,8 @@
    "type": 3,
    "api": "csp_APPTT",
    "playerType": 1,
-   "ext": "cTTFtUDdPa0x3SzNyanpQKnxFNW9WTzFlek40cGgxVTV3MXFORjVaa0NzMEFZanpQKnxodHRwOi8vNDMuMjQ4LjExNy4yNTM6NTU4OC98RERIR2xKNmVVSHoyNmxnZHxxT3FaOU9QNEsxTkxCZjRIaDVKQnc5VUxsSzg5R2V1VA=="
+   "ext": "cTTFtUDdPa0x3SzNyanpQKnxFNW9WTzFlek40cGgxVTV3MXFORjVaa0NzMEFZanpQKnxodHRwOi8vNDMuMjQ4LjExNy4yNTM6NTU4OC98RERIR2xKNmVVSHoyNmxnZHxxT3FaOU9QNEsxTkxCZjRIaDVKQnc5VUxsSzg5R2V1VA==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃哔嘀弹幕",
@@ -27404,7 +27415,8 @@
    "ext": {
     "site": "https://www.xlys01.com",
     "danmu": true
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "潇┃bili",
@@ -27417,14 +27429,16 @@
    "ext": {
     "type": "小灯塔百科#小灯塔地理#小灯塔国学#小灯塔科学#小灯塔人文#儿童口才#儿童拼音#儿童英语#儿童思维#儿童识字#小灯塔百科#彩调#京剧#少儿教育#美女#小姐姐#小学课堂#初中课堂#高中课堂#搭讪#搭配#外语#MTV#美食#演唱会#幼儿乐园#幼儿启蒙#幼小衔接#中华命理#中华文化#中华文化#中华武术#中华医学#歌舞#短剧#猫影视#tvbox#吞噬星空#全民转职#全民觉醒#全球进化#SSS级天赋#汪汪队#动画片#声律启蒙#动漫#日本动漫#动漫合集#动漫合辑#解说合集#综艺#鬼畜#解说#说案#儿童#戏曲#相声#小品#国产动漫#演唱会#电影#电视剧#科幻片#广场舞#纪录片#综艺#音乐#影视#户外#4K#8K",
     "cookie": "i-wanna-go-back=-1; buvid_fp_plain=undefined; DedeUserID=478180530; DedeUserID__ckMd5=5a17664f2928ee52; CURRENT_PID=c4058970-cd48-11ed-aced-73b3be32a7d1; FEED_LIVE_VERSION=V8; LIVE_BUVID=AUTO2416818085516679; hit-new-style-dyn=1; buvid3=8844974D-7607-AB71-D7CB-D6E2348D76F386916infoc; b_nut=1691283886; _uuid=6F312895-AC8B-C29C-BA57-414B10CA1DE8362943infoc; b_ut=5; buvid4=DB73880F-3A34-BBA2-378A-2E4A2AF5DE1A57570-022080609-cABoSJjJ1wOrHk0uSjaqIN6xh09U8%2F1PixLX7T8Ps8WYIbYWdgNygA%3D%3D; enable_web_push=DISABLE; header_theme_version=CLOSE; is-2022-channel=1; CURRENT_QUALITY=80; rpdid=0zbfvRWVXD|14p7j3lyk|2N|3w1RhEJN; fingerprint=4345b53c4198e545925156bacc2a6551; buvid_fp=4345b53c4198e545925156bacc2a6551; CURRENT_FNVAL=4048; PVID=2; SESSDATA=482eb259%2C1726126475%2Cdede1%2A31CjCd2urT2b_iWY19GhWIcBH8RzjNoIPT-mrZK7vUuw4tTPjaUV9sMl3I2h3Q7HXIEQMSVmtYMlpQM2padHlwX2dxZzAzeEpGUzY3V2VSSFh0cTZsYjFwbFFmRVo5ZHVsdFlQNXhnY2t6TWphQjQyZEFkVWNWX1RDd2VsM2lMZ2ZHMklqc2JBaENnIIEC; bili_jct=5274f857b71ea036cb1c018bd25b9e19; b_lsid=B9CE10CA9_18E4A14E74E; bp_video_offset_478180530=909660681607839745; home_feed_column=5; browser_resolution=1872-932; sid=4umjjnj6; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTA4OTkyNzQsImlhdCI6MTcxMDY0MDAxNCwicGx0IjotMX0.q5af7Y2NPG7Oq4JedXOjJxtfxPD9cmV7lTcmE6PyimQ; bili_ticket_expires=1710899214; buvid_fp=94a4e8bd362a778053e35b54ef57f288; SESSDATA=bb88cd4e%2C1728486293%2C46d70%2A41CjCW64w0Sz3"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "潇┃老白",
    "name": "潇┃老白",
    "type": 3,
    "api": "csp_BookTing",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pk07_xq.jar"
   },
   {
    "key": "潇┃厂长弹幕",
@@ -27436,7 +27450,8 @@
    "filterable": 1,
    "ext": {
     "danmu": true
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "潇┃低端",
@@ -27445,14 +27460,16 @@
    "api": "csp_Ddrk",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃豆瓣",
    "name": "潇┃豆瓣｜首页",
    "type": 3,
    "api": "csp_Douban",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "潇┃世纪",
@@ -27460,7 +27477,8 @@
    "type": 3,
    "api": "csp_Drama",
    "playerType": 2,
-   "ext": "saHR0cDovLzExOC4yNS4xOC4yMTc6NjYzMnxURkxZV1ZKNUVHNVlCMVBMWkxWVk1HVkxCR1JJRENTV3xuajZFNUs0eVlZVDVXNFNjSjNKM3JKMnpyemNKa3BUa3wyMQ=="
+   "ext": "saHR0cDovLzExOC4yNS4xOC4yMTc6NjYzMnxURkxZV1ZKNUVHNVlCMVBMWkxWVk1HVkxCR1JJRENTV3xuajZFNUs0eVlZVDVXNFNjSjNKM3JKMnpyemNKa3BUa3wyMQ==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃电影港",
@@ -27468,14 +27486,16 @@
    "type": 3,
    "searchable": 1,
    "quickSearch": 1,
-   "api": "csp_Dygang"
+   "api": "csp_Dygang",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/lh250220.jar"
   },
   {
    "key": "潇┃饭团",
    "name": "潇┃饭团",
    "type": 3,
    "api": "csp_Fantuan",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "潇┃瓜子影视",
@@ -27484,7 +27504,8 @@
    "api": "csp_Gz360",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/瓜子.jar"
   },
   {
    "key": "潇┃蝴蝶",
@@ -27492,7 +27513,8 @@
    "type": 3,
    "api": "csp_Hudie",
    "playerType": 2,
-   "ext": "eaHR0cHM6Ly9kLmRjbW92aWUudG9w"
+   "ext": "eaHR0cHM6Ly9kLmRjbW92aWUudG9w",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃饺子影视",
@@ -27501,7 +27523,8 @@
    "api": "csp_Jiaozi",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "潇┃文才弹幕",
@@ -27513,7 +27536,8 @@
    "filterable": 1,
    "ext": {
     "danmu": true
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "潇┃看客影视",
@@ -27522,14 +27546,16 @@
    "api": "csp_Kanke",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "潇┃Kanqiu",
    "name": "潇┃看球",
    "type": 3,
    "api": "csp_Kanqiu",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "潇┃快看影视",
@@ -27538,14 +27564,16 @@
    "api": "csp_Kuaikan",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "潇┃Kugou",
    "name": "潇┃酷狗",
    "type": 3,
    "api": "csp_Kugou",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "潇┃樱花影视",
@@ -27554,7 +27582,8 @@
    "api": "csp_Lggys",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "潇┃来看影视",
@@ -27563,7 +27592,8 @@
    "api": "csp_Lkdy",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "潇┃蚂蚁",
@@ -27572,14 +27602,16 @@
    "api": "csp_Mayiys",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "潇┃Market1",
    "name": "潇┃應用商店-代理链",
    "type": 3,
    "api": "csp_Market",
-   "ext": "https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/fmapp/app/yysd.json"
+   "ext": "https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/fmapp/app/yysd.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "潇┃星河",
@@ -27587,7 +27619,8 @@
    "type": 3,
    "api": "csp_Muou",
    "playerType": 2,
-   "ext": "caHR0cDovL2EubXVxaXhoLnRvcDo1NjIzfOW5leWQr+aYn+ays3w0LjEuOA=="
+   "ext": "caHR0cDovL2EubXVxaXhoLnRvcDo1NjIzfOW5leWQr+aYn+ays3w0LjEuOA==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃永夜",
@@ -27595,7 +27628,8 @@
    "type": 3,
    "api": "csp_Muou",
    "playerType": 2,
-   "ext": "caHR0cDovL2FwcC55aXlpNTIxLnRvcHxZSVlJ5b2x6KeGfDQuMS44"
+   "ext": "caHR0cDovL2FwcC55aXlpNTIxLnRvcHxZSVlJ5b2x6KeGfDQuMS44",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃23ys",
@@ -27603,7 +27637,8 @@
    "type": 3,
    "api": "csp_Muou",
    "playerType": 1,
-   "ext": "caHR0cHM6Ly8xMjN5c3cuY29tfDIz5b2x6KeGfDQuMS44"
+   "ext": "caHR0cHM6Ly8xMjN5c3cuY29tfDIz5b2x6KeGfDQuMS44",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃永夜",
@@ -27611,15 +27646,8 @@
    "type": 3,
    "api": "csp_Muou",
    "playerType": 2,
-   "ext": "caHR0cDovLzExMC40MC42NC4yMjU6ODk0NXxHOGt6QjF2WHdRcDlaN21GfEc4a3pCMXZYd1FwOVo3bUZ8MTAw"
-  },
-  {
-   "key": "z5d631cbc7",
-   "name": "单┃星河┃App",
-   "type": 3,
-   "api": "csp_Muou",
-   "playerType": 2,
-   "ext": "caHR0cDovL2EubXVxaXhoLnRvcDo1NjIzfOW5leWQr+aYn+ays3w0LjEuOA=="
+   "ext": "caHR0cDovLzExMC40MC42NC4yMjU6ODk0NXxHOGt6QjF2WHdRcDlaN21GfEc4a3pCMXZYd1FwOVo3bUZ8MTAw",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃油条m",
@@ -27627,7 +27655,8 @@
    "type": 3,
    "api": "csp_Muou",
    "playerType": 2,
-   "ext": "caHR0cDovL2FwcC53dWlxLmNufOS8mOS8mOWFlHw0LjEuOA=="
+   "ext": "caHR0cDovL2FwcC53dWlxLmNufOS8mOS8mOWFlHw0LjEuOA==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "潇┃农民",
@@ -27636,7 +27665,8 @@
    "api": "csp_Nongm",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "潇┃搜索弹幕",
@@ -27649,7 +27679,8 @@
    "ext": {
     "token": "http://127.0.0.1:9978/file/TVBox/token.txt",
     "danmu": true
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "盘他",
@@ -27657,7 +27688,8 @@
    "type": 3,
    "api": "csp_PanTa",
    "searchable": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "潇┃巧技",
@@ -27665,7 +27697,8 @@
    "type": 3,
    "api": "csp_qiao2",
    "playerType": 2,
-   "ext": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740038979341/cksp.txt"
+   "ext": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1740038979341/cksp.txt",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/lh250220.jar"
   },
   {
    "key": "南┃片库",
@@ -27675,7 +27708,8 @@
    "searchable": 1,
    "filterable": 0,
    "switchable": 0,
-   "ext": "https://www.qwnull.com"
+   "ext": "https://www.qwnull.com",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/myer.jar"
   },
   {
    "key": "南┃csp_Qiyou",
@@ -27685,7 +27719,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://www.dyxz2.com/"
+   "ext": "http://www.dyxz2.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "南┃csp_Quanwk",
@@ -27695,14 +27730,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://www.dyxz2.com/"
+   "ext": "http://www.dyxz2.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/g_o.jar"
   },
   {
    "key": "米┃huohuo",
    "name": "米┃火火-",
    "type": 3,
    "changeable": 0,
-   "api": "csp_SaoHuo"
+   "api": "csp_SaoHuo",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "巧┃木头",
@@ -27710,7 +27747,8 @@
    "type": 3,
    "api": "csp_Shark",
    "playerType": 1,
-   "ext": "saHR0cDovL21pdG8ubWlub3R2LmNuL3xhYXNzZGR3d3h4bGxzeDF4fGJic3NxZGJic3NsbDI1c3g="
+   "ext": "saHR0cDovL21pdG8ubWlub3R2LmNuL3xhYXNzZGR3d3h4bGxzeDF4fGJic3NxZGJic3NsbDI1c3g=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "巧┃雷电",
@@ -27718,7 +27756,8 @@
    "type": 3,
    "api": "csp_Slys",
    "playerType": 1,
-   "ext": "caHR0cDovLzExNC4xMDAuNDguNTI6MTgwMDg="
+   "ext": "caHR0cDovLzExNC4xMDAuNDguNTI6MTgwMDg=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/lh250220.jar"
   },
   {
    "key": "zb3759b94a",
@@ -27726,15 +27765,8 @@
    "type": 3,
    "api": "csp_Star",
    "searchable": 1,
-   "changeable": 0
-  },
-  {
-   "key": "z9f4d1399a",
-   "name": "单┃天天┃App",
-   "type": 3,
-   "api": "csp_TTian",
-   "playerType": 1,
-   "ext": "baHR0cDovL3R0LnlzZHFqcy5jbg=="
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "米┃jar┃live-2",
@@ -27750,7 +27782,8 @@
    "searchable": 0,
    "type": 3,
    "status": 1,
-   "ext": "ziyong┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/wen9180/ziyong/refs/heads/main/live/ziyong.txt#siyong┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/wen9180/ziyong/refs/heads/main/live/siyong.txt#iptv365$https://live.iptv365.org/live.txt#太阳直播$http://9xi4o.tk/sub/mytv.txt#看电视$http://kantv.255520.xyz/B.txt#小飞$https://cccimg.com/down.php/9f8d3639e8964b9bc4e4d186c4d30e07.txt&000000#看电视呗$http://tv.850930.xyz/kdsb.txt#直播$https://live.kilvn.com/iptv.m3u#YanG$https://tv.iill.top/m3u/Gather#主播$https://tv.iill.top/m3u/Live#Sport$https://tv.iill.top/m3u/Sport#MyTV$https://tv.iill.top/m3u/MyTV#AKTV$http://aktv.top/live.txt#所有$https://gitee.com/bighello/iptv2024/raw/master/all520.m3u#iptv4$https://live.zbds.top/tv/iptv4.txt#iptv6$https://live.fanmingming.cn/tv/m3u/ipv6.m3u#电视优$http://8.138.7.223/live.txt#电台┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/main/Radio.m3u#16万•MV$https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt#150多位歌手的MV$https://freed2.pages.dev/TVBox2/live/cnMv.txt#live$http://woniuxs.free.nf/live.txt#updated$https://gitlab.com/hewittchoi/tvlist/-/raw/main/updated.txt#TXT②$http://home.jundie.top:81/Cat/tv/live.txt#猫TV直播②$http://rihou.cc:567/gggg.nzk#APTV$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/APTV.m3u#itvlist$https://github.moeyy.xyz/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt#无界$https://www.xn--rgv465a.top/live/live.txt"
+   "ext": "ziyong┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/wen9180/ziyong/refs/heads/main/live/ziyong.txt#siyong┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/wen9180/ziyong/refs/heads/main/live/siyong.txt#iptv365$https://live.iptv365.org/live.txt#太阳直播$http://9xi4o.tk/sub/mytv.txt#看电视$http://kantv.255520.xyz/B.txt#小飞$https://cccimg.com/down.php/9f8d3639e8964b9bc4e4d186c4d30e07.txt&000000#看电视呗$http://tv.850930.xyz/kdsb.txt#直播$https://live.kilvn.com/iptv.m3u#YanG$https://tv.iill.top/m3u/Gather#主播$https://tv.iill.top/m3u/Live#Sport$https://tv.iill.top/m3u/Sport#MyTV$https://tv.iill.top/m3u/MyTV#AKTV$http://aktv.top/live.txt#所有$https://gitee.com/bighello/iptv2024/raw/master/all520.m3u#iptv4$https://live.zbds.top/tv/iptv4.txt#iptv6$https://live.fanmingming.cn/tv/m3u/ipv6.m3u#电视优$http://8.138.7.223/live.txt#电台┃在线$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/main/Radio.m3u#16万•MV$https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt#150多位歌手的MV$https://freed2.pages.dev/TVBox2/live/cnMv.txt#live$http://woniuxs.free.nf/live.txt#updated$https://gitlab.com/hewittchoi/tvlist/-/raw/main/updated.txt#TXT②$http://home.jundie.top:81/Cat/tv/live.txt#猫TV直播②$http://rihou.cc:567/gggg.nzk#APTV$https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/APTV.m3u#itvlist$https://github.moeyy.xyz/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt#无界$https://www.xn--rgv465a.top/live/live.txt",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/888a64f65aab54892980ded5c6da9a6e.jar"
   },
   {
    "key": "南┃csp_Tvyb",
@@ -27761,7 +27794,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "http://www.tvyun01.com/"
+   "ext": "http://www.tvyun01.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "潇┃小米尘落",
@@ -27769,7 +27803,8 @@
    "type": 3,
    "api": "csp_Wetv",
    "searchable": 1,
-   "quickSearch": 1
+   "quickSearch": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "单┃雨滴",
@@ -27777,7 +27812,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cDovL2M4dzJvdjd1NXdnMnoxbzhwMjFjLmFsaXl1bmNzLmNsaWNrfGs5bzNwMmM4YjdtM3owbzh8azlvM3AyYzhiN20zejBvOHwxMDA="
+   "ext": "jaHR0cDovL2M4dzJvdjd1NXdnMnoxbzhwMjFjLmFsaXl1bmNzLmNsaWNrfGs5bzNwMmM4YjdtM3owbzh8azlvM3AyYzhiN20zejBvOHwxMDA=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃雨滴1",
@@ -27785,7 +27821,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly95ZHlzZHluYW1pY2RvbWFpbm5hbWUuNjguZ3k6MTA2NzgvYzltMmpzMjk4eDgyaDYvbDltOGJ4MjNqMm8ycDlxL2R5bmFtaWNkb21haW5uYW1lLnR4dHxrOW8zcDJjOGI3bTN6MG84fGs5bzNwMmM4YjdtM3owbzh8MTAw"
+   "ext": "jaHR0cHM6Ly95ZHlzZHluYW1pY2RvbWFpbm5hbWUuNjguZ3k6MTA2NzgvYzltMmpzMjk4eDgyaDYvbDltOGJ4MjNqMm8ycDlxL2R5bmFtaWNkb21haW5uYW1lLnR4dHxrOW8zcDJjOGI3bTN6MG84fGs5bzNwMmM4YjdtM3owbzh8MTAw",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃优质",
@@ -27793,7 +27830,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly9hcGlhcHBkeXl6dHZ5eWRzcXdkeS42OC5neTo1Njg5fGR5eXp0dmFwaWFwcHl5ZHN8ZHl5enR2YXBpYXBweXlkc3wxMDA="
+   "ext": "jaHR0cHM6Ly9hcGlhcHBkeXl6dHZ5eWRzcXdkeS42OC5neTo1Njg5fGR5eXp0dmFwaWFwcHl5ZHN8ZHl5enR2YXBpYXBweXlkc3wxMDA=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃优质1",
@@ -27801,7 +27839,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly9sYnlzYXBpZHR5bWd4LjY4Lmd5OjE2Nzg5L2xieXNhcGlkdHltL2FwcC50eHR8YXBpYXBwbGJ5c2tleTE2OHxhcGlhcHBsYnlza2V5MTY4fDEwNw=="
+   "ext": "jaHR0cHM6Ly9sYnlzYXBpZHR5bWd4LjY4Lmd5OjE2Nzg5L2xieXNhcGlkdHltL2FwcC50eHR8YXBpYXBwbGJ5c2tleTE2OHxhcGlhcHBsYnlza2V5MTY4fDEwNw==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃壹伴",
@@ -27809,15 +27848,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cDovL2dldGFwcC50dnliYXBwLmNvbXxtaWNrMjQ1OG1pY2syNDU4fG1pY2syNDU4bWljazI0NTg="
-  },
-  {
-   "key": "za62e9c529",
-   "name": "单┃木叶┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 1,
-   "ext": "saHR0cDovLzExMy40NS4yNDMuMjMzL211eWUudHh0fFJ1TjlMUnZ3VFJncFFucEt8UnVOOUxSdndUUmdwUW5wS3w1NDc="
+   "ext": "caHR0cDovL2dldGFwcC50dnliYXBwLmNvbXxtaWNrMjQ1OG1pY2syNDU4fG1pY2syNDU4bWljazI0NTg=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃现代",
@@ -27825,7 +27857,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cHM6Ly94ZHlzLnZpcC9nZXRhcHAudHh0fHN6ZGp3ZGFwcHdjbm1kaGJ8c3pkandkYXBwd2NubWRoYnwxMTQ="
+   "ext": "caHR0cHM6Ly94ZHlzLnZpcC9nZXRhcHAudHh0fHN6ZGp3ZGFwcHdjbm1kaGJ8c3pkandkYXBwd2NubWRoYnwxMTQ=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃现代1",
@@ -27833,7 +27866,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cHM6Ly9jbXMud2xiYnEueHl6fHNkZXYxNXJ3c2E5NmZzZGV8c2RldjE1cndzYTk2ZnNkZXwzMDA="
+   "ext": "caHR0cHM6Ly9jbXMud2xiYnEueHl6fHNkZXYxNXJ3c2E5NmZzZGV8c2RldjE1cndzYTk2ZnNkZXwzMDA=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃淘气",
@@ -27841,7 +27875,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly9za2FwLm9zcy1jbi1oYW5nemhvdS5hbGl5dW5jcy5jb20vZ2V0LnR4dHw0OTkwNDg4MjQ4OTA0ODg0fDQ5OTA0ODgyNDg5MDQ4ODR8MTA3"
+   "ext": "jaHR0cHM6Ly9za2FwLm9zcy1jbi1oYW5nemhvdS5hbGl5dW5jcy5jb20vZ2V0LnR4dHw0OTkwNDg4MjQ4OTA0ODg0fDQ5OTA0ODgyNDg5MDQ4ODR8MTA3",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃玉米",
@@ -27849,7 +27884,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly93d3cuempjLmFwcC98YWI0ZTlhNDIxNjc1ZjE0YnxhYjRlOWE0MjE2NzVmMTRifDQ0Mg=="
+   "ext": "jaHR0cHM6Ly93d3cuempjLmFwcC98YWI0ZTlhNDIxNjc1ZjE0YnxhYjRlOWE0MjE2NzVmMTRifDQ0Mg==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃米兔",
@@ -27857,15 +27893,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cHM6Ly93d3cuempjLmFwcHxhYjRlOWE0MjE2NzVmMTRifGFiNGU5YTQyMTY3NWYxNGJ8NDQy"
-  },
-  {
-   "key": "zc73351817",
-   "name": "单┃光速┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 1,
-   "ext": "jaHR0cDovLzU5LjE1My4xNjcuMTM3Ojg4OTl8NGQ4M2I4N2M0YzVlYTExMXw0ZDgzYjg3YzRjNWVhMTExfDQ2Mg=="
+   "ext": "jaHR0cHM6Ly93d3cuempjLmFwcHxhYjRlOWE0MjE2NzVmMTRifGFiNGU5YTQyMTY3NWYxNGJ8NDQy",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃优秀",
@@ -27873,23 +27902,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "jaHR0cDovL2FpLnhpYW95dW4uaW5rfEtMckZxU2ptYzRPSWo3NkJ8S0xyRnFTam1jNE9Jajc2QnwzMDA="
-  },
-  {
-   "key": "z4d70be6e6",
-   "name": "单┃咕咕┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 1,
-   "ext": "jaHR0cHM6Ly93d3cuZ3VndTMuY29tfG5LZlo4S1g2SlROV1J6VER8bktmWjhLWDZKVE5XUnpURHw0MDE="
-  },
-  {
-   "key": "zab73abd05",
-   "name": "单┃星河┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 1,
-   "ext": "caHR0cDovL3Rlbmd4dW55dW5hbGl5dW4ub3NzLWNuLXNoYW5naGFpLmFsaXl1bmNzLmNvbS90ZW5neHVueXVuLnR4dHxmNWUydHg1M3lrcDZzMmM5fGY1ZTJ0eDUzeWtwNnMyYzl8MzYx"
+   "ext": "jaHR0cDovL2FpLnhpYW95dW4uaW5rfEtMckZxU2ptYzRPSWo3NkJ8S0xyRnFTam1jNE9Jajc2QnwzMDA=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃油条",
@@ -27897,7 +27911,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cDovLzU5LjE1My4xNjcuMTM3Ojg4OTl8NGQ4M2I4N2M0YzVlYTExMXw0ZDgzYjg3YzRjNWVhMTExfDQ2Mg=="
+   "ext": "caHR0cDovLzU5LjE1My4xNjcuMTM3Ojg4OTl8NGQ4M2I4N2M0YzVlYTExMXw0ZDgzYjg3YzRjNWVhMTExfDQ2Mg==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃主角",
@@ -27905,15 +27920,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cHM6Ly9kdHltLnpqeXkuY2MvZ2ctZ2V0YXBwL2dldC1nZy50eHR8UE1LYVprQXY0UXA1M0VXbnxQTUthWmtBdjRRcDUzRVdufDQyNQ=="
-  },
-  {
-   "key": "z6b7baf3cb",
-   "name": "单┃时常┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 1,
-   "ext": "jaHR0cDovLzExMS4xODAuMTk4LjQwOjExMTB8YXNnY3hoamt0czEyNDU3M3xhc2djeGhqa3RzMTI0NTczfDEwMQ=="
+   "ext": "caHR0cHM6Ly9kdHltLnpqeXkuY2MvZ2ctZ2V0YXBwL2dldC1nZy50eHR8UE1LYVprQXY0UXA1M0VXbnxQTUthWmtBdjRRcDUzRVdufDQyNQ==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "单┃客星",
@@ -27921,7 +27929,8 @@
    "type": 3,
    "api": "csp_Xdai",
    "playerType": 1,
-   "ext": "caHR0cDovLzIxMS45OS45OC40Nzo5OTk5L2FwaS50eHR8ZTQ2MWM3YzBlZjBiNmNkMXxlNDYxYzdjMGVmMGI2Y2QxfDEwNg=="
+   "ext": "caHR0cDovLzIxMS45OS45OC40Nzo5OTk5L2FwaS50eHR8ZTQ2MWM3YzBlZjBiNmNkMXxlNDYxYzdjMGVmMGI2Y2QxfDEwNg==",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/QJ.jar"
   },
   {
    "key": "米┃csp_Xlys",
@@ -27940,7 +27949,8 @@
    "quickSearch": 1,
    "searchable": 1,
    "playerType": 2,
-   "ext": "caHR0cHM6Ly93d3cuenh6anlzLmNvbS8="
+   "ext": "caHR0cHM6Ly93d3cuenh6anlzLmNvbS8=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/星河音樂.jar"
   },
   {
    "key": "z6a283cae5",
@@ -27950,7 +27960,8 @@
    "playerType": 1,
    "searchable": 1,
    "changeable": 1,
-   "ext": {}
+   "ext": {},
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "zbf286f1c6",
@@ -27958,7 +27969,8 @@
    "type": 3,
    "api": "csp_FreeOk",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "zc7dca8f69",
@@ -27966,7 +27978,8 @@
    "type": 3,
    "api": "csp_DaGongRen",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/182.jar"
   },
   {
    "key": "csp_Ww0ys",
@@ -28064,7 +28077,8 @@
    "type": 3,
    "api": "csp_Xlys",
    "searchable": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "z1f7736efa",
@@ -28084,7 +28098,8 @@
    "type": 3,
    "api": "csp_TvDy",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/182.jar"
   },
   {
    "key": "zeceea469d",
@@ -28094,7 +28109,8 @@
    "playerType": 2,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "z5b8b5872d",
@@ -28104,7 +28120,8 @@
    "searchable": 1,
    "playerType": 2,
    "filterable": 0,
-   "ext": "{\"box\": \"TVBox\", \"danmu\": false}"
+   "ext": "{\"box\": \"TVBox\", \"danmu\": false}",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "csp_Tvyb",
@@ -28129,7 +28146,8 @@
    "playerType": 2,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "一个G",
@@ -28175,7 +28193,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.333
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z2d2ec9d15",
@@ -28197,7 +28216,8 @@
    "playerType": 2,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/fengdou2.jar"
   },
   {
    "key": "忙无果-道长",
@@ -28215,7 +28235,8 @@
    "name": "应用|更新",
    "type": 3,
    "api": "csp_Market",
-   "ext": "aHR0cHM6Ly84OTI0LmtzdG9yZS5zcGFjZS9odWJhbi9tYXJrLmpzb24="
+   "ext": "aHR0cHM6Ly84OTI0LmtzdG9yZS5zcGFjZS9odWJhbi9tYXJrLmpzb24=",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "设置",
@@ -28295,12 +28316,6 @@
    "type": 3,
    "api": "csp_HB360",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar"
-  },
-  {
-   "key": "jianpian",
-   "name": "荐片|弹幕",
-   "type": 3,
-   "api": "csp_Jianpian"
   },
   {
    "key": "风神",
@@ -28450,7 +28465,8 @@
    "key": "体育",
    "name": "体育|实时",
    "type": 3,
-   "api": "csp_Kanqiu"
+   "api": "csp_Kanqiu",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "搜素1",
@@ -28532,7 +28548,8 @@
    "name": "豆瓣 • 首页",
    "type": 3,
    "api": "csp_Douban",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "z61b845e7c",
@@ -28545,20 +28562,23 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "z7633bc8b1",
    "name": "本地 • 视频",
    "type": 3,
-   "api": "csp_LocalFile"
+   "api": "csp_LocalFile",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z87c04d5d0",
    "name": "新片 • 预告",
    "type": 3,
    "api": "csp_YGP",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/dokilwss.jar"
   },
   {
    "key": "z887ec6f27",
@@ -28748,7 +28768,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://qpcj.69mini.com/api.php/app/"
+   "ext": "https://qpcj.69mini.com/api.php/app/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "z70bd33c5d",
@@ -28863,7 +28884,8 @@
    "key": "z85f386480",
    "name": "三六零 • 视频",
    "type": 3,
-   "api": "csp_SP360"
+   "api": "csp_SP360",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "快映",
@@ -29093,7 +29115,8 @@
     "编码": "UTF-8",
     "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
     "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "山楂影视",
@@ -29117,14 +29140,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://cz01.vip"
+   "ext": "https://cz01.vip",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z0c02ebd1f",
    "name": "金牌 • 影视",
    "type": 3,
    "api": "csp_Jpys",
-   "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+   "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XMKY.jar"
   },
   {
    "key": "zaa34c0a9c",
@@ -29141,7 +29166,8 @@
    "api": "csp_Ikanbot",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "枫叶影视",
@@ -29158,7 +29184,8 @@
     "播放数组": "anthology-list-play size\">&&</ul>",
     "分类url": "https://www.cd-zj.com/cupfox-list/{cateId}-{area}--{class}-----{catePg}---{year}.html",
     "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "小镇影视",
@@ -29170,14 +29197,16 @@
     "线路标题": ">&&<",
     "分类url": "http://dyxz.tv/list/{cateId}_{catePg}.html",
     "分类": "电影$1#电视剧$2#动漫$3#综艺$4"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1118.jar"
   },
   {
    "key": "z10125bd44",
    "name": "剧圈 • 影视",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "./XYQHiker/剧圈影视.json"
+   "ext": "./XYQHiker/剧圈影视.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z68445d887",
@@ -29244,7 +29273,8 @@
    "name": "巴士 • 动漫",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "./XYQHiker/巴士动漫.json"
+   "ext": "./XYQHiker/巴士动漫.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zab1ef49e8",
@@ -29329,7 +29359,8 @@
    "gridview": 3,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "球通体育",
@@ -29445,7 +29476,8 @@
    "ext": {
     "json": "./json/哔哩合集.json",
     "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z2e03c5c35",
@@ -29462,7 +29494,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zdf80afc13",
@@ -29479,7 +29512,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z26a6db729",
@@ -29496,7 +29530,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z32e90fa07",
@@ -29513,7 +29548,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zaf852837e",
@@ -29530,7 +29566,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "zb9b366b83",
@@ -29547,7 +29584,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "ze95717c65",
@@ -29561,7 +29599,8 @@
     "type": "rect",
     "ratio": 3.8
    },
-   "gridview": "0-0-4.1"
+   "gridview": "0-0-4.1",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "z17ef35957",
@@ -29585,7 +29624,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://oss-v1.wangmeipo.cn/236/single.json"
+   "ext": "https://oss-v1.wangmeipo.cn/236/single.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z527402bac",
@@ -29594,14 +29634,16 @@
    "api": "csp_Push",
    "searchable": 0,
    "filterable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "zb28f5008d",
    "name": "新片｜预告",
    "type": 3,
    "api": "csp_YGP",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/dokilwss.jar"
   },
   {
    "key": "z5531cfac0",
@@ -29619,7 +29661,8 @@
    "ext": {
     "json": "./json/哔哩视频.json",
     "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/tvkj.jar"
   },
   {
    "key": "z627871b0a",
@@ -29630,7 +29673,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://www.czzymovie.com/"
+   "ext": "https://www.czzymovie.com/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/星河音樂.jar"
   },
   {
    "key": "Nmys",
@@ -29639,7 +29683,8 @@
    "api": "csp_Nmys",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/888a64f65aab54892980ded5c6da9a6e.jar"
   },
   {
    "key": "MovieApp",
@@ -29648,7 +29693,8 @@
    "api": "csp_MovieApp",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/YHxs.jar"
   },
   {
    "key": "Kugou",
@@ -29657,7 +29703,8 @@
    "api": "csp_Kugou",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
   },
   {
    "key": "KsLive",
@@ -29666,7 +29713,8 @@
    "api": "csp_KsLive",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "Fantuan",
@@ -29675,7 +29723,8 @@
    "api": "csp_Fantuan",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/LYun.jar"
   },
   {
    "key": "Bilimd",
@@ -29684,7 +29733,8 @@
    "api": "csp_Bilimd",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/4adf1d5aa5fe3706001804de9c74600a.jar"
   },
   {
    "key": "zcfd23389e",
@@ -29712,7 +29762,8 @@
    "quickSearch": 1,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/移动极速.jar"
   },
   {
    "key": "爱瓜TV",
@@ -29733,7 +29784,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "changeable": 0,
-   "ext": "https://9877.kstore.space/Market/market.json"
+   "ext": "https://9877.kstore.space/Market/market.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "潇洒版本更新",
@@ -29743,7 +29795,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://9877.kstore.space/Market/single.json"
+   "ext": "https://9877.kstore.space/Market/single.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "zaba7ed8df",
@@ -29752,7 +29805,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "changeable": 0,
-   "ext": "https://8924.kstore.space/huban/mark.json"
+   "ext": "https://8924.kstore.space/huban/mark.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z90b8e1e8f",
@@ -29762,7 +29816,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://gitee.com/iy-cpu/iy/raw/master/天神小屋.json"
+   "ext": "https://gitee.com/iy-cpu/iy/raw/master/天神小屋.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z7b3ba7803",
@@ -29771,7 +29826,8 @@
    "api": "csp_Market",
    "searchable": 0,
    "indexs": 0,
-   "ext": "https://alist20260329.tencent.codeon.cn/d/UC/%E6%8E%A5%E5%8F%A3%E6%B5%8B%E8%AF%95/%E5%9C%A8%E7%BA%BF%E6%9B%B4%E6%96%B0.txt?sign=C6HHLPPjLLR2polK35kGxxI1zic32W5DfywbdFN5Jjo=:0"
+   "ext": "https://alist20260329.tencent.codeon.cn/d/UC/%E6%8E%A5%E5%8F%A3%E6%B5%8B%E8%AF%95/%E5%9C%A8%E7%BA%BF%E6%9B%B4%E6%96%B0.txt?sign=C6HHLPPjLLR2polK35kGxxI1zic32W5DfywbdFN5Jjo=:0",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "幸福年年本地包更新",
@@ -29781,7 +29837,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://d.kstore.dev/download/4684/666.json"
+   "ext": "https://d.kstore.dev/download/4684/666.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "无忧本地更新",
@@ -29791,7 +29848,8 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://gitee.com/liu_wuyou/box/blob/master/jk/zygx.js"
+   "ext": "https://gitee.com/liu_wuyou/box/blob/master/jk/zygx.js",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z02157ed6b",
@@ -29801,7 +29859,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://github.catvod.com/https://raw.githubusercontent.com/wokaotianshi123/wokaotianshi123.github.io/refs/heads/main/pglblb/gengxin.json"
+   "ext": "https://github.catvod.com/https://raw.githubusercontent.com/wokaotianshi123/wokaotianshi123.github.io/refs/heads/main/pglblb/gengxin.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "zd309bf17d",
@@ -29811,7 +29870,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://git.acwing.com/wuyou/tvbox/-/raw/main/bdgx.js?inline=false"
+   "ext": "https://git.acwing.com/wuyou/tvbox/-/raw/main/bdgx.js?inline=false",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "z2f306a433",
@@ -29821,7 +29881,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://9877.kstore.space/Market/multi.json"
+   "ext": "https://9877.kstore.space/Market/multi.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "奇奇本地",
@@ -29831,7 +29892,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "http://bd.qiqiv.cn/666.json"
+   "ext": "http://bd.qiqiv.cn/666.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "欧歌本地",
@@ -29841,7 +29903,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "http://123.yy.欧.我爱你/zm/sd.php"
+   "ext": "http://123.yy.欧.我爱你/zm/sd.php",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "虎斑本地",
@@ -29851,7 +29914,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://8924.kstore.space/huban/mark.json"
+   "ext": "https://8924.kstore.space/huban/mark.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "神州本地",
@@ -29861,7 +29925,8 @@
    "searchable": 0,
    "changeable": 0,
    "indexs": 0,
-   "ext": "https://gitee.com/yiwu369/6758/raw/master/6758.txt"
+   "ext": "https://gitee.com/yiwu369/6758/raw/master/6758.txt",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/market.jar"
   },
   {
    "key": "行动",
@@ -30005,7 +30070,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./XYQHiker/电影牛.json"
+   "ext": "./XYQHiker/电影牛.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z55ace9d0e",
@@ -30096,7 +30162,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z9800169d7",
@@ -30113,7 +30180,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   },
   {
    "key": "z3fcdacec7",
@@ -30130,7 +30198,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.597
-   }
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1012.jar"
   }
  ],
  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/XBQH.jar"

@@ -530,6 +530,26 @@ def build():
                 break
         else:
             order.append({'nm': '历史保留·上游已下架', 'sites': _ex, 'shell': 0})
+    # 6b3) 统一配包：历史库兜底、上游 carry 进来的站绕过了分仓逻辑，
+    # 这里对全库 csp_ 站再按"自己实际引用的包"校验一遍，类不在就换包
+    _jm2, _ = jar_map()
+    _fixn = 0
+    for _r in order:
+        _sp = os.path.basename(str(_r.get('spider') or ''))
+        for _s in _r['sites']:
+            _a = str(_s.get('api') or '')
+            if not _a.startswith('csp_'):
+                continue
+            _c = _a[4:]
+            _cur2 = os.path.basename(unquote(str(_s.get('jar') or '')))
+            if _c in _jm2.get(_cur2, ()) or _c in _jm2.get(_sp, ()):
+                continue
+            _h = pick_jar(_c, _s.get('jar'), _r.get('spider'))
+            if _h:
+                _s['jar'] = _h
+                _fixn += 1
+    print('[统一配包修正 %d 站]' % _fixn, flush=True)
+
     # 6c) 落盘前兜底去重：历史补入的站可能和主库里的站是同一个（名字只差空格/竖线），
     # 同一个站出现两次会让播放器里看到两个一模一样的条目，只保留先出现的那份
     _seen = set()
