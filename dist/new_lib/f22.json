@@ -1,5 +1,5 @@
 {
- "name": "sky4726仓（23站）",
+ "name": "sky4726仓（21站）",
  "sites": [
   {
    "key": "红果短剧py",
@@ -133,8 +133,8 @@
   {
    "key": "XJCJ",
    "name": "香蕉采集",
-   "type": 1,
-   "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -160,7 +160,15 @@
     "伦理三级",
     "韩国直播"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://xiangjiaozyw.com",
+     "https://www.xiangjiaozyw.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "香蕉采集"
+   }
   },
   {
    "key": "AVXXX",
@@ -289,12 +297,20 @@
   {
    "key": "8002",
    "name": "悦妠资源",
-   "type": 1,
-   "api": "https://vnzyz.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://vnzyz.com",
+     "https://www.vnzyz.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "悦妠资源"
+   }
   },
   {
    "key": "8022",
@@ -304,28 +320,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
-  },
-  {
-   "key": "乐播",
-   "name": "乐播|采集",
-   "type": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.6
-   },
-   "api": "https://lbapi9.com/api.php/provide/vod",
-   "parse": 0
-  },
-  {
-   "key": "森林",
-   "name": "森林|采集",
-   "type": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.6
-   },
-   "api": "https://slapibf.com/api.php/provide/vod",
    "parse": 0
   },
   {

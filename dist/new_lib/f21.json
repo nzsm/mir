@@ -1,24 +1,14 @@
 {
- "name": "🔞专场（18站）",
+ "name": "🔞专场（17站）",
  "sites": [
-  {
-   "key": "8008",
-   "name": "CK资源",
-   "type": 1,
-   "api": "https://ckzy.me/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "parse": 0
-  },
   {
    "key": "360短剧",
    "name": "360短剧",
-   "type": 1,
+   "type": 3,
    "searchable": 0,
    "quickSearch": 1,
    "filterable": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "categories": [
     "爽文短剧",
     "现代都市",
@@ -29,13 +19,21 @@
     "女频恋爱",
     "成长逆袭"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://360zy.com",
+     "https://www.360zy.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "360短剧"
+   }
   },
   {
    "key": "z682e851a1",
    "name": "360采集┃有广",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -56,34 +54,58 @@
     "纪录片",
     "动漫电影"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://360zy.com",
+     "https://www.360zy.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "360采集┃有广"
+   }
   },
   {
    "key": "❤玉兔",
    "name": "❤玉兔",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apiyutu.com",
+     "https://www.apiyutu.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "❤玉兔"
+   }
   },
   {
    "key": "😍建安采集",
    "name": "😍建安采集",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "playerType": 2,
    "changeable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jkunzyapi.com",
+     "https://www.jkunzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "😍建安采集"
+   }
   },
   {
    "key": "z1ae15ad43",
    "name": "🔞155专场",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "playUrl": "",
    "filterable": 1,
@@ -113,13 +135,21 @@
     "SM调教",
     "AV解说"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://155api.com",
+     "https://www.155api.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞155专场"
+   }
   },
   {
    "key": "z30472bf71",
    "name": "🔞玉兔资源",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "recordable": 0,
@@ -127,26 +157,42 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apiyutu.com",
+     "https://www.apiyutu.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞玉兔资源"
+   }
   },
   {
    "key": "zaf90a7ccb",
    "name": "🔞JKUN",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "style": {
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jkunzyapi.com",
+     "https://www.jkunzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔞JKUN"
+   }
   },
   {
    "key": "z9ff86a478",
    "name": "🔞老色逼",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "recordable": 0,
@@ -154,23 +200,39 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apilsbzy1.com",
+     "https://www.apilsbzy1.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞老色逼"
+   }
   },
   {
    "key": "z0e44e08d8",
    "name": "🔞CK资源",
-   "type": 1,
-   "api": "https://ckzy.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "changeable": 0,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://ckzy.me",
+     "https://www.ckzy.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞CK资源"
+   }
   },
   {
    "key": "z368ba2f0a",
    "name": "🔞滴滴",
-   "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "recordable": 0,
@@ -178,45 +240,77 @@
     "type": "rect",
     "ratio": 1.33
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.ddapi.cc",
+     "https://www.api.ddapi.cc"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞滴滴"
+   }
   },
   {
    "key": "z64f847601",
    "name": "🔞老色逼资源(采集)",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apilsbzy1.com",
+     "https://www.apilsbzy1.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞老色逼资源(采集)"
+   }
   },
   {
    "key": "z4d388c75b",
    "name": "360🌈",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://360zy.com",
+     "https://www.360zy.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "360🌈"
+   }
   },
   {
    "key": "zd9c23355b",
    "name": "🈲 成人频道[豪华]🌈",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://hhzyapi.com",
+     "https://www.hhzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/from/hhm3u8",
+    "name": "🈲 成人频道[豪华]🌈"
+   }
   },
   {
    "key": "yayazy",
    "name": "🔞鸭鸭资源🌈",
-   "type": 1,
-   "api": "https://cj.yayazy.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -224,42 +318,74 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://cj.yayazy.net",
+     "https://www.cj.yayazy.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞鸭鸭资源🌈"
+   }
   },
   {
    "key": "JKUN🌈",
    "name": "🔞JKUN🌈",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "style": {
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jkunzyapi.com",
+     "https://www.jkunzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔞JKUN🌈"
+   }
   },
   {
    "key": "155资源🔞",
    "name": "🔞155资源🌈",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "style": {
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://155api.com",
+     "https://www.155api.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞155资源🌈"
+   }
   },
   {
    "key": "jkun资源",
    "name": "🔞jkun资源🌈",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jkunzyapi.com",
+     "https://www.jkunzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔞jkun资源🌈"
+   }
   }
  ],
  "spider": "https://tencentcdna.production.link3.cc/user_create_images/link3_1759462406321/picsingle/1759828181215"

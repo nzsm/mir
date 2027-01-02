@@ -553,26 +553,28 @@ def build():
     # 6b4) 采集站转 poly 动态源：同一批站直连被 CF 拦时，改成 type3 + 通用脚本，
     # 好处是失败静默返回空、不抛异常，且 ext.candidates 可以随时加备用域名
     POLY = 'https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py'
-    _POLY_KEYS = ('艾旦', '艾蛋', '爱蛋')
     _n_poly = 0
     for _r in order:
         for _s in _r['sites']:
-            _nm = str(_s.get('name') or '')
-            _ap = str(_s.get('api') or '')
-            if str(_s.get('type')) != '1' or not any(k in _nm for k in _POLY_KEYS):
+            if str(_s.get('type')) != '1':
                 continue
-            if 'lovedan' not in _ap:
+            _ap = str(_s.get('api') or '').split('?')[0]
+            _i = _ap.find('/api.php/provide/vod')
+            if _i <= 0:
                 continue
-            _host = _ap.split('/api.php')[0].rstrip('/')
-            _bare = _host.replace('https://www.', 'https://').replace('http://www.', 'http://')
+            _host = _ap[:_i].rstrip('/')
+            _path = _ap[_i:]
+            if not _path.startswith('/'):
+                _path = '/' + _path
+            _bare = _host.replace('://www.', '://')
             _cands = []
             for _c in (_bare, _bare.replace('://', '://www.')):
                 if _c not in _cands:
                     _cands.append(_c)
             _s['type'] = 3
             _s['api'] = POLY
-            _s['ext'] = {'candidates': _cands,
-                         'api': '/api.php/provide/vod/', 'name': '艾旦'}
+            _s['ext'] = {'candidates': _cands, 'api': _path,
+                         'name': str(_s.get('name') or '')}
             _n_poly += 1
     print('[转 poly 动态源 %d 站]' % _n_poly, flush=True)
 
@@ -598,8 +600,16 @@ def build():
     for r in order:
         out = []
         for s in r['sites']:
+            # 转 poly 后 api 都指向同一个脚本，必须把候选域名算进去，
+            # 否则同名但不同源站的采集站会被误判成同一个而合并掉
+            _ext = s.get('ext')
+            _ek = ''
+            if isinstance(_ext, dict) and _ext.get('candidates'):
+                _ek = '|'.join(str(x) for x in _ext['candidates'])
+            elif _ext:
+                _ek = str(_ext)[:120]
             kk = (norm_name(s.get('name')), norm_api(s.get('api')),
-                  str(s.get('jar') or ''))
+                  str(s.get('jar') or ''), _ek)
             if kk in _seen:
                 continue
             _seen.add(kk)

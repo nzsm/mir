@@ -1,5 +1,5 @@
 {
- "name": "脚本仓·hipy-drpy2(7)（885站）",
+ "name": "脚本仓·hipy-drpy2(7)（889站）",
  "sites": [
   {
    "key": "z108ca567b",
@@ -972,15 +972,23 @@
   {
    "key": "AIvin🌈",
    "name": "🔞AIvin[无水印]🌈",
-   "type": 1,
-   "api": "http://lbapiby.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "style": {
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://lbapiby.com",
+     "http://www.lbapiby.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞AIvin[无水印]🌈"
+   }
   },
   {
    "key": "z6ca3895d4",
@@ -1604,8 +1612,8 @@
   {
    "key": "黑木耳资源🌈",
    "name": "黑木耳资源🌈💯",
-   "type": 1,
-   "api": "https://json.heimuer.xyz/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1613,43 +1621,75 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://json.heimuer.xyz",
+     "https://www.json.heimuer.xyz"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "黑木耳资源🌈💯"
+   }
   },
   {
    "key": "最大资源",
    "name": "最大🌈",
-   "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.zuidapi.com",
+     "https://www.api.zuidapi.com"
+    ],
+    "api": "/api.php/provide/vod/from/zuidam3u8/",
+    "name": "最大🌈"
+   }
   },
   {
    "key": "z618836b54",
    "name": "暴风🌈",
-   "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://bfzyapi.com",
+     "https://www.bfzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "暴风🌈"
+   }
   },
   {
    "key": "z637ab3f9b",
    "name": "旺旺[短剧]🌈",
-   "type": 1,
-   "api": "https://wwzy.tv/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://wwzy.tv",
+     "https://www.wwzy.tv"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "旺旺[短剧]🌈"
+   }
   },
   {
    "key": "花旗资源",
    "name": "花旗资源🌈",
-   "type": 1,
-   "api": "https://www.seacms.org/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1657,17 +1697,33 @@
     "type": "rect",
     "ratio": 0.7
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://seacms.org",
+     "https://www.seacms.org"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "花旗资源🌈"
+   }
   },
   {
    "key": "免费短视频资源",
    "name": "免费短视频🌈",
-   "type": 1,
-   "api": "https://api.zeqaht.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.zeqaht.com",
+     "https://www.api.zeqaht.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "免费短视频🌈"
+   }
   },
   {
    "key": "z9c1bac75c",
@@ -1682,57 +1738,89 @@
   {
    "key": "z304359ee5",
    "name": "🈲 成人频道[非凡]🌈",
-   "type": 1,
-   "api": "http://ffzy3.tv/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "短剧",
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://ffzy3.tv",
+     "http://www.ffzy3.tv"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🈲 成人频道[非凡]🌈"
+   }
   },
   {
    "key": "za6fd25824",
    "name": "🈲 成人频道[无尽]🌈",
-   "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.wujinapi.me",
+     "https://www.api.wujinapi.me"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🈲 成人频道[无尽]🌈"
+   }
   },
   {
    "key": "z533a45396",
    "name": "🈲 成人频道[ikun]🌈",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://ikunzyapi.com",
+     "https://www.ikunzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🈲 成人频道[ikun]🌈"
+   }
   },
   {
    "key": "z1f874d40f",
    "name": "🈲 成人频道[速播]🌈",
-   "type": 1,
-   "api": "https://subocaiji.com/api.php/provide/vod/from/subyun/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://subocaiji.com",
+     "https://www.subocaiji.com"
+    ],
+    "api": "/api.php/provide/vod/from/subyun/at/json",
+    "name": "🈲 成人频道[速播]🌈"
+   }
   },
   {
    "key": "sd",
    "name": "🈲 成人频道[闪电]🌈",
-   "type": 1,
-   "api": "https://sdzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -1740,25 +1828,41 @@
     "港台三级",
     "韩国伦理"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://sdzyapi.com",
+     "https://www.sdzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🈲 成人频道[闪电]🌈"
+   }
   },
   {
    "key": "卧龙",
    "name": "🈲 成人频道[卧龙]🌈",
-   "type": 1,
-   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
     "伦理片"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://collect.wolongzyw.com",
+     "https://www.collect.wolongzyw.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🈲 成人频道[卧龙]🌈"
+   }
   },
   {
    "key": "xxavs",
    "name": "🔞xxavs湿乐园🌈",
-   "type": 1,
-   "api": "https://xxavs.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
@@ -1766,13 +1870,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://xxavs.com",
+     "https://www.xxavs.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞xxavs湿乐园🌈"
+   }
   },
   {
    "key": "z4b7d6c48b",
    "name": "🔞奶香香🌈",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/from/naixx/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
@@ -1780,7 +1892,15 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://naixxzy.com",
+     "https://www.naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/from/naixx/",
+    "name": "🔞奶香香🌈"
+   }
   },
   {
    "key": "z82bf7f0d6",
@@ -1798,21 +1918,29 @@
   {
    "key": "z39b8b4078",
    "name": "🔞Sexnguon✈️🌈",
-   "type": 1,
-   "api": "http://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "recordable": 0,
    "style": {
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://api.sexnguon.com",
+     "http://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞Sexnguon✈️🌈"
+   }
   },
   {
    "key": "z27d67ddfd",
    "name": "🔞搜AV资源🌈",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1820,13 +1948,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.souavzy.vip",
+     "https://www.api.souavzy.vip"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞搜AV资源🌈"
+   }
   },
   {
    "key": "uezy",
    "name": "🔞优异资源🌈",
-   "type": 1,
-   "api": "https://a.uezy.pw/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1834,13 +1970,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://a.uezy.pw",
+     "https://www.a.uezy.pw"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞优异资源🌈"
+   }
   },
   {
    "key": "seajav",
    "name": "🔞SeaJAV",
-   "type": 1,
-   "api": "https://seajav.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1848,13 +1992,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://seajav.com",
+     "https://www.seajav.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞SeaJAV"
+   }
   },
   {
    "key": "z0539676fe",
    "name": "🔞桃花资源🌈",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1862,13 +2014,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://thzy1.me",
+     "https://www.thzy1.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞桃花资源🌈"
+   }
   },
   {
    "key": "8day",
    "name": "🔞七天资源🌈",
-   "type": 1,
-   "api": "https://8day.icu/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1876,13 +2036,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://8day.icu",
+     "https://www.8day.icu"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "🔞七天资源🌈"
+   }
   },
   {
    "key": "fhapiby",
    "name": "🔞番号by🌈",
-   "type": 1,
-   "api": "http://fhapiby.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1890,7 +2058,15 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://fhapiby.com",
+     "http://www.fhapiby.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔞番号by🌈"
+   }
   },
   {
    "key": "z3216b6f9f",
@@ -1909,8 +2085,8 @@
   {
    "key": "越南🇻🇳资源🌈🔞",
    "name": "🔞越南🇻🇳资源🌈💯",
-   "type": 1,
-   "api": "https://vnzyz.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1918,13 +2094,21 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://vnzyz.com",
+     "https://www.vnzyz.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞越南🇻🇳资源🌈💯"
+   }
   },
   {
    "key": "精品资源🌈🔞",
    "name": "🔞精品资源🌈💯",
-   "type": 1,
-   "api": "http://www.jingpinx.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1932,13 +2116,21 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://jingpinx.com",
+     "http://www.jingpinx.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞精品资源🌈💯"
+   }
   },
   {
    "key": "黄色仓库🌈🔞",
    "name": "🔞黄色仓库🌈🔗💯",
-   "type": 1,
-   "api": "https://huangsecangku.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1946,13 +2138,21 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://huangsecangku.net",
+     "https://www.huangsecangku.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞黄色仓库🌈🔗💯"
+   }
   },
   {
    "key": "998资源🌈🔞",
    "name": "🔞998资源🌈💯",
-   "type": 1,
-   "api": "https://api.998zy.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -1960,13 +2160,21 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.998zy.com",
+     "https://www.api.998zy.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "🔞998资源🌈💯"
+   }
   },
   {
    "key": "avre06",
    "name": "🔞黄瓜🌈",
-   "type": 1,
-   "api": "https://www.avre06.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
@@ -1974,13 +2182,21 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://avre06.com",
+     "https://www.avre06.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞黄瓜🌈"
+   }
   },
   {
    "key": "z976c6a50f",
    "name": "🔞秀人🌈",
-   "type": 1,
-   "api": "https://xiuren.site/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
@@ -1988,16 +2204,32 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://xiuren.site",
+     "https://www.xiuren.site"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞秀人🌈"
+   }
   },
   {
    "key": "za309abf07",
    "name": "🔞奥斯卡资源🌈",
-   "type": 1,
-   "api": "https://aosikazy3.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://aosikazy3.com",
+     "https://www.aosikazy3.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞奥斯卡资源🌈"
+   }
   },
   {
    "key": "猫🐱资源",
@@ -2011,17 +2243,25 @@
   {
    "key": "z082ee9d03",
    "name": "🔞黄瓜🥒资源🌈",
-   "type": 1,
-   "api": "https://www.avre06.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://avre06.com",
+     "https://www.avre06.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞黄瓜🥒资源🌈"
+   }
   },
   {
    "key": "z8952d0a0a",
    "name": "🔞辣椒🌶️资源🌈",
-   "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -2029,16 +2269,32 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apilj.com",
+     "https://www.apilj.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞辣椒🌶️资源🌈"
+   }
   },
   {
    "key": "辣椒资源备用",
    "name": "🔞辣椒🌶️资源备用🌈",
-   "type": 1,
-   "api": "http://api.11bat.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://api.11bat.com",
+     "http://www.api.11bat.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞辣椒🌶️资源备用🌈"
+   }
   },
   {
    "key": "黄瓜1资源",
@@ -2052,47 +2308,87 @@
   {
    "key": "橘猫资源",
    "name": "🔞🐱橘猫资源🌈",
-   "type": 1,
-   "api": "https://to.to-long.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://to.to-long.com",
+     "https://www.to.to-long.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞🐱橘猫资源🌈"
+   }
   },
   {
    "key": "*麻豆视频🔞",
    "name": "🔞麻豆视频🌈",
-   "type": 1,
-   "api": "https://madou.io/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://madou.io",
+     "https://www.madou.io"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞麻豆视频🌈"
+   }
   },
   {
    "key": "z54fcdbb76",
    "name": "🔞91麻豆🌈",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞91麻豆🌈"
+   }
   },
   {
    "key": "z6f3a202d6",
    "name": "🔞91麻豆4🌈",
-   "type": 1,
-   "api": "http://www.36717.pw/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://36717.pw",
+     "http://www.36717.pw"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞91麻豆4🌈"
+   }
   },
   {
    "key": "zad376027c",
    "name": "🔞91麻豆5🌈",
-   "type": 1,
-   "api": "http://www.bt4.cc/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://bt4.cc",
+     "http://www.bt4.cc"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞91麻豆5🌈"
+   }
   },
   {
    "api": "csp_Hsck",
@@ -2108,29 +2404,53 @@
   {
    "key": "*玉兔资源🔞",
    "name": "🔞玉兔资源🌈",
-   "type": 1,
-   "api": "https://yutuzy10.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://yutuzy10.com",
+     "https://www.yutuzy10.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞玉兔资源🌈"
+   }
   },
   {
    "key": "*森林资源🔞",
    "name": "🔞森林资源🌈",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://slapibf.com",
+     "https://www.slapibf.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞森林资源🌈"
+   }
   },
   {
    "key": "z685736a99",
    "name": "🔞丝袜资源🌈",
-   "type": 1,
-   "api": "https://siwazyw.tv/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://siwazyw.tv",
+     "https://www.siwazyw.tv"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "🔞丝袜资源🌈"
+   }
   },
   {
    "key": "z9c3064a86",
@@ -2189,29 +2509,53 @@
   {
    "key": "z01f51d6f5",
    "name": "🌈乐播资源",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🌈乐播资源"
+   }
   },
   {
    "key": "z51c0a6bc3",
    "name": "🌈番号资源",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://fhapi9.com",
+     "http://www.fhapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🌈番号资源"
+   }
   },
   {
    "key": "z2d929af42",
    "name": "🔞🦈鲨鱼🌈",
-   "type": 1,
-   "api": "http://shayuzy1.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://shayuzy1.com",
+     "http://www.shayuzy1.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞🦈鲨鱼🌈"
+   }
   },
   {
    "key": "z07344dc11",
@@ -2348,12 +2692,19 @@
   {
    "key": "z502ae0faa",
    "name": "🔞91md",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞91md"
+   },
    "parse": 0
   },
   {
@@ -2498,8 +2849,8 @@
   {
    "key": "zf1205773b",
    "name": "🔞番号資源",
-   "type": 1,
-   "api": "http://fhapiby.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -2507,13 +2858,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://fhapiby.com",
+     "http://www.fhapiby.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔞番号資源"
+   }
   },
   {
    "key": "z433c2b124",
    "name": "🔞桃花資源",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -2521,13 +2880,21 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://thzy1.me",
+     "https://www.thzy1.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞桃花資源"
+   }
   },
   {
    "key": "z1dc2b094a",
    "name": "🔞七天資源",
-   "type": 1,
-   "api": "https://8day.icu/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -2535,7 +2902,15 @@
     "type": "rect",
     "ratio": 1.8
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://8day.icu",
+     "https://www.8day.icu"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "🔞七天資源"
+   }
   },
   {
    "key": "z4d4968ca2",
@@ -2554,8 +2929,8 @@
   {
    "key": "精品资源",
    "name": "🔞精品资源",
-   "type": 1,
-   "api": "http://www.jingpinx.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
@@ -2563,7 +2938,15 @@
     "type": "rect",
     "ratio": 1.6
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://jingpinx.com",
+     "http://www.jingpinx.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞精品资源"
+   }
   },
   {
    "key": "z0d691e885",
@@ -2754,22 +3137,38 @@
   {
    "key": "z65ea648d2",
    "name": "🔞奥斯卡",
-   "type": 1,
+   "type": 3,
    "style": {
     "ratio": 1.7
    },
-   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "recordable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://aosikazy.com",
+     "https://www.aosikazy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞奥斯卡"
+   }
   },
   {
    "key": "z77465bf8c1",
    "name": "🔞奥斯卡资源",
-   "type": 1,
-   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://aosikazy.com",
+     "https://www.aosikazy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞奥斯卡资源"
+   }
   },
   {
    "key": "zd53095b31",
@@ -3000,9 +3399,17 @@
   {
    "key": "💞老鸭资源💞",
    "name": "💞老鸭资源💞",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
-   "parse": 0
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞老鸭资源💞"
+   }
   },
   {
    "key": "za6ca7100f",
@@ -3050,9 +3457,17 @@
   {
    "key": "💞99资源💞",
    "name": "💞99资源💞",
-   "type": 1,
-   "api": "http://99zy.pw/api.php/provide/vod/",
-   "parse": 0
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://99zy.pw",
+     "http://www.99zy.pw"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞99资源💞"
+   }
   },
   {
    "key": "💞色屌丝资源💞",
@@ -3093,9 +3508,17 @@
   {
    "key": "*99",
    "name": "*99",
-   "type": 1,
-   "api": "http://99zy.pw/api.php/provide/vod/",
-   "parse": 0
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://99zy.pw",
+     "http://www.99zy.pw"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*99"
+   }
   },
   {
    "key": "*老鸭2",
@@ -3107,9 +3530,17 @@
   {
    "key": "*老鸭1",
    "name": "*老鸭1",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
-   "parse": 0
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*老鸭1"
+   }
   },
   {
    "key": "zp157",
@@ -3121,9 +3552,17 @@
   {
    "key": "*热巴资源",
    "name": "*热巴资源",
-   "type": 1,
-   "api": "http://reba.aishunxs.com/api.php/provide/vod/",
-   "parse": 0
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://reba.aishunxs.com",
+     "http://www.reba.aishunxs.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*热巴资源"
+   }
   },
   {
    "key": "zp116",
@@ -3155,38 +3594,70 @@
   {
    "key": "z1eee6d7d2",
    "name": "🔥量子",
-   "type": 1,
-   "api": "http://cj.lziapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://cj.lziapi.com",
+     "http://www.cj.lziapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥量子"
+   }
   },
   {
    "key": "奇虎资源",
    "name": "🔥奇虎",
-   "type": 1,
-   "api": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caiji.qhzyapi.com",
+     "https://www.caiji.qhzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥奇虎"
+   }
   },
   {
    "key": "z5b3179b37",
    "name": "🔥闪电",
-   "type": 1,
-   "api": "http://sdzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://sdzyapi.com",
+     "http://www.sdzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥闪电"
+   }
   },
   {
    "key": "无尽资源",
    "name": "🔥无尽",
-   "type": 1,
-   "api": "https://api.wujinapi.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.wujinapi.net",
+     "https://www.api.wujinapi.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥无尽"
+   }
   },
   {
    "key": "灵狐影视",
@@ -3230,45 +3701,58 @@
    "parse": 0
   },
   {
-   "key": "量子伦理",
-   "name": "🔥量子",
-   "type": 1,
-   "api": "http://cj.lziapi.com/api.php/provide/vod",
-   "playUrl": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "categories": [],
-   "parse": 0
-  },
-  {
    "key": "U酷伦理",
    "name": "🔥U酷",
-   "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://api.ukubf.com/m3u8/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.ukuapi.com",
+     "https://www.api.ukuapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "🔥U酷"
+   }
   },
   {
    "key": "z66557d45d",
    "name": "🔥快车",
-   "type": 1,
-   "api": "https://caiji.kczyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caiji.kczyapi.com",
+     "https://www.caiji.kczyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥快车"
+   }
   },
   {
    "key": "00无尽资源",
    "name": "🔥无尽",
-   "type": 1,
-   "api": "https://api.wujinapi.cc/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "playUrl": "https://jx.wujinkk.com/dplayer/?url=",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.wujinapi.cc",
+     "https://www.api.wujinapi.cc"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥无尽"
+   }
   },
   {
    "key": "csp_xpath_lenxitv",
@@ -3284,13 +3768,21 @@
   {
    "key": "z71cba0ceb",
    "name": "🔥非凡",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://ffzyplayer.com/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://cj.ffzyapi.com",
+     "http://www.cj.ffzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥非凡"
+   }
   },
   {
    "key": "csp_xml_极速资源",
@@ -3326,24 +3818,40 @@
   {
    "key": "耀协影视",
    "name": "🔥耀协",
-   "type": 1,
-   "api": "http://zyz.yxys.top/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://zyz.yxys.top",
+     "http://www.zyz.yxys.top"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥耀协"
+   }
   },
   {
    "key": "z962227294",
    "name": "🔥新浪",
-   "type": 1,
-   "api": "http://zyz.yxys.top/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://zyz.yxys.top",
+     "http://www.zyz.yxys.top"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥新浪"
+   }
   },
   {
    "key": "量子资源1",
@@ -3354,11 +3862,19 @@
   {
    "key": "z74ecb2914",
    "name": "🔥飘零",
-   "type": 1,
-   "api": "https://p2100.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://p2100.net",
+     "https://www.p2100.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔥飘零"
+   }
   },
   {
    "key": "zafc4f1036",
@@ -3384,12 +3900,20 @@
   {
    "key": "za093e6af4",
    "name": "🔞橘猫",
-   "type": 1,
-   "api": "https://to.to-long.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://to.to-long.com",
+     "https://www.to.to-long.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞橘猫"
+   }
   },
   {
    "key": "55资源",
@@ -3404,11 +3928,19 @@
   {
    "key": "奶香资源",
    "name": "🔞奶香",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://naixxzy.com",
+     "https://www.naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞奶香"
+   }
   },
   {
    "key": "环亚资源",
@@ -3431,38 +3963,70 @@
   {
    "key": "鸡坤资源",
    "name": "🔞鸡坤",
-   "type": 1,
-   "api": "https://jkunzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jkunzy.com",
+     "https://www.jkunzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞鸡坤"
+   }
   },
   {
    "key": "*皇冠资源",
    "name": "🔞皇冠",
-   "type": 1,
-   "api": "https://hghhh.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://hghhh.com",
+     "https://www.hghhh.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞皇冠"
+   }
   },
   {
    "key": "z607cf0a60",
    "name": "🔞老鸭",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞老鸭"
+   }
   },
   {
    "key": "zb406a0a42",
    "name": "🔞乐播",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞乐播"
+   }
   },
   {
    "key": "z6b088d23b",
@@ -3519,20 +4083,36 @@
   {
    "key": "z048ed84ae",
    "name": "🔞成人01",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.sexnguon.com",
+     "https://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞成人01"
+   }
   },
   {
    "key": "z3eedb4df6",
    "name": "🔞成人02",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞成人02"
+   }
   },
   {
    "key": "z5b9046f40",
@@ -3612,13 +4192,21 @@
   {
    "key": "ze530160ec",
    "name": "🔞成人12",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:https://player.77lehuo.com/aliplayer/?url=",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞成人12"
+   }
   },
   {
    "key": "zc3b31379d",
@@ -3679,19 +4267,35 @@
   {
    "key": "z70dfb3c7b",
    "name": "🔞成人20",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞成人20"
+   }
   },
   {
    "key": "z94368bb62",
    "name": "*🔞KK写真资源",
-   "type": 1,
-   "api": "https://kkzy.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kkzy.me",
+     "https://www.kkzy.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*🔞KK写真资源"
+   }
   },
   {
    "key": "z8bfaefe1e",
@@ -4002,35 +4606,59 @@
   {
    "key": "91麻豆采",
    "name": "[资]91麻豆采",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]91麻豆采"
+   }
   },
   {
    "key": "91麻豆源",
    "name": "[资]91麻豆源",
-   "type": 1,
-   "api": "http://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://91md.me",
+     "http://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]91麻豆源"
+   }
   },
   {
    "key": "奥斯卡采",
    "name": "[资]奥斯卡采",
-   "type": 1,
-   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://aosikazy.com",
+     "https://www.aosikazy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]奥斯卡采"
+   }
   },
   {
    "key": "z216f82ee5",
@@ -4104,8 +4732,8 @@
   {
    "key": "番号采集",
    "name": "[资]番号采集",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "style": {
     "type": "rect",
@@ -4129,7 +4757,15 @@
     "人妖系列",
     "虚拟VR"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://fhapi9.com",
+     "http://www.fhapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]番号采集"
+   }
   },
   {
    "key": "黄色资源",
@@ -4145,13 +4781,21 @@
   {
    "key": "老鸭资源",
    "name": "[资]老鸭资源",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]老鸭资源"
+   }
   },
   {
    "key": "z408d1f87c",
@@ -4183,8 +4827,8 @@
   {
    "key": "辣椒采集",
    "name": "[资]辣椒采集",
-   "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "style": {
     "type": "rect",
@@ -4214,18 +4858,34 @@
     "首次亮相",
     "AV明星1"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apilj.com",
+     "https://www.apilj.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]辣椒采集"
+   }
   },
   {
    "key": "奶香香采",
    "name": "[资]奶香香采",
-   "type": 1,
-   "api": "https://Naixxzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://Naixxzy.com",
+     "https://www.Naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]奶香香采"
+   }
   },
   {
    "key": "z4e3644d47",
@@ -4241,13 +4901,21 @@
   {
    "key": "z5bdc75ee3",
    "name": "[资]鲨鱼资源",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://shayuapi.com",
+     "https://www.shayuapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]鲨鱼资源"
+   }
   },
   {
    "key": "色猫采集",
@@ -4303,19 +4971,27 @@
   {
    "key": "色南国源",
    "name": "[资]色南国源",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.sexnguon.com",
+     "https://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]色南国源"
+   }
   },
   {
    "key": "森林采集",
    "name": "[资]森林采集",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "style": {
     "type": "rect",
@@ -4365,7 +5041,15 @@
     "男同性恋",
     "恋腿狂魔"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://slapibf.com",
+     "https://www.slapibf.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]森林采集"
+   }
   },
   {
    "key": "z215e1f0bf",
@@ -4406,13 +5090,21 @@
   {
    "key": "z53206e0e6",
    "name": "[资]易看资源",
-   "type": 1,
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "style": {
     "type": "rect",
     "ratio": 1.485
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.yikanapi.com",
+     "https://www.api.yikanapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "[资]易看资源"
+   }
   },
   {
    "key": "淫水资源",
@@ -4428,57 +5120,78 @@
   {
    "key": "8001",
    "name": "百万资源",
-   "type": 1,
-   "api": "https://api.bwzym3u8.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://bo.baiwanapi.com/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.bwzym3u8.com",
+     "https://www.api.bwzym3u8.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "百万资源"
+   }
   },
   {
    "key": "8003",
    "name": "gay资源",
-   "type": 1,
-   "api": "https://gayapi.com/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://gayzyjiexi.com/play/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://gayapi.com",
+     "https://www.gayapi.com"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "gay资源"
+   }
   },
   {
    "key": "8006",
    "name": "奶香香",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://nxbfvod.com/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://naixxzy.com",
+     "https://www.naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "奶香香"
+   }
   },
   {
    "key": "8009",
    "name": "草榴资源",
-   "type": 1,
-   "api": "https://www.caoliuzyw.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://jx.caoliuzywcdnjx.com:188/m3u8.php?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
-  },
-  {
-   "key": "8010",
-   "name": "番号资源",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod/at/json/",
-   "playUrl": "https://www.fhm3u8.com/dpm3u8.html?url=",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caoliuzyw.com",
+     "https://www.caoliuzyw.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "草榴资源"
+   }
   },
   {
    "key": "8011",
@@ -4503,45 +5216,77 @@
   {
    "key": "8013",
    "name": "麻豆资源",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "麻豆资源"
+   }
   },
   {
    "key": "8016",
    "name": "souav资源",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://souavzy.info/m3u8/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.souavzy.vip",
+     "https://www.api.souavzy.vip"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "souav资源"
+   }
   },
   {
    "key": "8018",
    "name": "黄色仓库",
-   "type": 1,
-   "api": "https://hsckzy.vip/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://jx.bfhsck.com/m3u8/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://hsckzy.vip",
+     "https://www.hsckzy.vip"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "黄色仓库"
+   }
   },
   {
    "key": "8019",
    "name": "玉兔资源",
-   "type": 1,
-   "api": "https://yutuzy10.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://yutujx.com/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://yutuzy10.com",
+     "https://www.yutuzy10.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "玉兔资源"
+   }
   },
   {
    "key": "福利点播",
@@ -4751,8 +5496,8 @@
   {
    "key": "z45cccc2bb",
    "name": "拾光☪黑木耳",
-   "type": 1,
-   "api": "https://json02.heimuer.xyz/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
    "changeable": 1,
@@ -4810,7 +5555,15 @@
    "header": {
     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://json02.heimuer.xyz",
+     "https://www.json02.heimuer.xyz"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "拾光☪黑木耳"
+   }
   },
   {
    "key": "z031644a84",
@@ -5377,8 +6130,8 @@
   {
    "key": "极速采集",
    "name": "拾光☪极速采集",
-   "type": 1,
-   "api": "https://jszyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -5405,13 +6158,21 @@
     "日本动漫",
     "欧美动漫"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jszyapi.com",
+     "https://www.jszyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪极速采集"
+   }
   },
   {
    "key": "快车采集",
    "name": "拾光☪快车采集",
-   "type": 1,
-   "api": "https://caiji.kczyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -5440,13 +6201,21 @@
     "港台综艺",
     "欧美综艺"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caiji.kczyapi.com",
+     "https://www.caiji.kczyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪快车采集"
+   }
   },
   {
    "key": "量子采集",
    "name": "拾光☪量子采集",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -5476,13 +6245,21 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://cj.lziapi.com",
+     "https://www.cj.lziapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪量子采集"
+   }
   },
   {
    "key": "z85cf73461",
    "name": "拾光☪非凡采集",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -5512,13 +6289,21 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://cj.ffzyapi.com",
+     "http://www.cj.ffzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪非凡采集"
+   }
   },
   {
    "key": "z958d57d02",
    "name": "拾光☪索尼采集",
-   "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -5558,7 +6343,15 @@
     "足球",
     "斯诺克"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://suoniapi.com",
+     "https://www.suoniapi.com"
+    ],
+    "api": "/api.php/provide/vod/from/snm3u8/",
+    "name": "拾光☪索尼采集"
+   }
   },
   {
    "key": "皮虾",
@@ -6596,11 +7389,19 @@
   {
    "key": "桃花采集",
    "name": "拾光☪桃花魔法",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://thzy1.me",
+     "https://www.thzy1.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪桃花魔法"
+   }
   },
   {
    "key": "女仆银院",
@@ -6919,11 +7720,19 @@
   {
    "key": "didiz",
    "name": "拾光☪玫瑰直链",
-   "type": 1,
-   "api": "https://jipinzyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jipinzyapi.com",
+     "https://www.jipinzyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "拾光☪玫瑰直链"
+   }
   },
   {
    "key": "MissAV全分类",
@@ -7849,12 +8658,20 @@
   {
    "key": "zce8ebc7db",
    "name": "色南国资源",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.sexnguon.com",
+     "https://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "色南国资源"
+   }
   },
   {
    "key": "zde5f43e30",
@@ -7899,11 +8716,19 @@
   {
    "key": "易看资源-伦理",
    "name": "易看资源-伦理",
-   "type": 1,
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.yikanapi.com",
+     "https://www.api.yikanapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "易看资源-伦理"
+   }
   },
   {
    "key": "亚洲成人在线",
@@ -7928,12 +8753,20 @@
   {
    "key": "CK资源2",
    "name": "CK资源2",
-   "type": 1,
-   "api": "http://www.feifei67.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://feifei67.com",
+     "http://www.feifei67.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "CK资源2"
+   }
   },
   {
    "key": "JAV名优",
@@ -7958,12 +8791,20 @@
   {
    "key": "酷豆资源",
    "name": "酷豆资源",
-   "type": 1,
-   "api": "https://api.kdapi.info/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kdapi.info",
+     "https://www.api.kdapi.info"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "酷豆资源"
+   }
   },
   {
    "key": "奶茶资源",
@@ -7998,32 +8839,56 @@
   {
    "key": "KK写真资源",
    "name": "KK写真资源",
-   "type": 1,
-   "api": "https://kkzy.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kkzy.me",
+     "https://www.kkzy.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "KK写真资源"
+   }
   },
   {
    "key": "影库资源-伦理",
    "name": "影库资源-伦理",
-   "type": 1,
-   "api": "https://api.ykapi.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.ykapi.net",
+     "https://www.api.ykapi.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "影库资源-伦理"
+   }
   },
   {
    "key": "酷伦理",
    "name": "酷伦理-伦理",
-   "type": 1,
-   "api": "https://api.kudian70.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kudian70.com",
+     "https://www.api.kudian70.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "酷伦理-伦理"
+   }
   },
   {
    "key": "博天",
@@ -8038,23 +8903,38 @@
   {
    "key": "zf4d9218cd",
    "name": "精品资源",
-   "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "ext": "proxy",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "ext": {
+    "candidates": [
+     "https://jingpinx.com",
+     "https://www.jingpinx.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "精品资源"
+   },
    "parse": 0
   },
   {
    "key": "av资源",
    "name": "av资源",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "style": {
     "type": "rect",
     "ratio": 1.33
    },
    "changeable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.souavzy.vip",
+     "https://www.api.souavzy.vip"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "av资源"
+   }
   },
   {
    "key": "py_51吸瓜",
@@ -8156,6 +9036,17 @@
    "ext": "./lib/pronlulu.json"
   },
   {
+   "key": "zcc13a2e6d",
+   "name": "聚优AV解说",
+   "type": 3,
+   "api": "csp_xBPQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./lib/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/cbed3e092e72cf6a5daae15d3084bfce.jar"
+  },
+  {
    "key": "ze85df18bb",
    "name": "lav",
    "type": 3,
@@ -8202,12 +9093,19 @@
   {
    "key": "z8e469a56a",
    "name": "麻豆视频",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "麻豆视频"
+   },
    "parse": 0
   },
   {
@@ -8231,6 +9129,36 @@
    "parse": 0
   },
   {
+   "key": "za55e003c91",
+   "name": "MissAV",
+   "type": 3,
+   "api": "csp_Miss",
+   "ext": "noproxy",
+   "searchable": 1,
+   "recordable": 0,
+   "timeout": 60,
+   "style": {
+    "type": "rect",
+    "ratio": 1.78
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
+   "key": "zb8d552cd51",
+   "name": "Hanime",
+   "type": 3,
+   "api": "csp_Hanime",
+   "searchable": 1,
+   "recordable": 0,
+   "timeout": 60,
+   "ext": "proxy",
+   "style": {
+    "type": "rect",
+    "ratio": 0.68
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
    "key": "z95309cde62",
    "name": "Jable",
    "type": 3,
@@ -8248,12 +9176,19 @@
   {
    "key": "ze2d40bcec",
    "name": "奥斯卡资源",
-   "type": 1,
-   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://aosikazy.com",
+     "https://www.aosikazy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "奥斯卡资源"
+   },
    "parse": 0
   },
   {
@@ -8293,45 +9228,73 @@
   {
    "key": "zf0adf9515",
    "name": "番号采集",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "http://fhapi9.com",
+     "http://www.fhapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "番号采集"
+   },
    "parse": 0
   },
   {
    "key": "zaae196609",
    "name": "鲨鱼采集",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://shayuapi.com",
+     "https://www.shayuapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "鲨鱼采集"
+   },
    "parse": 0
   },
   {
    "key": "zd0ad88d89",
    "name": "易看采集",
-   "type": 1,
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://api.yikanapi.com",
+     "https://www.api.yikanapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "易看采集"
+   },
    "parse": 0
   },
   {
    "key": "zc1eaa9437",
    "name": "性爱采集",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://api.sexnguon.com",
+     "https://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "性爱采集"
+   },
    "parse": 0
   },
   {
@@ -8368,13 +9331,20 @@
   {
    "key": "z0909afdd5",
    "name": "辣椒采集",
-   "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://apilj.com",
+     "https://www.apilj.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "辣椒采集"
+   },
    "parse": 0
   },
   {
@@ -8390,46 +9360,74 @@
   {
    "key": "z5d1e1aeec",
    "name": "奶香采集",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "quickSearch": 1,
    "searchable": 1,
    "changeable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://naixxzy.com",
+     "https://www.naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "奶香采集"
+   },
    "parse": 0
   },
   {
    "key": "z099b9970a",
    "name": "探探采集",
-   "type": 1,
-   "api": "https://apittzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://apittzy.com",
+     "https://www.apittzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "探探采集"
+   },
    "parse": 0
   },
   {
    "key": "z779376f19",
    "name": "森林采集",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://slapibf.com",
+     "https://www.slapibf.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "森林采集"
+   },
    "parse": 0
   },
   {
    "key": "z4596c0d2b",
    "name": "芒果采集",
-   "type": 1,
-   "api": "https://mgzyz1.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "proxy",
+   "ext": {
+    "candidates": [
+     "https://mgzyz1.com",
+     "https://www.mgzyz1.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "芒果采集"
+   },
    "parse": 0
   },
   {
@@ -8561,22 +9559,38 @@
   {
    "key": "z5a7132a30",
    "name": "🐞91麻豆",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/from/mdm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/from/mdm3u8/",
+    "name": "🐞91麻豆"
+   }
   },
   {
    "key": "z126cfd7f6",
    "name": "🔞影库资源",
-   "type": 1,
-   "api": "https://api.ykapi.net/api.php/provide/vod/from/ykm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.ykapi.net",
+     "https://www.api.ykapi.net"
+    ],
+    "api": "/api.php/provide/vod/from/ykm3u8/",
+    "name": "🔞影库资源"
+   }
   },
   {
    "key": "点点",
@@ -8611,12 +9625,20 @@
   {
    "key": "z8cbda36a7",
    "name": "🔞CK资源",
-   "type": 1,
-   "api": "http://www.feifei67.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://feifei67.com",
+     "http://www.feifei67.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞CK资源"
+   }
   },
   {
    "key": "z3169648d71",
@@ -8671,13 +9693,21 @@
   {
    "key": "酷豆采集",
    "name": "🔞酷豆",
-   "type": 1,
-   "api": "https://api.kdapi.info/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://jx.kubohk.com/jx/?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kdapi.info",
+     "https://www.api.kdapi.info"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞酷豆"
+   }
   },
   {
    "key": "秀色采集",
@@ -8774,12 +9804,20 @@
   {
    "key": "z89973c30b",
    "name": "🔞酷伦理",
-   "type": 1,
-   "api": "https://api.kudian70.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kudian70.com",
+     "https://www.api.kudian70.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞酷伦理"
+   }
   },
   {
    "key": "z7a2a3c37f",
@@ -8804,12 +9842,20 @@
   {
    "key": "z31a7a4442",
    "name": "🔞佳丽资源",
-   "type": 1,
-   "api": "http://www.jializyzapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://jializyzapi.com",
+     "http://www.jializyzapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞佳丽资源"
+   }
   },
   {
    "key": "z5b8b6e7a3",
@@ -8874,12 +9920,20 @@
   {
    "key": "zf593aecd2",
    "name": "🔞丝袜资源",
-   "type": 1,
-   "api": "https://siwazyw.cc/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://siwazyw.cc",
+     "https://www.siwazyw.cc"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞丝袜资源"
+   }
   },
   {
    "key": "z70de25d1d",
@@ -9015,12 +10069,20 @@
   {
    "key": "zb0754460c",
    "name": "🔞水蜜桃",
-   "type": 1,
-   "api": "http://51smt4.xyz/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://51smt4.xyz",
+     "http://www.51smt4.xyz"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞水蜜桃"
+   }
   },
   {
    "key": "z47d575b8b",
@@ -9035,12 +10097,20 @@
   {
    "key": "z87471ed99",
    "name": "🔞色窝资源-慢",
-   "type": 1,
-   "api": "https://sewozyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://sewozyapi.com",
+     "https://www.sewozyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞色窝资源-慢"
+   }
   },
   {
    "key": "z6be4eb9d9",
@@ -9085,32 +10155,56 @@
   {
    "key": "za1f0faebf",
    "name": "*🔞酷豆资源",
-   "type": 1,
-   "api": "https://kudouzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kudouzy.com",
+     "https://www.kudouzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*🔞酷豆资源"
+   }
   },
   {
    "key": "z340d82857",
    "name": "🔞酷豆2",
-   "type": 1,
-   "api": "https://api.kdapi.info/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kdapi.info",
+     "https://www.api.kdapi.info"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞酷豆2"
+   }
   },
   {
    "key": "z91eb721a0",
    "name": "🔞秀色资源",
-   "type": 1,
-   "api": "https://api.xiuseapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.xiuseapi.com",
+     "https://www.api.xiuseapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞秀色资源"
+   }
   },
   {
    "key": "z6b5b1540e",
@@ -9155,39 +10249,71 @@
   {
    "key": "z4dc4bdbba1",
    "name": "🔞鲨鱼资源",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://shayuapi.com",
+     "https://www.shayuapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "🔞鲨鱼资源"
+   }
   },
   {
    "key": "💞91麻豆💞",
    "name": "💞91麻豆💞",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://91md.me",
+     "https://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞91麻豆💞"
+   }
   },
   {
    "key": "💞丝袜资源💞",
    "name": "💞丝袜资源💞",
-   "type": 1,
-   "api": "https://siwazyw.cc/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://siwazyw.cc",
+     "https://www.siwazyw.cc"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞丝袜资源💞"
+   }
   },
   {
    "key": "💞秀色资源💞",
    "name": "💞秀色资源💞",
-   "type": 1,
-   "api": "https://api.xiuseapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.xiuseapi.com",
+     "https://www.api.xiuseapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞秀色资源💞"
+   }
   },
   {
    "key": "💞花魁资源💞",
@@ -9210,11 +10336,19 @@
   {
    "key": "💞色窝资源💞",
    "name": "💞色窝资源💞",
-   "type": 1,
-   "api": "https://sewozyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://sewozyapi.com",
+     "https://www.sewozyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞色窝资源💞"
+   }
   },
   {
    "key": "💞小姐姐资源💞",
@@ -9399,38 +10533,70 @@
   {
    "key": "💞酷豆资源💞",
    "name": "*💞酷豆资源💞",
-   "type": 1,
-   "api": "https://kudouzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kudouzy.com",
+     "https://www.kudouzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*💞酷豆资源💞"
+   }
   },
   {
    "key": "💞酷豆2💞",
    "name": "💞酷豆2💞",
-   "type": 1,
-   "api": "https://api.kdapi.info/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kdapi.info",
+     "https://www.api.kdapi.info"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞酷豆2💞"
+   }
   },
   {
    "key": "💞酷伦理💞",
    "name": "💞酷伦理💞",
-   "type": 1,
-   "api": "https://api.kudian70.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kudian70.com",
+     "https://www.api.kudian70.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞酷伦理💞"
+   }
   },
   {
    "key": "💞影库资源💞",
    "name": "💞影库资源💞",
-   "type": 1,
-   "api": "https://api.ykapi.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.ykapi.net",
+     "https://www.api.ykapi.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞影库资源💞"
+   }
   },
   {
    "key": "💞小湿妹资源💞",
@@ -9444,11 +10610,19 @@
   {
    "key": "💞资源💞",
    "name": "💞资源💞",
-   "type": 1,
-   "api": "http://www.feifei67.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://feifei67.com",
+     "http://www.feifei67.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞资源💞"
+   }
   },
   {
    "key": "💞环亚资源💞",
@@ -9489,20 +10663,36 @@
   {
    "key": "💞佳丽资源💞",
    "name": "💞佳丽资源💞",
-   "type": 1,
-   "api": "http://www.jializyzapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://jializyzapi.com",
+     "http://www.jializyzapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞佳丽资源💞"
+   }
   },
   {
    "key": "💞鲨鱼资源💞",
    "name": "💞鲨鱼资源💞",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://shayuapi.com",
+     "https://www.shayuapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💞鲨鱼资源💞"
+   }
   },
   {
    "key": "💞速度资源💞",
@@ -9516,20 +10706,19 @@
   {
    "key": "zdb81265e2",
    "name": "51sm",
-   "type": 1,
-   "api": "http://51smt4.xyz/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
-  },
-  {
-   "key": "zbc2c5f986",
-   "name": "91麻豆",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://51smt4.xyz",
+     "http://www.51smt4.xyz"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "51sm"
+   }
   },
   {
    "key": "*玖玖",
@@ -9548,29 +10737,53 @@
   {
    "key": "*酷豆",
    "name": "酷豆",
-   "type": 1,
-   "api": "https://kudouzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kudouzy.com",
+     "https://www.kudouzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "酷豆"
+   }
   },
   {
    "key": "酷豆2",
    "name": "酷豆2(切)",
-   "type": 1,
-   "api": "https://api.kdapi.info/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kdapi.info",
+     "https://www.api.kdapi.info"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "酷豆2(切)"
+   }
   },
   {
    "key": "z0de5c60b3",
    "name": "酷伦理(切)",
-   "type": 1,
-   "api": "https://api.kudian70.com/api.php/provide/vod/at/json",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kudian70.com",
+     "https://www.api.kudian70.com"
+    ],
+    "api": "/api.php/provide/vod/at/json",
+    "name": "酷伦理(切)"
+   }
   },
   {
    "key": "zfeec7f5f7",
@@ -9602,11 +10815,19 @@
   {
    "key": "*狼友资源",
    "name": "*狼友资源",
-   "type": 1,
-   "api": "https://www.langyouzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://langyouzy.com",
+     "https://www.langyouzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*狼友资源"
+   }
   },
   {
    "key": "夜夜撸资源",
@@ -9615,15 +10836,6 @@
    "api": "https://www.caiji23.com/home/cjapi/kls6/mc10/vod/xml",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
-  },
-  {
-   "key": "z0a9f2ac70",
-   "name": "*影库资源",
-   "type": 1,
-   "api": "https://api.ykapi.net/api.php/provide/vod/from/ykm3u8/",
-   "tag": "qb,tj",
-   "categories": [],
    "parse": 0
   },
   {
@@ -9667,11 +10879,19 @@
   {
    "key": "色窝资源",
    "name": "色窝资源",
-   "type": 1,
-   "api": "https://sewozyapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://sewozyapi.com",
+     "https://www.sewozyapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "色窝资源"
+   }
   },
   {
    "key": "*秀se",
@@ -9684,11 +10904,19 @@
   {
    "key": "csp_qiepian_ASMR",
    "name": "ASMR(qp)",
-   "type": 1,
-   "api": "http://www.asmr19.in/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://asmr19.in",
+     "http://www.asmr19.in"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "ASMR(qp)"
+   }
   },
   {
    "api": "csp_Hsck",
@@ -9704,11 +10932,19 @@
   {
    "key": "*91麻豆②",
    "name": "*91麻豆②",
-   "type": 1,
-   "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "tag": "qb,tj,rm",
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://bt4.cc",
+     "http://www.bt4.cc"
+    ],
+    "api": "/api.php/provide/vod/from/mdm3u8/",
+    "name": "*91麻豆②"
+   }
   },
   {
    "key": "*鲨鱼",
@@ -9741,22 +10977,38 @@
   {
    "key": "z611aed34a",
    "name": "*酷豆",
-   "type": 1,
-   "api": "https://kudouzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kudouzy.com",
+     "https://www.kudouzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*酷豆"
+   }
   },
   {
    "key": "*酷伦",
    "name": "*酷伦",
-   "type": 1,
-   "api": "https://api.kudian70.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "https://jx.kujiexi.net/m3u8.php?url=",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.kudian70.com",
+     "https://www.api.kudian70.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*酷伦"
+   }
   },
   {
    "key": "z19eb107cd",
@@ -9780,11 +11032,19 @@
   {
    "key": "*3366资源",
    "name": "*3366资源",
-   "type": 1,
-   "api": "http://www.3366zy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://3366zy.com",
+     "http://www.3366zy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "*3366资源"
+   }
   },
   {
    "key": "*18+",
@@ -10068,12 +11328,20 @@
   {
    "key": "zfb28af031",
    "name": "乐吧",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "乐吧"
+   }
   },
   {
    "key": "zaab6cb36c",
@@ -10088,20 +11356,36 @@
   {
    "key": "易看-伦理",
    "name": "易看",
-   "type": 1,
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.yikanapi.com",
+     "https://www.api.yikanapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "易看"
+   }
   },
   {
    "key": "*色南国",
    "name": "色南国",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.sexnguon.com",
+     "https://www.api.sexnguon.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "色南国"
+   }
   },
   {
    "key": "zea65276ae",
@@ -10144,20 +11428,36 @@
   {
    "key": "*老鸭",
    "name": "老鸭",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "老鸭"
+   }
   },
   {
    "key": "z5b06f59e8",
    "name": "番号",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://fhapi9.com",
+     "http://www.fhapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "番号"
+   }
   },
   {
    "key": "z424c5f43f",
@@ -10186,6 +11486,75 @@
    "ext": "./lib/lf_live1.txt"
   },
   {
+   "key": "z3cc6490e61",
+   "name": "配置中心",
+   "type": 3,
+   "api": "csp_Config",
+   "searchable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.5
+   },
+   "ext": "./lib/token.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
+   "key": "z3b02a3d651",
+   "name": "资源分享",
+   "type": 3,
+   "api": "csp_PushShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json$$$./json/pushshare.a.txt$$$db$$$1",
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pk16_磁力+netflav.jar"
+  },
+  {
+   "key": "z568f8e11f1",
+   "name": "PikPak",
+   "type": 3,
+   "api": "csp_PikPakShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json$$$./json/pikpakclass.a.json$$$./json/pikpakclass.a.json.db.gz",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
+   "key": "z03c8134141",
+   "name": "PikPak1",
+   "type": 3,
+   "api": "csp_PikPakShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json$$$./json/pikpakclass.a1.json$$$./json/pikpakclass.a1.json.db.gz",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
+   "key": "zdc7af4511",
+   "name": "PikPak18",
+   "type": 3,
+   "api": "csp_PikPakShare",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json$$$./json/pikpakclass18.json$$$./json/pikpakclass.a.json.db.gz",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar"
+  },
+  {
    "key": "z68e6e61f21",
    "name": "Netflav",
    "type": 3,
@@ -10196,6 +11565,36 @@
    "filterable": 0,
    "timeout": 60,
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/Netflav.jar"
+  },
+  {
+   "key": "z1bba2cc68",
+   "name": "桃花族",
+   "type": 3,
+   "api": "csp_Taohuazu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/Netflav.jar"
+  },
+  {
+   "key": "ze1cfe752d",
+   "name": "色花糖",
+   "type": 3,
+   "api": "csp_SeHuaTang",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 0,
+   "timeout": 60,
+   "ext": "./lib/token.json",
+   "style": {
+    "type": "rect",
+    "ratio": 1.5
+   },
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/moyu.jar"
   },
   {
    "key": "z122461f86",
@@ -10261,128 +11660,240 @@
   {
    "key": "z22e644216",
    "name": "💕探探(直连)",
-   "type": 1,
-   "api": "https://apittzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apittzy.com",
+     "https://www.apittzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕探探(直连)"
+   }
   },
   {
    "key": "z4a7da753b",
    "name": "♥搞起(直连)",
-   "type": 1,
-   "api": "https://caiji.gqjiexi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caiji.gqjiexi.com",
+     "https://www.caiji.gqjiexi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "♥搞起(直连)"
+   }
   },
   {
    "key": "zcc1c7e1dd",
    "name": "💕乐播(直连)",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕乐播(直连)"
+   }
   },
   {
    "key": "z904112319",
    "name": "💕老鸭(直连)",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕老鸭(直连)"
+   }
   },
   {
    "key": "ze0863428a1",
    "name": "♥森林(直连)",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://slapibf.com",
+     "https://www.slapibf.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "♥森林(直连)"
+   }
   },
   {
    "key": "z562480455",
    "name": "💕甜蜜(直连)",
-   "type": 1,
-   "api": "https://tianmiapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://tianmiapi.com",
+     "https://www.tianmiapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕甜蜜(直连)"
+   }
   },
   {
    "key": "z796bf0445",
    "name": "💕好色(直连)",
-   "type": 1,
-   "api": "https://haosezyw.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://haosezyw.com",
+     "https://www.haosezyw.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕好色(直连)"
+   }
   },
   {
    "key": "zd23641fe7",
    "name": "💕越南(直连)",
-   "type": 1,
-   "api": "https://vnzyz.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://vnzyz.com",
+     "https://www.vnzyz.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕越南(直连)"
+   }
   },
   {
    "key": "zf4c63b9bb",
    "name": "💕狼友会(直连)",
-   "type": 1,
-   "api": "https://api.lyhapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.lyhapi.com",
+     "https://www.api.lyhapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕狼友会(直连)"
+   }
   },
   {
    "key": "z1edae6dd2",
    "name": "★精品下(直连)",
-   "type": 1,
-   "api": "https://www.jingpinx.com//api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://jingpinx.com",
+     "https://www.jingpinx.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "★精品下(直连)"
+   }
   },
   {
    "key": "z4636e8459",
    "name": "★黄瓜(直连)",
-   "type": 1,
-   "api": "https://www.avre06.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://avre06.com",
+     "https://www.avre06.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "★黄瓜(直连)"
+   }
   },
   {
    "key": "z45d1cc560",
    "name": "💕色虎(直连)",
-   "type": 1,
-   "api": "https://apisesehuzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apisesehuzy.com",
+     "https://www.apisesehuzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "💕色虎(直连)"
+   }
   },
   {
    "key": "zcad526662",
    "name": "★奶香香(直连)",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://naixxzy.com",
+     "https://www.naixxzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "★奶香香(直连)"
+   }
   },
   {
    "key": "zdcd4fe4f91",
    "name": "★草榴(直连)",
-   "type": 1,
-   "api": "https://www.caoliuzyw.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://caoliuzyw.com",
+     "https://www.caoliuzyw.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "★草榴(直连)"
+   }
   },
   {
    "key": "za3640b080",
@@ -10405,40 +11916,72 @@
   {
    "key": "zc5cbdd658",
    "name": "辣椒(FQ)",
-   "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apilj.com",
+     "https://www.apilj.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "辣椒(FQ)"
+   }
   },
   {
    "key": "z0c81ac8ac",
    "name": "快av(FQ)",
-   "type": 1,
-   "api": "https://kuaiavzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kuaiavzy.com",
+     "https://www.kuaiavzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "快av(FQ)"
+   }
   },
   {
    "key": "zd8fb4a1ab1",
    "name": "量子",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "changeable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://cj.lziapi.com",
+     "https://www.cj.lziapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "量子"
+   }
   },
   {
    "key": "z118cdf3c61",
    "name": "非凡",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "changeable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://cj.ffzyapi.com",
+     "http://www.cj.ffzyapi.com"
+    ],
+    "api": "/api.php/provide/vod",
+    "name": "非凡"
+   }
   },
   {
    "key": "z2547d6ed4",
@@ -10456,19 +11999,35 @@
   {
    "key": "zec06182ba",
    "name": "奥斯卡",
-   "type": 1,
-   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://aosikazy.com",
+     "https://www.aosikazy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "奥斯卡"
+   }
   },
   {
    "key": "zbf4447e00",
    "name": "草帽",
-   "type": 1,
-   "api": "https://cmzy.top/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://cmzy.top",
+     "https://www.cmzy.top"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "草帽"
+   }
   },
   {
    "key": "z3f65ee9b5",
@@ -10490,8 +12049,8 @@
   {
    "key": "zf6e6ce5b8",
    "name": "成人06",
-   "type": 1,
-   "api": "http://apilj.com/api.php/provide/vod/at/json/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10503,13 +12062,21 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://apilj.com",
+     "http://www.apilj.com"
+    ],
+    "api": "/api.php/provide/vod/at/json/",
+    "name": "成人06"
+   }
   },
   {
    "key": "z028b8f274",
    "name": "成人07",
-   "type": 1,
-   "api": "http://91md.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10521,7 +12088,15 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://91md.me",
+     "http://www.91md.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人07"
+   }
   },
   {
    "key": "z75c7d6fef",
@@ -10612,8 +12187,8 @@
   {
    "key": "zfb1302941",
    "name": "成人18",
-   "type": 1,
-   "api": "https://apittzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10625,7 +12200,15 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://apittzy.com",
+     "https://www.apittzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人18"
+   }
   },
   {
    "key": "z0ee260156",
@@ -10698,8 +12281,8 @@
   {
    "key": "z40adc26a7",
    "name": "成人23",
-   "type": 1,
-   "api": "https://kkzy.me/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10711,13 +12294,21 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://kkzy.me",
+     "https://www.kkzy.me"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人23"
+   }
   },
   {
    "key": "z17c9c11e5",
    "name": "成人24",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10729,7 +12320,15 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://shayuapi.com",
+     "https://www.shayuapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人24"
+   }
   },
   {
    "key": "z08ab99c66",
@@ -10751,8 +12350,8 @@
   {
    "key": "z2ca17b0f41",
    "name": "成人26",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10764,13 +12363,21 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lbapi9.com",
+     "https://www.lbapi9.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人26"
+   }
   },
   {
    "key": "z8de8b8745",
    "name": "成人27",
-   "type": 1,
-   "api": "https://api.apilyzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
    "searchable": 1,
    "recordable": 0,
@@ -10782,59 +12389,123 @@
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
     "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
    },
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://api.apilyzy.com",
+     "https://www.api.apilyzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "成人27"
+   }
   },
   {
    "name": "黑木耳",
-   "type": 1,
-   "api": "https://www.heimuer.tv/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "note": "需要代理",
    "key": "z143bea4ab",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://heimuer.tv",
+     "https://www.heimuer.tv"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "黑木耳"
+   }
   },
   {
    "name": "海外",
-   "type": 1,
-   "api": "https://hw8.live/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "note": "需要代理",
    "key": "z974291a0d",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://hw8.live",
+     "https://www.hw8.live"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "海外"
+   }
   },
   {
    "name": "海外看资源",
-   "type": 1,
-   "api": "https://haiwaikan.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "note": "需要代理",
    "key": "z1f1376be8",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://haiwaikan.com",
+     "https://www.haiwaikan.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "海外看资源"
+   }
   },
   {
    "name": "紅牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "z2684dd68d",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://hongniuzy2.com",
+     "https://www.hongniuzy2.com"
+    ],
+    "api": "/api.php/provide/vod/from/hnm3u8/",
+    "name": "紅牛资源"
+   }
   },
   {
    "name": "量子云",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "ze63a38dec",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://cj.lziapi.com",
+     "https://www.cj.lziapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "量子云"
+   }
   },
   {
    "name": "39影視",
-   "type": 1,
-   "api": "https://www.39kan.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "ze1177517d",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://39kan.com",
+     "https://www.39kan.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "39影視"
+   }
   },
   {
    "name": "卧龙资源",
-   "type": 1,
-   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "zb93a65606",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://collect.wolongzyw.com",
+     "https://www.collect.wolongzyw.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "卧龙资源"
+   }
   },
   {
    "name": "金鹰资源",
@@ -10844,46 +12515,64 @@
    "parse": 0
   },
   {
-   "name": "光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-   "key": "zfc18899d9",
-   "parse": 0
-  },
-  {
-   "name": "U酷资源",
-   "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod/",
-   "key": "za6dfb370c",
-   "parse": 0
-  },
-  {
    "name": "樱花资源网",
-   "type": 1,
-   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "z4272e331a",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://m3u8.apiyhzy.com",
+     "https://www.m3u8.apiyhzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "樱花资源网"
+   }
   },
   {
    "name": "天空资源",
-   "type": 1,
-   "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "z4c2cb2a2d",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://m3u8.tiankongapi.com",
+     "https://www.m3u8.tiankongapi.com"
+    ],
+    "api": "/api.php/provide/vod/from/tkm3u8/",
+    "name": "天空资源"
+   }
   },
   {
    "name": "天空资源",
-   "type": 1,
-   "api": "http://api.tiankongapi.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "z5715bf08f",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "http://api.tiankongapi.com",
+     "http://www.api.tiankongapi.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "天空资源"
+   }
   },
   {
    "name": "飞速资源",
-   "type": 1,
-   "api": "https://www.feisuzy.com/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "zec744d79f",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://feisuzy.com",
+     "https://www.feisuzy.com"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "飞速资源"
+   }
   }
  ],
  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/GM.jar"
