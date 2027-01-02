@@ -1788,8 +1788,8 @@
   {
    "key": "vod_艾旦",
    "name": "艾旦影视1",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://gitlab.com/newrecha/tvbox/-/raw/main/jar/xyqxbpq.jar;md5;fd3cefc7302f3a39a442682f802b11e5",
    "categories": [
     "动作片",
@@ -1819,16 +1819,32 @@
     "影视解说",
     "直播"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "lovedan.net",
    "name": "艾旦影视2",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "vod_优酷",
@@ -2709,8 +2725,8 @@
   {
    "key": "zb329b278c",
    "name": "艾旦",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://gitlab.com/newrecha/tvbox/-/raw/main/jar/xyqxbpq.jar;md5;fd3cefc7302f3a39a442682f802b11e5",
    "categories": [
     "动作片",
@@ -2740,7 +2756,15 @@
     "影视解说",
     "直播"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "z358576116",
@@ -3356,11 +3380,19 @@
   {
    "key": "z552d78cce",
    "name": "艾旦影视",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "z0b029c6ac",
@@ -5332,8 +5364,8 @@
   {
    "key": "zc05c8f229",
    "name": "[採集]艾旦(浮水印廣告+圖壞)",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/xyqxbpq.jar",
    "searchable": 1,
    "quickSearch": 1,
@@ -5365,7 +5397,15 @@
     "影视解说",
     "直播"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "vod_索尼",

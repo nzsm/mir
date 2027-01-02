@@ -308,13 +308,21 @@
   {
    "key": "采集┃艾旦影视",
    "name": "采集┃🎬艾旦",
-   "type": 1,
+   "type": 3,
    "viewType": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "采集┃无水印",

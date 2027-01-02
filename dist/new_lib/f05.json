@@ -2996,12 +2996,20 @@
   {
    "key": "z6efb637ed",
    "name": "艾蛋影视",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "蜜桃AV",

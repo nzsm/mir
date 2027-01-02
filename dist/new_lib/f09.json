@@ -94,10 +94,18 @@
   },
   {
    "name": "艾旦影视|福利",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "key": "z068b05821",
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "name": "步步高资源|福利",

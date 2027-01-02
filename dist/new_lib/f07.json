@@ -5460,8 +5460,8 @@
   {
    "key": "z0440035d0",
    "name": "🧲｜艾旦｜高清◎秒播(浮水印廣告+圖壞)",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/xyqxbpq.jar",
    "searchable": 1,
    "quickSearch": 1,
@@ -5493,7 +5493,15 @@
     "影视解说",
     "直播"
    ],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "z43ac8418f",
@@ -10245,11 +10253,19 @@
   {
    "key": "zc9429517d",
    "name": "🔞lovedan艾旦",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/xc0126.jar",
    "filterable": 1,
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "zdeb33432c",
@@ -10705,12 +10721,20 @@
   {
    "key": "z21f0c7444",
    "name": "🔞艾蛋影视",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0
+   "parse": 0,
+   "ext": {
+    "candidates": [
+     "https://lovedan.net",
+     "https://www.lovedan.net"
+    ],
+    "api": "/api.php/provide/vod/",
+    "name": "艾旦"
+   }
   },
   {
    "key": "z3e4abb680",
