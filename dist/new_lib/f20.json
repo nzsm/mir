@@ -1,5 +1,5 @@
 {
- "name": "homeday仓（42站）",
+ "name": "homeday仓（41站）",
  "sites": [
   {
    "key": "z50201c03c",
@@ -132,8 +132,8 @@
   {
    "key": "爱坤",
    "name": "🛝爱坤┃采集🛝",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod?",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -165,15 +165,7 @@
     "日韩动漫",
     "爽文短剧"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://ikunzyapi.com",
-     "https://www.ikunzyapi.com"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "🛝爱坤┃采集🛝"
-   }
+   "parse": 0
   },
   {
    "key": "Wexemby",
@@ -290,15 +282,6 @@
    "searchable": 1,
    "changeable": 0,
    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/g_wex.jar"
-  },
-  {
-   "key": "ze46ee3024",
-   "name": "推送",
-   "type": 3,
-   "api": "csp_Push",
-   "searchable": 1,
-   "changeable": 0,
-   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
   },
   {
    "key": "zda96fe240",

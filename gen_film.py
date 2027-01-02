@@ -550,66 +550,14 @@ def build():
                 _fixn += 1
     print('[统一配包修正 %d 站]' % _fixn, flush=True)
 
-    # 6b4) 采集站转 poly 动态源：同一批站直连被 CF 拦时，改成 type3 + 通用脚本，
-    # 好处是失败静默返回空、不抛异常，且 ext.candidates 可以随时加备用域名
-    POLY = 'https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py'
-    _n_poly = 0
-    for _r in order:
-        for _s in _r['sites']:
-            if str(_s.get('type')) != '1':
-                continue
-            _ap = str(_s.get('api') or '').split('?')[0]
-            _i = _ap.find('/api.php/provide/vod')
-            if _i <= 0:
-                continue
-            _host = _ap[:_i].rstrip('/')
-            _path = _ap[_i:]
-            if not _path.startswith('/'):
-                _path = '/' + _path
-            _bare = _host.replace('://www.', '://')
-            _cands = []
-            for _c in (_bare, _bare.replace('://', '://www.')):
-                if _c not in _cands:
-                    _cands.append(_c)
-            _s['type'] = 3
-            _s['api'] = POLY
-            _s['ext'] = {'candidates': _cands, 'api': _path,
-                         'name': str(_s.get('name') or '')}
-            _n_poly += 1
-    print('[转 poly 动态源 %d 站]' % _n_poly, flush=True)
-
-    # 兜底纠正：历史库补入的站可能带着上一版拼错的脚本地址
-    _bad = '/dist/new_lib/dist/py/poly_dynamic.py'
-    _good = '/dist/py/poly_dynamic.py'
-    for _r in order:
-        for _s in _r['sites']:
-            _a = str(_s.get('api') or '')
-            if _bad in _a:
-                _s['api'] = _a.replace(_bad, _good)
-            _e = _s.get('ext')
-            if isinstance(_e, dict) and isinstance(_e.get('candidates'), list):
-                _c = []
-                for _x in _e['candidates']:
-                    if _x not in _c:
-                        _c.append(_x)
-                _e['candidates'] = _c
-
     # 6c) 落盘前兜底去重：历史补入的站可能和主库里的站是同一个（名字只差空格/竖线），
     # 同一个站出现两次会让播放器里看到两个一模一样的条目，只保留先出现的那份
     _seen = set()
     for r in order:
         out = []
         for s in r['sites']:
-            # 转 poly 后 api 都指向同一个脚本，必须把候选域名算进去，
-            # 否则同名但不同源站的采集站会被误判成同一个而合并掉
-            _ext = s.get('ext')
-            _ek = ''
-            if isinstance(_ext, dict) and _ext.get('candidates'):
-                _ek = '|'.join(str(x) for x in _ext['candidates'])
-            elif _ext:
-                _ek = str(_ext)[:120]
             kk = (norm_name(s.get('name')), norm_api(s.get('api')),
-                  str(s.get('jar') or ''), _ek)
+                  str(s.get('jar') or ''))
             if kk in _seen:
                 continue
             _seen.add(kk)

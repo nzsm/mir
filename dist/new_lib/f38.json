@@ -4,8 +4,8 @@
   {
    "key": "天涯",
    "name": "🍎天涯🔹蓝光",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -37,15 +37,7 @@
     "欧美综艺",
     "伦理"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://tyyszyapi.com",
-     "https://www.tyyszyapi.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "🍎天涯🔹蓝光"
-   }
+   "parse": 0
   }
  ],
  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/1.jar"

@@ -1902,8 +1902,8 @@
   {
    "key": "cj_奇异",
    "name": "📺奇异ᶜʲ[📺]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
@@ -1944,21 +1944,13 @@
     "港台动漫",
     "韩国动漫"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://iqiyizyapi.com",
-     "https://www.iqiyizyapi.com"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "📺奇异ᶜʲ[📺]"
-   }
+   "parse": 0
   },
   {
    "key": "cj_天堂",
    "name": "📺天堂ᶜʲ[📺]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -1992,21 +1984,13 @@
     "伦理片",
     "动画片"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "http://caiji.dyttzyapi.com",
-     "http://www.caiji.dyttzyapi.com"
-    ],
-    "api": "/api.php/provide/vod/from/dyttm3u8/at/json/",
-    "name": "📺天堂ᶜʲ[📺]"
-   }
+   "parse": 0
   },
   {
    "key": "cj_金蝉",
    "name": "📺金蝉ᶜʲ[📺]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
@@ -2019,21 +2003,13 @@
     "纪录片",
     "短剧"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://zy.jinchancaiji.com",
-     "https://www.zy.jinchancaiji.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "📺金蝉ᶜʲ[📺]"
-   }
+   "parse": 0
   },
   {
    "key": "z742409ffa",
    "name": "极速采集┃有广",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://jszyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -2060,21 +2036,13 @@
     "日本动漫",
     "欧美动漫"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://jszyapi.com",
-     "https://www.jszyapi.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "极速采集┃有广"
-   }
+   "parse": 0
   },
   {
    "key": "z420826a83",
    "name": "快车采集┃有广",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://caiji.kczyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -2103,21 +2071,13 @@
     "港台综艺",
     "欧美综艺"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://caiji.kczyapi.com",
-     "https://www.caiji.kczyapi.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "快车采集┃有广"
-   }
+   "parse": 0
   },
   {
    "key": "z7f81ee02d",
    "name": "量子采集┃有广",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -2147,21 +2107,13 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://cj.lziapi.com",
-     "https://www.cj.lziapi.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "量子采集┃有广"
-   }
+   "parse": 0
   },
   {
    "key": "zff5cead2a",
    "name": "非凡采集┃有广",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "http://api.ffzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -2191,15 +2143,7 @@
     "日韩综艺",
     "欧美综艺"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "http://api.ffzyapi.com",
-     "http://www.api.ffzyapi.com"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "非凡采集┃有广"
-   }
+   "parse": 0
   },
   {
    "key": "次元城动画",
@@ -3052,20 +2996,12 @@
   {
    "key": "z6efb637ed",
    "name": "艾蛋影视",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod",
    "searchable": 1,
    "changeable": 1,
    "categories": [],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://lovedan.net",
-     "https://www.lovedan.net"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "艾蛋影视"
-   }
+   "parse": 0
   },
   {
    "key": "蜜桃AV",
@@ -3931,8 +3867,8 @@
   {
    "key": "z7db6e3377",
    "name": "帅帅的真爱",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://naixxzy.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
    "categories": [
@@ -3958,21 +3894,13 @@
     "女同性恋",
     "VR视角"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://naixxzy.com",
-     "https://www.naixxzy.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "帅帅的真爱"
-   }
+   "parse": 0
   },
   {
    "key": "z43b9c0eb6",
    "name": "帅帅的奉献",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://www.xxibaozyw.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -4005,15 +3933,7 @@
     "AI换脸",
     "AV解说"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://xxibaozyw.com",
-     "https://www.xxibaozyw.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "帅帅的奉献"
-   }
+   "parse": 0
   },
   {
    "key": "6",
@@ -4171,36 +4091,20 @@
   {
    "key": "❤乐播资源",
    "name": "❤乐播资源",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://lbapi9.com",
-     "https://www.lbapi9.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "❤乐播资源"
-   }
+   "parse": 0
   },
   {
    "key": "❤番号资源",
    "name": "❤番号资源",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "http://fhapi9.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "http://fhapi9.com",
-     "http://www.fhapi9.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "❤番号资源"
-   }
+   "parse": 0
   },
   {
    "key": "❤AIvin",
@@ -4684,8 +4588,8 @@
   {
    "key": "丝袜3u8",
    "name": "🔞丝袜🇨🇳",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://www.siwazyw.tv/api.php/provide/vod/at/json/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -4696,15 +4600,7 @@
     "美女主播",
     "国产自拍"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://siwazyw.tv",
-     "https://www.siwazyw.tv"
-    ],
-    "api": "/api.php/provide/vod/at/json/",
-    "name": "🔞丝袜🇨🇳"
-   }
+   "parse": 0
   },
   {
    "api": "https://learnpython.ggff.net/HLBTY",
@@ -4733,73 +4629,41 @@
   {
    "key": "黄色仓库|AV",
    "name": "🍊黄色仓库｜🔞",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://hsckzy.vip/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://hsckzy.vip",
-     "https://www.hsckzy.vip"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "🍊黄色仓库｜🔞"
-   }
+   "parse": 0
   },
   {
    "key": "桃花资源|AV",
    "name": "🍊桃花资源｜🔞",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://thzy1.me/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://thzy1.me",
-     "https://www.thzy1.me"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "🍊桃花资源｜🔞"
-   }
+   "parse": 0
   },
   {
    "key": "乐播资源|AV",
    "name": "🍊乐播资源｜🔞",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 0,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://lbapi9.com",
-     "https://www.lbapi9.com"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "🍊乐播资源｜🔞"
-   }
+   "parse": 0
   },
   {
    "key": "z234ab817f",
    "name": "🍊91麻豆｜🔞(梯子)",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://91md.me/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://91md.me",
-     "https://www.91md.me"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "🍊91麻豆｜🔞(梯子)"
-   }
+   "parse": 0
   },
   {
    "key": "wg_supjav_GM",
@@ -4891,22 +4755,14 @@
   {
    "key": "😍爱奇采集",
    "name": "😍爱奇采集",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "playerType": 2,
    "changeable": 1,
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://iqiyizyapi.com",
-     "https://www.iqiyizyapi.com"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "😍爱奇采集"
-   }
+   "parse": 0
   },
   {
    "key": "采集合集",
@@ -5663,8 +5519,8 @@
   {
    "key": "z94d9e2594",
    "name": "📱天堂网ᶜʲ┃采集",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -5698,21 +5554,13 @@
     "港台动漫",
     "动画片"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "http://caiji.dyttzyapi.com",
-     "http://www.caiji.dyttzyapi.com"
-    ],
-    "api": "/api.php/provide/vod/from/dyttm3u8/at/json/",
-    "name": "📱天堂网ᶜʲ┃采集"
-   }
+   "parse": 0
   },
   {
    "key": "无水印网",
    "name": "📱水源网ᶜʲ┃采集",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": "https://api.wsyzy.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -5749,15 +5597,7 @@
     "欧美动漫",
     "港台动漫"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     "https://api.wsyzy.net",
-     "https://www.api.wsyzy.net"
-    ],
-    "api": "/api.php/provide/vod",
-    "name": "📱水源网ᶜʲ┃采集"
-   }
+   "parse": 0
   },
   {
    "key": "py_稀饭",
@@ -8625,8 +8465,8 @@
   {
    "key": "qc555",
    "name": "💥龙马💥",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/nzsm/mir/main/dist/py/poly_dynamic.py",
+   "type": 1,
+   "api": " http://jhysj.jiaheyy.top/api.php/provide/vod/",
    "playurl": "json:https://kx.zyzqcb.cc/api/?key=df8bfba9c7ce22ff751465ec8cb73623&url=",
    "categories": [
     "电视剧",
@@ -8638,15 +8478,7 @@
     "短剧",
     "记录片"
    ],
-   "parse": 0,
-   "ext": {
-    "candidates": [
-     " http://jhysj.jiaheyy.top",
-     " http://www.jhysj.jiaheyy.top"
-    ],
-    "api": "/api.php/provide/vod/",
-    "name": "💥龙马💥"
-   }
+   "parse": 0
   },
   {
    "key": "测试v4",
