@@ -1,5 +1,5 @@
 {
- "name": "宝盒仓（584站）",
+ "name": "宝盒仓（575站）",
  "sites": [
   {
    "key": "js豆瓣1",
@@ -407,15 +407,6 @@
    "filterable": 1
   },
   {
-   "key": "桃子┃影视",
-   "name": "桃子┃影视",
-   "type": 3,
-   "api": "csp_Taozi",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "笙歌┃影视",
    "name": "笙歌┃影视",
    "type": 3,
@@ -429,15 +420,6 @@
    "name": "全网┃影视",
    "type": 3,
    "api": "csp_Quanwk",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "最新┃影视",
-   "name": "最新┃影视",
-   "type": 3,
-   "api": "csp_Zx1080",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -594,20 +576,6 @@
    "name": "搜索┃弹幕",
    "type": 3,
    "api": "csp_PanSearch",
-   "searchable": 1,
-   "filterable": 0,
-   "changeable": 1,
-   "ext": {
-    "token": "http://127.0.0.1:9978/file/TVBox/tok.txt",
-    "danmu": true
-   },
-   "jar": "https://gitee.com/juanxiao/bh/raw/master/dm.jar"
-  },
-  {
-   "key": "云云弹幕",
-   "name": "云搜┃搜索",
-   "type": 3,
-   "api": "csp_Upys",
    "searchable": 1,
    "filterable": 0,
    "changeable": 1,
@@ -5715,60 +5683,12 @@
    "quickSearch": 1
   },
   {
-   "key": "小米眼镜",
-   "name": "眼镜｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_AppYanjing"
-  },
-  {
-   "key": "小米米兔",
-   "name": "米兔｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_MiTuApp"
-  },
-  {
-   "key": "小米麻花",
-   "name": "麻花｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_MaHuaApp"
-  },
-  {
    "key": "小米电影",
    "name": "电影｜APP",
    "type": 3,
    "searchable": 1,
    "quickSearch": 1,
    "api": "csp_MovieApp"
-  },
-  {
-   "key": "小米兄弟",
-   "name": "兄弟｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_XiongDiApp"
-  },
-  {
-   "key": "小米小猫",
-   "name": "小猫｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_XiaoMaoApp"
-  },
-  {
-   "key": "小米良人",
-   "name": "良人｜APP",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "api": "csp_LiangRenApp"
   },
   {
    "key": "西瓜视频",

@@ -171,6 +171,53 @@ OWNER_ZH = {
 _LEGACY_CACHE = {}
 
 
+_JAR_CLS = None
+
+
+def jar_classes():
+    """所有引擎 jar 里实际存在的 spider 类名集合（带缓存，jar 目录变了才重扫）。
+    类名站（csp_XXX）靠 jar 里同名类工作；类不存在时播放器加载失败会退回网页模式，
+    抓到的是源站首页——源站若已停服就会弹出作者的“跑路公告”，看着像我们坏了。"""
+    global _JAR_CLS
+    if _JAR_CLS is not None:
+        return _JAR_CLS
+    cache = os.path.join(DIST, 'jar_classes.json')
+    jd = JAR_DIR
+    newest = 0
+    for f in glob.glob(os.path.join(jd, '*.jar')):
+        try:
+            newest = max(newest, os.path.getmtime(f))
+        except Exception:
+            pass
+    if os.path.exists(cache):
+        try:
+            c = json.load(open(cache, encoding='utf-8'))
+            if float(c.get('mtime') or 0) >= newest and c.get('classes'):
+                _JAR_CLS = set(c['classes'])
+                return _JAR_CLS
+        except Exception:
+            pass
+    got = set()
+    for f in sorted(glob.glob(os.path.join(jd, '*.jar'))):
+        try:
+            with zipfile.ZipFile(f) as z:
+                for n in z.namelist():
+                    if not n.endswith('.dex'):
+                        continue
+                    b = z.read(n)
+                    for m in re.finditer(rb'Lcom/github/catvod/spider/([A-Za-z0-9_$]+);', b):
+                        got.add(m.group(1).decode('ascii', 'ignore'))
+        except Exception:
+            continue
+    _JAR_CLS = got
+    try:
+        json.dump({'mtime': newest, 'classes': sorted(got)},
+                  open(cache, 'w', encoding='utf-8'), ensure_ascii=False)
+    except Exception:
+        pass
+    return got
+
+
 def build_legacy_names():
     """老仓名表：keep2.json 里记录了 film_lib 每个仓文件对应的中文仓名。
     用户是按这些中文名在播放器里认仓的（🔥关注公众号乐哥影视、🎃旺旺秒播…），
@@ -341,14 +388,21 @@ def build():
     print('[4 历史补入完成]', flush=True)
     # 6) 影视分仓（历史保留站不参与分仓，单独成仓）
     legacy = _LEGACY_CACHE or build_legacy_names()
+    JAR_CLS = jar_classes()
+    print('[引擎类名 %d 个]' % len(JAR_CLS), flush=True)
     groups = OrderedDict()
     for r in film:
         if r['owner'] == '_history':
             continue
         s = r['site']
-        gname = legacy.get((norm_name(s.get('name')), norm_api(s.get('api'))))
-        if not gname:
-            gname = OWNER_ZH.get(r['owner']) or clean_name(r['cfg'])
+        # 类名站先查引擎有没有这个类：缺类的单独隔离，免得它在主仓里点开就是网页嗅探/公告页
+        _api = str(s.get('api') or '')
+        if _api.startswith('csp_') and _api[4:] not in JAR_CLS:
+            gname = '⛔引擎缺失·待补（点开无法加载）'
+        else:
+            gname = legacy.get((norm_name(s.get('name')), norm_api(s.get('api'))))
+            if not gname:
+                gname = OWNER_ZH.get(r['owner']) or clean_name(r['cfg'])
         gk = (gname or clean_name(r['cfg']),)
         groups.setdefault(gk, []).append(r)
     # 每个上游仓单独成一条多仓条目（仓名沿用上游原名+站数），不合并成“综合合集”：
@@ -370,8 +424,10 @@ def build():
             seen_nm[nm] = 1
         order.append({'nm': nm, 'sites': keep, 'shell': shell, 'spider': sp or None})
     # 干净仓在前（站多的靠前），带壳仓统一排最后
-    g0 = sorted([g for g in order if not g['shell']], key=lambda x: -len(x['sites']))
-    g1 = sorted([g for g in order if g['shell']], key=lambda x: -len(x['sites']))
+    def _rank(g):
+        return (2 if g['nm'].startswith('⛔') else 0, -len(g['sites']))
+    g0 = sorted([g for g in order if not g['shell']], key=_rank)
+    g1 = sorted([g for g in order if g['shell']], key=_rank)
     # 超大仓切片：单仓几千站播放器加载会卡，按 ≤900 站切块，仓名保留原名加序号
     def _slice(gs):
         out = []
@@ -492,13 +548,28 @@ def build():
                     n += 1
                 st['key'] = k
             _uk.add(k)
+    # 6e) 落盘前按 key 去重：同一个站点对象可能同时挂在白名单仓和原仓里，
+    # 共享对象会让同一个 key 被写进两个仓，播放器看到两条一样的记录
+    # 网盘站只走网盘入口，影视入口里重复出现的同一站要去掉（同一个 key 会显示成两条）
+    _wr = set(str((x.get('site') or x).get('key') or '') for x in nd)
+    for r in order:
+        keep2 = []
+        for st in r['sites']:
+            k = str(st.get('key') or '')
+            if k in _wr:
+                continue
+            _wr.add(k)
+            keep2.append(st)
+        r['sites'] = keep2
+    order = [r for r in order if r['sites']]
     # 7) 落盘
     os.makedirs(LIB, exist_ok=True)
     for f in glob.glob(os.path.join(LIB, '*.json')):
         os.remove(f)
     urls, final = [], []
     for i, r in enumerate(order, 1):
-        nm = tag(('带壳 · ' if r['shell'] else '') + r['nm'], len(r['sites']))
+        _pfx = '' if str(r['nm']).startswith('⛔') else ('带壳 · ' if r['shell'] else '')
+        nm = tag(_pfx + r['nm'], len(r['sites']))
         obj = {'name': nm, 'sites': r['sites']}
         if r.get('spider'):
             fsp = fix_jar(r['spider'])

@@ -1,5 +1,5 @@
 {
- "name": "自用仓（1660站）",
+ "name": "自用仓（1628站）",
  "sites": [
   {
    "key": "酷我-4",
@@ -16545,17 +16545,6 @@
    }
   },
   {
-   "key": "z6b631e324",
-   "name": "🍀Seed┃4K",
-   "type": 3,
-   "api": "csp_SeedHubGuard",
-   "jar": "https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/-YmSv1q9.png;md5;d6c550913a69efc65f8781b51cbf3de8",
-   "quickSearch": 1,
-   "changeable": 1,
-   "filterable": 1,
-   "timeout": 25
-  },
-  {
    "key": "kf",
    "name": "🍫咖啡┃App",
    "type": 3,
@@ -26302,28 +26291,6 @@
    }
   },
   {
-   "key": "TGDouban",
-   "name": "TG豆瓣",
-   "type": 3,
-   "api": "csp_TGDouban",
-   "timeout": 120,
-   "ext": {
-    "token": "./lib/tokenm.json",
-    "json": "./lib/tgsearch.json",
-    "keywords": "名称,片名,推荐",
-    "tgsearch_url": "http://127.0.0.1:10199",
-    "tgsearch_media_url": "http://127.0.0.1:10199",
-    "channellist": "tgsearchers,leoziyuan,ucpanpan,pan123pan,zyfb123,zyzhpd123,xx123pan,tianyi_pd2,tianyirigeng,tyypzhpd,cloudtianyi,kuakeclound,ydypzyfx,clouddriveresources,NewQuark,New_Sharing,alypzyhzq|1000,Mbox115|1000,shares_115|1000,wanwansubchat|1000",
-    "proxy": "noproxy",
-    "douban": "./lib/douban.json",
-    "danmu": true
-   },
-   "style": {
-    "type": "rect",
-    "ratio": 0.7
-   }
-  },
-  {
    "key": "zcfbd993e0",
    "name": "Youtube",
    "type": 3,
@@ -27992,12 +27959,6 @@
    "ext": "https://gitee.com/fengdoudev/tv/raw/master/js/百忙无果[官].js"
   },
   {
-   "key": "提醒",
-   "api": "csp_Douban2",
-   "name": "仅用作学习交流使用，请于24小时之内进行清除",
-   "type": 3
-  },
-  {
    "key": "测试",
    "name": "应用|更新",
    "type": 3,
@@ -28005,36 +27966,11 @@
    "ext": "aHR0cHM6Ly84OTI0LmtzdG9yZS5zcGFjZS9odWJhbi9tYXJrLmpzb24="
   },
   {
-   "key": "设置",
-   "name": "网弹|新设置",
-   "type": 3,
-   "api": "csp_HBconfig"
-  },
-  {
-   "key": "oid设置",
-   "name": "网弹|旧设置",
-   "type": 3,
-   "api": "csp_HBset"
-  },
-  {
-   "key": "聚合",
-   "name": "聚合|在线",
-   "type": 3,
-   "api": "csp_HBlive"
-  },
-  {
    "key": "静月",
    "name": "养生|京城",
    "type": 3,
    "api": "./lib/drpy2.min.js",
    "ext": "./lib/养生.js"
-  },
-  {
-   "key": "盼盼",
-   "name": "虎翼|盼盼",
-   "type": 3,
-   "playerType": 2,
-   "api": "csp_HBhaiM"
   },
   {
    "key": "小猫",
@@ -28105,123 +28041,11 @@
    "api": "csp_Jianpian"
   },
   {
-   "key": "风神",
-   "name": "风神|弹幕",
-   "type": 3,
-   "api": "csp_HBv1Class",
-   "ext": "DyoqWQInJUMuGFdINDU2AQMoEEAuDFdLDRtJAwMGWR8DJjhENFAqWC0CLgYDOQIADA82Ey0CJgMAMldLCzFBAQIoAwAGKQYB"
-  },
-  {
-   "key": "0°",
-   "name": "0°|弹幕",
-   "type": 3,
-   "api": "csp_HBlingDu"
-  },
-  {
-   "key": "演员",
-   "name": "演员|弹幕",
-   "type": 3,
-   "api": "csp_HBmoou",
-   "ext": "DyoqWQInJUMuGFcDDFApHDsCPgUGUyhENBtNAzgWUEg="
-  },
-  {
-   "key": "z7d85e0c53",
-   "name": "橘子|弹幕",
-   "type": 3,
-   "api": "csp_HBmoou",
-   "ext": "DyoqWQInJUMuGFdZDwwuXwA8XUUAUi9HJxs1AwAnOkUBKSMHIhtBXQABPkMDMlsBDFE5HygWJR9XEANoWwNKOCgWJR8sIlpIIgg5AygWJUc7NT8FIw89WiwoIUEvJjhdNA81XCgWJR87GwUEIDYfEC8CLQ84NQkDNA8uAjsuVUg="
-  },
-  {
-   "key": "z40c62f521",
-   "name": "趣看|弹幕",
-   "type": 3,
-   "api": "csp_HBmoou",
-   "ext": "DyoqWQInJUMuGFcCClEbHAI3Pg0GNhpZDAtNAzgWUEg="
-  },
-  {
-   "key": "HBqwKan",
-   "name": "全网|弹幕",
-   "type": 3,
-   "api": "csp_HBqwKan"
-  },
-  {
-   "key": "csp_HBhcShun",
-   "name": "蝴蝶|弹幕",
-   "type": 3,
-   "api": "csp_HBhcShun"
-  },
-  {
    "key": "磁力",
    "name": "6V|弹幕",
    "type": 3,
    "api": "csp_Xb6v",
    "ext": "0"
-  },
-  {
-   "key": "zd157dedee",
-   "name": "美剧|低端",
-   "type": 3,
-   "api": "csp_HBdiDuan"
-  },
-  {
-   "key": "旺旺",
-   "name": "旺旺|弹幕",
-   "type": 3,
-   "api": "csp_HBwwgg"
-  },
-  {
-   "key": "酷浪",
-   "name": "酷浪|弹幕",
-   "type": 3,
-   "api": "csp_HBtiantian",
-   "ext": "http://v.lkuys.cn/"
-  },
-  {
-   "key": "4Kav",
-   "name": "4Kav|弹幕",
-   "type": 3,
-   "api": "csp_HB4kav",
-   "playerType": 2
-  },
-  {
-   "key": "jarcai",
-   "name": "文才|弹幕",
-   "type": 3,
-   "api": "csp_Wcai",
-   "ext": "https://www.gs4x7nq4.com"
-  },
-  {
-   "key": "z3ed42340e",
-   "name": "星河|弹幕",
-   "type": 3,
-   "api": "csp_HBgetapp",
-   "ext": "eyJob3N0IjoiaHR0cDovLzEyMS42Mi4yMi4yMDQ6OTg3Ni8iLCJrZXkiOiJaalZsTW5SNE5UTjVhM0EyY3pKak9RPT0iLCJpdiI6IlpqVmxNblI0TlRONWEzQTJjekpqT1E9PSIsInR5cGVJZHMiOlsiMSIsIjIiLCIzIiwiNCJdLCJ0eXBlTmFtZXMiOlsi55S15b2xIiwi55S16KeG5YmnIiwi5Yqo5ryrIiwi57u86Im6Il19"
-  },
-  {
-   "key": "追追",
-   "name": "追追|弹幕",
-   "type": 3,
-   "api": "csp_Wcai",
-   "ext": "https://zjuys.com/"
-  },
-  {
-   "key": "风铃",
-   "name": "风铃|动漫",
-   "type": 3,
-   "api": "csp_HBfling"
-  },
-  {
-   "key": "z4c6423030",
-   "name": "土豆|搜索",
-   "type": 3,
-   "api": "csp_HBtdou"
-  },
-  {
-   "key": "米饭2",
-   "name": "米饭|弹幕",
-   "type": 3,
-   "api": "csp_HBgetapp",
-   "ext": "eyJob3N0IjoiaHR0cDovL2dldC5vcGVuLm1pZnVuLm9yZy8iLCJrZXkiOiJSMFZVVFVsR1ZVNUhSVWxOU1VaVlRnPT0iLCJpdiI6IlIwVlVUVWxHVlU1SFJVbE5TVVpWVGc9PSJ9"
   },
   {
    "key": "dmmiku",
@@ -28234,27 +28058,6 @@
    "name": "体育|实时",
    "type": 3,
    "api": "csp_Kanqiu"
-  },
-  {
-   "key": "搜素1",
-   "name": "影搜|忧思",
-   "type": 3,
-   "api": "csp_HByingSo",
-   "ext": "1"
-  },
-  {
-   "key": "搜素2",
-   "name": "影搜|夸壳",
-   "type": 3,
-   "api": "csp_HByingSo",
-   "ext": "2"
-  },
-  {
-   "key": "搜素4",
-   "name": "影搜|度娘",
-   "type": 3,
-   "api": "csp_HByingSo",
-   "ext": "4"
   },
   {
    "key": "z116a69230",
@@ -28295,12 +28098,6 @@
     "分类url": "https://ikan234.com/list/{cateId}-{catePg}.html",
     "分类": "电视剧$2#电影$1#动漫$4#短剧$5#综艺$3"
    }
-  },
-  {
-   "key": "专用",
-   "name": "测试|专用",
-   "type": 3,
-   "api": "csp_HBxLei8"
   },
   {
    "key": "z43438b82b",
@@ -28352,12 +28149,6 @@
    "name": "三秋 • APP",
    "type": 3,
    "api": "csp_App3Q"
-  },
-  {
-   "key": "马猴影视",
-   "name": "马猴 • APP",
-   "type": 3,
-   "api": "csp_AppMH"
   },
   {
    "key": "z7acf0d5e0",
@@ -28857,28 +28648,6 @@
    "timeout": 60
   },
   {
-   "key": "笒鬼短剧",
-   "name": "笒鬼 • 短剧",
-   "type": 3,
-   "api": "csp_CenguiDJ",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "genre": "shortdrama"
-  },
-  {
-   "key": "好看短剧",
-   "name": "好看 • 短剧",
-   "type": 3,
-   "api": "csp_HaokanDJ",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "genre": "shortdrama"
-  },
-  {
    "key": "z80617b0b6",
    "name": "星芽 • 短剧",
    "type": 3,
@@ -29170,15 +28939,6 @@
    "name": "瓜子 • 体育",
    "type": 3,
    "api": "csp_GuaziTY",
-   "style": {
-    "type": "list"
-   }
-  },
-  {
-   "key": "咖啡体育",
-   "name": "咖啡 • 体育",
-   "type": 3,
-   "api": "csp_KafeiTY",
    "style": {
     "type": "list"
    }

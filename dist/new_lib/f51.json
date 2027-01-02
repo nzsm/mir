@@ -1,37 +1,11 @@
 {
- "name": "带壳 · 豆瓣推荐（5站）",
+ "name": "带壳 · 雷鲸（明文引擎）（4站）",
  "sites": [
   {
-   "key": "za184b7165",
-   "name": "豆瓣｜推荐",
+   "key": "z211dad929",
+   "name": "雷鲸｜4K",
    "type": 3,
-   "api": "csp_DoubanFishGuard",
-   "indexs": 1,
-   "searchable": 0,
-   "filterable": 1,
-   "ext": "./json/douban.json"
-  },
-  {
-   "key": "za7c1c5e07",
-   "name": "立播｜4K",
-   "type": 3,
-   "api": "csp_LibvioFishGuard",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://www.libvio.in",
-     "https://www.libvio.la",
-     "https://www.libvio.site",
-     "https://www.libvio.mov"
-    ]
-   }
-  },
-  {
-   "key": "z0dd9e4bd6",
-   "name": "夸父｜4K",
-   "type": 3,
-   "api": "csp_FishKFFishGuard",
+   "api": "csp_PanWebShareCloudLJ",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -40,34 +14,52 @@
     "type": "list",
     "ratio": 1.433
    },
-   "ext": {
-    "site": [
-     "https://www.kfjwzz.com"
-    ],
-    "cookie": ""
-   }
+   "ext": "./json/lj.json"
   },
   {
-   "key": "z528eb9b51",
-   "name": "文件｜浏览",
+   "key": "ze58e62749",
+   "name": "海绵｜4K",
    "type": 3,
-   "api": "csp_LocalFishGuard",
-   "searchable": 0,
-   "changeable": 0,
-   "indexs": 0,
-   "style": {
-    "type": "list"
-   }
-  },
-  {
-   "key": "z13bc04bb5",
-   "name": "摸鱼｜媒体库",
-   "type": 3,
-   "api": "csp_FishDriveFishGuard",
-   "indexs": 0,
+   "api": "csp_PanWebShareCloudHM",
    "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/fishdrive.json"
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "ext": "./json/hm.json"
+  },
+  {
+   "key": "Pan1",
+   "name": "123｜4K",
+   "type": 3,
+   "api": "csp_PanWebShareCloud123",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "ext": "./json/pan1.json"
+  },
+  {
+   "key": "zb17feb7a6",
+   "name": "夸父｜4K",
+   "type": 3,
+   "api": "csp_PanWebShareCloudKF",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "ext": "./json/kf.json"
   }
  ],
  "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
