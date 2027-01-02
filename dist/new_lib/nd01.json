@@ -1,5 +1,5 @@
 {
- "name": "其他网盘（300站）",
+ "name": "其他网盘（326站）",
  "sites": [
   {
    "key": "MyPan",
@@ -2418,6 +2418,17 @@
    "timeout": 60
   },
   {
+   "key": "z8214211ba",
+   "name": "👁️Alist┃DIY👁️",
+   "type": 3,
+   "api": "csp_AListGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/%E7%8E%8B%E4%BA%8C%E5%B0%8F/spider.jar"
+  },
+  {
    "key": "MyUcPan",
    "name": "💓我的┃UC💓‍",
    "type": 3,
@@ -2659,6 +2670,137 @@
    "jar": "https://daili.korice.eu.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar;md5;988ca838860b1f359a048e2b177cd8a0"
   },
   {
+   "key": "z8214211ba1",
+   "name": "👁️Alist┃DIY👁️",
+   "type": 3,
+   "api": "csp_AListGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/王二小/spider.jar"
+  },
+  {
+   "key": "z292dcec15",
+   "name": "💓我的┃UC💓‍",
+   "type": 3,
+   "api": "csp_MyUcPanGuard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/王二小/spider.jar"
+  },
+  {
+   "key": "z9ac24287e",
+   "name": "💓我的┃天翼💓‍",
+   "type": 3,
+   "api": "csp_MyPan189Guard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/王二小/spider.jar"
+  },
+  {
+   "key": "z0a28f07b3",
+   "name": "💓我的┃115💓‍",
+   "type": 3,
+   "api": "csp_MyPan115Guard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/王二小/spider.jar"
+  },
+  {
+   "key": "zfbd1025dc",
+   "name": "🗂我的云盘┃我配置",
+   "type": 3,
+   "api": "csp_MyDriveGuard",
+   "changeable": 0,
+   "indexs": 0,
+   "searchable": 1,
+   "style": {
+    "type": "oval"
+   },
+   "ext": {
+    "Cloud-drive": "http://127.0.0.1:9978/file/TVBox/Cloud-drive.txt"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/饭太硬/spider.jar"
+  },
+  {
+   "key": "z4713ab833",
+   "name": "🎈聚盘搜┃四盘",
+   "type": 3,
+   "api": "csp_S_zpsGuard",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "siteUrl": "http://42.194.240.43:8888/"
+   },
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/饭太硬/spider.jar"
+  },
+  {
+   "key": "zfaa12982a1",
+   "name": "UC｜网盘",
+   "type": 3,
+   "api": "csp_PanUC",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/潇洒/spider.jar"
+  },
+  {
+   "key": "z2b7c51a471",
+   "name": "百度｜网盘",
+   "type": 3,
+   "api": "csp_PanBaidu",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/潇洒/spider.jar"
+  },
+  {
+   "key": "zb5a74ddbc1",
+   "name": "盘搜｜搜索",
+   "type": 3,
+   "api": "csp_PanSou",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/潇洒/spider.jar"
+  },
+  {
+   "key": "zec2e1c1ef1",
+   "name": "天翼｜搜索",
+   "type": 3,
+   "api": "csp_TianYiSou",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "timeout": 60,
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/潇洒/spider.jar"
+  },
+  {
    "key": "zea04dbc37",
    "name": "⚙️网盘｜Cookie配置 测试完请自行删除",
    "type": 3,
@@ -2711,6 +2853,39 @@
     "ucCookie": "",
     "quarkCookie": ""
    },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/小米/spider.jar"
+  },
+  {
+   "key": "zc1ef2e3b9",
+   "name": "☁✨️蜡笔4K｜网盘",
+   "type": 3,
+   "quickSearch": 1,
+   "changeable": "0",
+   "timeout": 15,
+   "api": "csp_Duopan",
+   "filterable": 1,
+   "ext": {
+    "site_urls": [
+     "http://xiaocge.fun",
+     "http://feimo.fun",
+     "http://www.labi88.sbs",
+     "http://fmao.site",
+     "http://fmao.shop",
+     "http://xiaocgege.shop",
+     "http://www.xiaocgege.shop"
+    ],
+    "url_key": "Duopan4"
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/小米/spider.jar"
+  },
+  {
+   "key": "ze8a9c883f",
+   "name": "🔍米搜｜盘搜",
+   "type": 3,
+   "timeout": 12,
+   "searchable": 1,
+   "quickSearch": 0,
+   "api": "csp_MiSou",
    "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/小米/spider.jar"
   },
   {
@@ -3447,6 +3622,24 @@
    "ext": "https://luluai-zvcwv.run.goorm.io/txt/py/py_alist.py"
   },
   {
+   "key": "z51306d67b1",
+   "name": "AList",
+   "type": 3,
+   "api": "csp_AList",
+   "searchable": 1,
+   "filterable": 1,
+   "ext": "9T$https://drive.9t.ee#木偶$https://www.kugutsu.ml"
+  },
+  {
+   "key": "z51306d67b2",
+   "name": "AList",
+   "type": 3,
+   "api": "csp_AList",
+   "searchable": "1",
+   "ext": "https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json",
+   "jar": "https://agit.ai/138001380000/MHQTV/raw/branch/master/jar/ts1129.jar"
+  },
+  {
    "key": "z77bb220ce",
    "name": "盘搜",
    "type": 3,
@@ -3572,6 +3765,37 @@
    "changeable": 0
   },
   {
+   "key": "zfbd1025dc1",
+   "name": "🗂我的云盘┃我配置",
+   "type": 3,
+   "api": "csp_MyDriveGuard",
+   "changeable": 0,
+   "indexs": 0,
+   "searchable": 1,
+   "style": {
+    "type": "oval"
+   },
+   "ext": {
+    "Cloud-drive": "http://127.0.0.1:9978/file/TVBox/Cloud-drive.txt"
+   }
+  },
+  {
+   "key": "z4713ab8331",
+   "name": "🎈聚盘搜┃四盘",
+   "type": 3,
+   "api": "csp_S_zpsGuard",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "siteUrl": "http://107.173.211.148/"
+   },
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
    "key": "FishPs",
    "name": "鱼鱼｜盘搜",
    "type": 3,
@@ -3620,6 +3844,42 @@
    "quickSearch": 0,
    "filterable": 0,
    "ext": "./ext/2.txt"
+  },
+  {
+   "key": "z292dcec151",
+   "name": "💓我的┃UC💓‍",
+   "type": 3,
+   "api": "csp_MyUcPanGuard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "z9ac24287e1",
+   "name": "💓我的┃天翼💓‍",
+   "type": 3,
+   "api": "csp_MyPan189Guard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "z0a28f07b31",
+   "name": "💓我的┃115💓‍",
+   "type": 3,
+   "api": "csp_MyPan115Guard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   }
   },
   {
    "key": "za6bd016b5",
@@ -4112,6 +4372,36 @@
    }
   },
   {
+   "key": "z2afa10bf0",
+   "name": "⬇️【网盘类先扫码】⬇️",
+   "type": 3,
+   "api": "csp_DoubanGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "./lib/douban.json"
+  },
+  {
+   "key": "ze8714d8211",
+   "name": "🥇Alist┃DIY🥇",
+   "type": 3,
+   "api": "csp_AListGuard",
+   "searchable": 1,
+   "changeable": 0
+  },
+  {
+   "key": "z5a5bd8e461",
+   "name": "💓我的┃115💓‍",
+   "type": 3,
+   "api": "csp_Wex115shareGuard",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
    "key": "zca5775b02",
    "name": "🌖┃米搜┃网盘",
    "type": 3,
@@ -4341,6 +4631,17 @@
    "timeout": 15
   },
   {
+   "key": "csp_PanSou_盘搜",
+   "name": "盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/ali.jar"
+  },
+  {
    "key": "csp_PanSearch_网盘搜索",
    "name": "网盘搜索",
    "type": 3,
@@ -4442,7 +4743,7 @@
    "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
   },
   {
-   "key": "c001_Alist",
+   "key": "z224fb6bfa",
    "name": "🅿️Alist",
    "type": 3,
    "api": "csp_AList",
@@ -4453,7 +4754,18 @@
    "jar": "https://github.com/franksun1211/TVBOX/blob/main/APP/JAR/custom_spider-T3.jar?raw=true;md5;1b0fae7c99b09c6f66d6c39b114580a9"
   },
   {
-   "key": "c003_美剧迷",
+   "key": "zf632290d31",
+   "name": "新6V|网盘",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 60,
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/franksun1211__TXT/LS-main/%E7%A3%81%E5%8A%9B/%E7%A3%81%E5%8A%9B+netflav.jar",
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/franksun1211__TXT/LS-main/%E7%A3%81%E5%8A%9B/tokentemplate.json"
+  },
+  {
+   "key": "zd43421b4b",
    "name": "美剧迷|网盘",
    "type": 3,
    "api": "csp_MeijuMi",
@@ -4464,7 +4776,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.meijumi.net/$$$proxy$$$1"
   },
   {
-   "key": "c004_网盘配置",
+   "key": "zb6437e0c4",
    "name": "pg网盘┃配置",
    "type": 3,
    "api": "csp_Config",
@@ -4477,7 +4789,7 @@
    }
   },
   {
-   "key": "c004_PG_网盘配置",
+   "key": "zb9786c5f3",
    "name": "⚙️网盘及彈幕配置",
    "type": 3,
    "api": "csp_Config",
@@ -4486,7 +4798,18 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json"
   },
   {
-   "key": "c003_YingSo",
+   "key": "zff940553d",
+   "name": "⬇️【网盘类先扫码】⬇️",
+   "type": 3,
+   "api": "csp_Douban",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+   "jar": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/44F3D12_773_wex_20251116022852108newMediaImage.png;md5;96b3222e24cfb3d9a43a007b3e52f1c1"
+  },
+  {
+   "key": "zdb51e11ea",
    "name": "影搜|网盘搜索",
    "type": 3,
    "api": "csp_Yingso",
@@ -4494,7 +4817,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json"
   },
   {
-   "key": "c008_Libvio",
+   "key": "zdf06a515b",
    "name": "LIBVIO┃网盘",
    "type": 3,
    "api": "csp_LibvioGuard",
@@ -4505,7 +4828,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://www.libvio.fun/$$$null"
   },
   {
-   "key": "c004_yydsys",
+   "key": "z03898bfc2",
    "name": "玩你老哥┃网盘",
    "type": 3,
    "api": "csp_Wobg",
@@ -4516,7 +4839,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://tv.yydsys.top/$$$proxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$WNLG"
   },
   {
-   "key": "c004_蜡笔网盘",
+   "key": "z119009f0b",
    "name": "蜡笔┃网盘",
    "type": 3,
    "api": "csp_Wobg",
@@ -4527,7 +4850,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://duopan.fun/$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$LABI"
   },
   {
-   "key": "c004_Mogg",
+   "key": "zfb43acf0d",
    "name": "木偶哥哥┃网盘",
    "type": 3,
    "api": "csp_Wobg",
@@ -4538,7 +4861,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$http://www.mogg.top/$$$noproxy$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$MOGG"
   },
   {
-   "key": "c004_csp_Wobg_小二网盘",
+   "key": "zacc230cf5",
    "name": "☁小二网盘┃云",
    "type": 3,
    "api": "csp_Wobg",
@@ -4549,7 +4872,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://erxiaofn.click/$$$cfg$$$1$$$https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/wogg.json$$$ERXIAO"
   },
   {
-   "key": "c004_ddys",
+   "key": "z028bc6110",
    "name": "低端┃网盘",
    "type": 3,
    "api": "csp_Ddys",
@@ -4560,7 +4883,7 @@
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/dist/lib/tokenm.json$$$https://ddys.pro/$$$proxy$$$1$$$"
   },
   {
-   "key": "c003_csp_XYQHiker_盘搜索",
+   "key": "zd7940be1e",
    "name": "📀盘搜索(搜索)",
    "type": 3,
    "api": "csp_XYQHiker",

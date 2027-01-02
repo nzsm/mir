@@ -1,0 +1,17 @@
+{
+ "name": "低端影视|网盘（1站）",
+ "sites": [
+  {
+   "key": "csp_低端影视[盘]",
+   "name": "csp_低端影视[盘]",
+   "type": 3,
+   "api": "csp_Ddys",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$https://ddys.pro/$$$proxy$$$1$$$"
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar"
+}

@@ -1,0 +1,21 @@
+{
+ "name": "带壳 · 360|弹幕（2站）",
+ "sites": [
+  {
+   "key": "采集|弹幕",
+   "name": "采集|弹幕",
+   "type": 3,
+   "api": "csp_HBcms10",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar",
+   "ext": "https://360zy.com/api.php/provide/vod/"
+  },
+  {
+   "key": "zfb5fad6dc",
+   "name": "360|弹幕",
+   "type": 3,
+   "api": "csp_HBcms10",
+   "ext": "https://360zy.com/api.php/provide/vod/"
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
+}

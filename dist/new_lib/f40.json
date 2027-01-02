@@ -1,0 +1,17 @@
+{
+ "name": "LIBVIO|网盘（1站）",
+ "sites": [
+  {
+   "key": "csp_Libvio[盘]",
+   "name": "csp_LIBVIO[盘]",
+   "type": 3,
+   "api": "csp_Libvio",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$https://www.libvio.fun/$$$null"
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar"
+}

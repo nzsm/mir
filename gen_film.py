@@ -38,8 +38,11 @@ VIP_KW = ('youku.com', 'iqiyi.com', 'v.qq.com', 'mgtv.com', 'bilibili.com',
 
 
 def stable_key(name, api, idx):
+    """站点唯一 key。idx=0 时与原值完全一致（老 key 不变），idx>0 追加序号。
+    注意 idx 必须参与结果，否则 stable_key(...,0) 与 stable_key(...,1) 相同，
+    调用方 while k in used 的循环会永远退不出来（曾导致生成器卡死超时）。"""
     h = hashlib.md5(('%s|%s' % (name, api)).encode('utf-8')).hexdigest()[:9]
-    return 'z' + h
+    return 'z' + h + ('' if not idx else str(idx))
 
 
 def norm_api(api):
@@ -62,12 +65,16 @@ RAW_JAR = 'https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/'
 JAR_DIR = os.path.join(DIST, 'jars')
 
 
+_RE_WS = re.compile(r'\s+')
+
+
 def norm_name(n):
     """站名归一化：去 emoji 变体选择符、统一全半角、去首尾空白。
     老库和新库同一站的名字常差一个 VS16(U+FE0F)，直接比字符串会误判成两个站。
     """
     s = unicodedata.normalize('NFKC', str(n or ''))
-    return s.replace('\ufe0f', '').replace('\u200d', '').strip()
+    s = s.replace('\ufe0f', '').replace('\u200d', '')
+    return _RE_WS.sub('', s).strip()   # 去所有空白：'瓜子 app' 与 '瓜子app' 算同一站
 
 
 def jar_basename(v):
@@ -142,6 +149,58 @@ def tag(n, m):
     return '%s（%d站）' % (n, m)
 
 
+# 上游仓目录名 → 播放器里显示的中文仓名。
+# 老库里有中文名的站走 keep2.json 的老仓名，剩下没有中文名的新站按这里归类，
+# 免得仓名显示成 cece / wang-sex 这种文件名。
+OWNER_ZH = {
+    'woshishiq1__hipy-drpy2': '脚本仓·hipy-drpy2',
+    'wen9180__ziyong': '自用仓',
+    'franksun1211__TXT': '凡星仓·TXT',
+    'xiaohuonihao__baohe': '宝盒仓',
+    'franksun1211__TVBOX': '凡星仓·TVBOX',
+    'asdjkl66__TVbox': '乐哥仓·TVbox',
+    'rrzt__homeday': 'homeday仓',
+    'sky4726__sk': 'sky4726仓',
+    'xwyjc__aliluya': '阿里路亚仓',
+    'xiaoheiwawa__IPTV': '小黑娃仓·IPTV',
+    'xiaohuonihao__iptv': '宝盒仓·IPTV',
+    'wliqi495-create__jaychouqq': '周杰伦仓',
+}
+
+
+_LEGACY_CACHE = {}
+
+
+def build_legacy_names():
+    """老仓名表：keep2.json 里记录了 film_lib 每个仓文件对应的中文仓名。
+    用户是按这些中文名在播放器里认仓的（🔥关注公众号乐哥影视、🎃旺旺秒播…），
+    重建时必须沿用，否则站全在、仓名全变，他就找不到原来的仓。"""
+    out = {}
+    kp = os.path.join(DIST, 'keep2.json')
+    if not os.path.exists(kp):
+        return out
+    try:
+        rows = json.load(open(kp, encoding='utf-8'))
+    except Exception:
+        return out
+    for r in rows:
+        nm = str(r.get('name') or '')
+        if not nm:
+            continue
+        # 老仓名自带“等N站”，tag() 还会再拼“（N站）”，去掉后缀免得重复
+        nm = re.sub(r'等\d+站', '', nm).strip() or nm
+        p = os.path.join(DIST, 'film_lib', str(r.get('file') or ''))
+        if not os.path.exists(p):
+            continue
+        try:
+            o = json.load(open(p, encoding='utf-8'))
+        except Exception:
+            continue
+        for s in o.get('sites') or []:
+            out[(norm_name(s.get('name')), norm_api(s.get('api')))] = nm
+    return out
+
+
 def load_upstream():
     """返回 [(owner, cfg_rel, repo_obj)]"""
     repos = []
@@ -202,13 +261,20 @@ def build():
                 else:
                     s.pop('jar', None)
             rows.append({'owner': owner, 'cfg': cfg, 'spider': spider, 'site': s})
-    # 2) 全局去重（name, api）
+    # 2) 全局去重（归一化站名, api, jar）
+    # 同一站在不同上游仓会带不同空格/变体符，jar 不同则是不同引擎要保留，故 key 含 jar
     uniq = OrderedDict()
+    dups = 0
     for r in rows:
         s = r['site']
-        k = (str(s.get('name')), str(s.get('api')))
+        k = (norm_name(s.get('name')), norm_api(s.get('api')),
+             str(s.get('jar') or ''))
         if k not in uniq:
             uniq[k] = r
+        else:
+            dups += 1
+    print('uniq 去重掉 %d 个重复站，剩 %d' % (dups, len(uniq)))
+    print('[1 去重完成]', flush=True)
     # 3) key 唯一化
     used = set()
     for r in uniq.values():
@@ -223,23 +289,28 @@ def build():
             s['key'] = k
         used.add(k)
         fix_parse(s)
+    print('[2 key完成]', flush=True)
     # 4) 影视 / 网盘 分流
     film, nd = [], []
     for r in uniq.values():
         s = r['site']
         blob = str(s.get('name') or '') + ' ' + str(s.get('api') or '')
         (nd if any(k in blob for k in NETDISK_KW) else film).append(r)
+    print('[3 分流完成]', flush=True)
     # 5) 只增不删：补入上版有、这版没有的站
     prev = load_previous()
-    now_keys = set((str(r['site'].get('name')), str(r['site'].get('api'))) for r in film + nd)
-    now_norm = set((norm_name(r['site'].get('name')), str(r['site'].get('api'))) for r in film + nd)
+    now_keys = set((str(r['site'].get('name')), str(r['site'].get('api')),
+                    str(r['site'].get('jar') or '')) for r in film + nd)
+    now_norm = set((norm_name(r['site'].get('name')), str(r['site'].get('api')),
+                    str(r['site'].get('jar') or '')) for r in film + nd)
     carry = []
     for k, s in prev.items():
         if k in now_keys:
             continue
         # 再按归一化名称比一次：老库里的站名可能带/不带 emoji 变体符(VS16)，
         # 直接比字符串会把同一站当成两个，落库后 key 冲突
-        if (norm_name(s.get('name')), str(s.get('api'))) in now_norm:
+        if (norm_name(s.get('name')), str(s.get('api')),
+                str(s.get('jar') or '')) in now_norm:
             continue
         s = dict(s)
         if 'jar' in s:
@@ -264,49 +335,64 @@ def build():
         (nd if any(x in blob for x in NETDISK_KW) else film).append(
             {'owner': '_history', 'cfg': 'retained', 'spider': None, 'site': s})
         now_keys.add(k)
-        now_norm.add((norm_name(s.get('name')), str(s.get('api'))))
+        now_norm.add((norm_name(s.get('name')), str(s.get('api')),
+                      str(s.get('jar') or '')))
         carry.append(s)
+    print('[4 历史补入完成]', flush=True)
     # 6) 影视分仓（历史保留站不参与分仓，单独成仓）
+    legacy = _LEGACY_CACHE or build_legacy_names()
     groups = OrderedDict()
     for r in film:
         if r['owner'] == '_history':
             continue
-        gk = (r['owner'], r['cfg'], str(r['spider'] or ''))
+        s = r['site']
+        gname = legacy.get((norm_name(s.get('name')), norm_api(s.get('api'))))
+        if not gname:
+            gname = OWNER_ZH.get(r['owner']) or clean_name(r['cfg'])
+        gk = (gname or clean_name(r['cfg']),)
         groups.setdefault(gk, []).append(r)
-    big, small = [], {0: [], 1: []}
-    for (owner, cfg, spider), items in groups.items():
+    # 每个上游仓单独成一条多仓条目（仓名沿用上游原名+站数），不合并成“综合合集”：
+    # 用户在播放器里是按上游仓辨认的，合并后他找不到原来的仓
+    order, seen_nm = [], {}
+    for (gname,), items in groups.items():
         keep = [x['site'] for x in items]
-        shell = 1 if any(j in spider for j in SHELL_JARS) else 0
-        nm = clean_name(cfg)
-        if len(keep) >= 150:
-            big.append({'nm': nm, 'sites': keep, 'shell': shell, 'spider': spider or None})
+        sp = ''
+        for x in items:
+            sp = str(x.get('spider') or '')
+            if sp:
+                break
+        shell = 1 if any(j in sp for j in SHELL_JARS) else 0
+        nm = gname or '未命名仓'
+        if nm in seen_nm:                 # 不同上游仓撞了同名，加序号区分，不丢掉仓
+            seen_nm[nm] += 1
+            nm = '%s(%d)' % (nm, seen_nm[nm])
         else:
-            small[shell].append(keep)
-    g0 = sorted([g for g in big if not g['shell']], key=lambda x: -len(x['sites']))
-    g1 = sorted([g for g in big if g['shell']], key=lambda x: -len(x['sites']))
-
-    def pack(pools, shell):
-        out, ci = [], 0
-        pool = []
-        for k in pools:
-            pool += k
-        while pool:
-            ci += 1
-            part, pool = pool[:480], pool[480:]
-            out.append({'nm': '综合合集' + chr(64 + ci) + ('·带壳' if shell else ''),
-                        'sites': part, 'shell': shell})
+            seen_nm[nm] = 1
+        order.append({'nm': nm, 'sites': keep, 'shell': shell, 'spider': sp or None})
+    # 干净仓在前（站多的靠前），带壳仓统一排最后
+    g0 = sorted([g for g in order if not g['shell']], key=lambda x: -len(x['sites']))
+    g1 = sorted([g for g in order if g['shell']], key=lambda x: -len(x['sites']))
+    # 超大仓切片：单仓几千站播放器加载会卡，按 ≤900 站切块，仓名保留原名加序号
+    def _slice(gs):
+        out = []
+        for g in gs:
+            ss = g['sites']
+            if len(ss) > 1800:
+                for i, j in enumerate(range(0, len(ss), 900), 1):
+                    out.append(dict(g, sites=ss[j:j + 900],
+                                    nm='%s(%d)' % (g['nm'], i)))
+            else:
+                out.append(g)
         return out
+    g0, g1 = _slice(g0), _slice(g1)
 
-    order = []
-    order += g0
-    order += pack(small[0], 0)
-    order += g1
-    order += pack(small[1], 1)
+    order = g0 + g1
     # 历史保留仓只收真正落在影视侧的历史站；carry 里分到网盘的那些已经在网盘仓里了，
     # 再塞一遍就会造成同一个站两处重复、key 冲突
     hist = [r['site'] for r in film if r['owner'] == '_history']
     if hist:
         order.append({'nm': '历史保留·上游已下架', 'sites': hist, 'shell': 0})
+    print('[5 分仓完成]', flush=True)
     # 6b) 精选仓：白名单里实测能播真片的站，从原仓抽出放到首仓
     wl_path = os.path.join(DIST, 'good_whitelist.json')
     if os.path.exists(wl_path):
@@ -344,6 +430,68 @@ def build():
             if pick:
                 rest.insert(0, {'nm': '实测可播·真片', 'sites': pick, 'shell': 0})
             order = rest
+    print('[6 白名单完成]', flush=True)
+    # 6b2) 老库名字级兜底：film_lib 里有、当前库里没有的站（同 api 但站名不同也算一站，
+    # 比如“360｜采集”和“360”），一律补进历史保留仓，确保只增不删
+    _have = set((norm_name(s.get('name')), norm_api(s.get('api')))
+                for r in order for s in r['sites'])
+    _ex, _keys = [], set(str(s.get('key')) for r in order for s in r['sites'])
+    for _p in sorted(glob.glob(os.path.join(DIST, 'film_lib', '*.json'))):
+        try:
+            _o = json.load(open(_p, encoding='utf-8'))
+        except Exception:
+            continue
+        for _s in _o.get('sites') or []:
+            _kk = (norm_name(_s.get('name')), norm_api(_s.get('api')))
+            if _kk in _have:
+                continue
+            _have.add(_kk)
+            _s2 = dict(_s)
+            _s2['api'] = norm_api(_s2.get('api'))
+            _k = str(_s2.get('key') or '') or stable_key(_s2.get('name'), _s2.get('api'), 0)
+            _n = 1
+            while _k in _keys:
+                _k = stable_key(_s2.get('name'), _s2.get('api'), _n)
+                _n += 1
+            _s2['key'] = _k
+            _keys.add(_k)
+            _ex.append(_s2)
+    if _ex:
+        print('[老库兜底补入 %d 站]' % len(_ex), flush=True)
+        for _r in order:
+            if _r['nm'].startswith('历史保留'):
+                _r['sites'].extend(_ex)
+                break
+        else:
+            order.append({'nm': '历史保留·上游已下架', 'sites': _ex, 'shell': 0})
+    # 6c) 落盘前兜底去重：历史补入的站可能和主库里的站是同一个（名字只差空格/竖线），
+    # 同一个站出现两次会让播放器里看到两个一模一样的条目，只保留先出现的那份
+    _seen = set()
+    for r in order:
+        out = []
+        for s in r['sites']:
+            kk = (norm_name(s.get('name')), norm_api(s.get('api')),
+                  str(s.get('jar') or ''))
+            if kk in _seen:
+                continue
+            _seen.add(kk)
+            out.append(s)
+        r['sites'] = out
+    order = [r for r in order if r['sites']]
+    print('[7 兜底去重完成]', flush=True)
+    # 6d) 再走一遍 key 唯一化：老库补入的站可能带着旧 key，与现有站撞车
+    _uk = set()
+    for r in order:
+        for st in r['sites']:
+            k = str(st.get('key') or '').strip()
+            if not k or k in _uk:
+                k = stable_key(st.get('name'), st.get('api'), 0)
+                n = 1
+                while k in _uk:
+                    k = stable_key(st.get('name'), st.get('api'), n)
+                    n += 1
+                st['key'] = k
+            _uk.add(k)
     # 7) 落盘
     os.makedirs(LIB, exist_ok=True)
     for f in glob.glob(os.path.join(LIB, '*.json')):

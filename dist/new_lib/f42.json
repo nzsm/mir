@@ -1,0 +1,18 @@
+{
+ "name": "混合盘|网盘搜索（1站）",
+ "sites": [
+  {
+   "key": "csp_混合盘[盘]",
+   "name": "csp_混合盘[盘][搜]",
+   "type": 3,
+   "api": "csp_HunHePan",
+   "timeout": 60,
+   "ext": "./lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar"
+}

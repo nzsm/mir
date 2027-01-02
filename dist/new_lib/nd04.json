@@ -1,5 +1,5 @@
 {
- "name": "阿里（43站）",
+ "name": "阿里（45站）",
  "sites": [
   {
    "key": "阿里云盘",
@@ -142,6 +142,20 @@
     "type": "list",
     "ratio": 1.433
    }
+  },
+  {
+   "key": "z99ad8df35",
+   "name": "阿里｜云盘",
+   "type": 3,
+   "api": "csp_PanAli",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "jar": "https://ghfast.top/https://raw.githubusercontent.com/ls125781003/tvboxtg/main/潇洒/spider.jar"
   },
   {
    "key": "我的阿里",
@@ -521,7 +535,7 @@
    "ext": "file:///storage/emulated/0/plugin/py_ali.py"
   },
   {
-   "key": "c003_csp_XYQHikerAL_阿里云盘网",
+   "key": "zf296766f5",
    "name": "📀阿里云盘(搜索)",
    "type": 3,
    "api": "csp_XYQHikerAL",
@@ -530,6 +544,20 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/aa999ok/CK/%E6%97%A0%E5%BF%A7/Hk/XYQHiker/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98%E7%BD%91.json"
+  },
+  {
+   "key": "z9d6a1c2c01",
+   "name": "阿里｜配置中心",
+   "type": 3,
+   "api": "csp_Config",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/lemonguo121/Myuse/lib/mypg.jar",
+   "searchable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://raw.githubusercontent.com/nzsm/mir/main/mirror/woshishiq1__hipy-drpy2/lemonguo121/Myuse/lib/PG%E6%8E%A8%E9%80%81.json"
   }
  ]
 }

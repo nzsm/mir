@@ -1,0 +1,29 @@
+{
+ "name": "云搜（2站）",
+ "sites": [
+  {
+   "key": "csp_PanSearch[盘]",
+   "name": "csp_PanSearch[盘][搜]",
+   "type": 3,
+   "api": "csp_PanSearch",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "ext": "./lib/tokenm.json$$$null$$$proxy"
+  },
+  {
+   "key": "csp_UP云搜",
+   "name": "csp_UP云搜[盘][搜]",
+   "type": 3,
+   "api": "csp_UpYun",
+   "timeout": 30,
+   "ext": "./lib/tokenm.json",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   }
+  }
+ ],
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/pg.jar"
+}
