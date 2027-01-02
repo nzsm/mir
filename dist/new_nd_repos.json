@@ -8053,13 +8053,15 @@
     "searchable": 1,
     "filterable": 0,
     "changeable": 0,
-    "ext": "http://127.0.0.1:9978/file/tvfan/token.txt"
+    "ext": "http://127.0.0.1:9978/file/tvfan/token.txt",
+    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/alisz.jar"
    },
    {
     "key": "z9d6a1c2c0",
     "name": "阿里｜配置中心",
     "type": 3,
     "api": "csp_Config",
+    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/mypg.jar",
     "searchable": 0,
     "changeable": 0,
     "style": {
@@ -8233,7 +8235,8 @@
     "api": "csp_KungFu404",
     "searchable": 1,
     "filterable": 0,
-    "changeable": 0
+    "changeable": 0,
+    "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/csp_KungFu404.jar"
    },
    {
     "key": "csp_七夜",

@@ -1,21 +1,22 @@
 {
- "name": "带壳 · 360|弹幕（2站）",
+ "name": "带壳 · 天天|弹幕（2站）",
  "sites": [
   {
-   "key": "采集|弹幕",
-   "name": "采集|弹幕",
+   "key": "z026cd98ef",
+   "name": "天天|弹幕",
    "type": 3,
-   "api": "csp_HBcms10",
-   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/HBPQ.jar",
-   "ext": "https://360zy.com/api.php/provide/vod/"
+   "api": "csp_HBtiantian",
+   "ext": "http://tt.ysdqjs.cn/",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/huban.jar"
   },
   {
-   "key": "zfb5fad6dc",
-   "name": "360|弹幕",
+   "key": "z3c552678c",
+   "name": "123|弹幕",
    "type": 3,
-   "api": "csp_HBcms10",
-   "ext": "https://360zy.com/api.php/provide/vod/"
+   "api": "csp_HBmoou",
+   "ext": "https://123ysw.com",
+   "jar": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/huban.jar"
   }
  ],
- "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/spider.jar"
+ "spider": "https://raw.githubusercontent.com/nzsm/mir/main/dist/jars/custom_spider.jar"
 }

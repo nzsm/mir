@@ -16,7 +16,9 @@
 8. 只增不删：把上一次生成的站并进来，上一版里这一版没有的站，放进"历史保留"仓，
    一个都不丢。
 """
-import json, os, glob, re, hashlib, urllib.parse, unicodedata
+import json
+import os, glob, re, hashlib, urllib.parse, unicodedata
+from urllib.parse import unquote
 from collections import Counter, OrderedDict
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -174,48 +176,45 @@ _LEGACY_CACHE = {}
 _JAR_CLS = None
 
 
-def jar_classes():
-    """所有引擎 jar 里实际存在的 spider 类名集合（带缓存，jar 目录变了才重扫）。
-    类名站（csp_XXX）靠 jar 里同名类工作；类不存在时播放器加载失败会退回网页模式，
-    抓到的是源站首页——源站若已停服就会弹出作者的“跑路公告”，看着像我们坏了。"""
-    global _JAR_CLS
-    if _JAR_CLS is not None:
-        return _JAR_CLS
-    cache = os.path.join(DIST, 'jar_classes.json')
-    jd = JAR_DIR
-    newest = 0
-    for f in glob.glob(os.path.join(jd, '*.jar')):
-        try:
-            newest = max(newest, os.path.getmtime(f))
-        except Exception:
-            pass
-    if os.path.exists(cache):
-        try:
-            c = json.load(open(cache, encoding='utf-8'))
-            if float(c.get('mtime') or 0) >= newest and c.get('classes'):
-                _JAR_CLS = set(c['classes'])
-                return _JAR_CLS
-        except Exception:
-            pass
-    got = set()
-    for f in sorted(glob.glob(os.path.join(jd, '*.jar'))):
-        try:
-            with zipfile.ZipFile(f) as z:
-                for n in z.namelist():
-                    if not n.endswith('.dex'):
-                        continue
-                    b = z.read(n)
-                    for m in re.finditer(rb'Lcom/github/catvod/spider/([A-Za-z0-9_$]+);', b):
-                        got.add(m.group(1).decode('ascii', 'ignore'))
-        except Exception:
-            continue
-    _JAR_CLS = got
+_JAR2 = None
+_CLS2JAR = None
+def jar_map():
+    global _JAR2, _CLS2JAR
+    if _JAR2 is not None:
+        return _JAR2, _CLS2JAR
+    fp = os.path.join(DIST, 'jar_classes_map.json')
+    _JAR2, _CLS2JAR = {}, {}
     try:
-        json.dump({'mtime': newest, 'classes': sorted(got)},
-                  open(cache, 'w', encoding='utf-8'), ensure_ascii=False)
+        raw = json.load(open(fp, encoding='utf-8'))
     except Exception:
-        pass
-    return got
+        raw = {}
+    for b, cl in raw.items():
+        _JAR2[b] = set(cl)
+    # 类越少的包优先，避免为了一个类塞进几 MB 的大包
+    for b in sorted(_JAR2, key=lambda x: len(_JAR2[x])):
+        for c in _JAR2[b]:
+            _CLS2JAR.setdefault(c, b)
+    return _JAR2, _CLS2JAR
+
+
+def pick_jar(cls, cur, sp):
+    """给类名配一个真正含它的引擎包：先站级、再仓级、最后挑最小的含该类包"""
+    jm, c2j = jar_map()
+    for cand in (cur, sp):
+        b = os.path.basename(str(cand or ''))
+        if b and cls in jm.get(b, ()):
+            return str(cand)
+    b = c2j.get(cls)
+    if b:
+        return RAW_JAR + b
+    return None
+
+
+def jar_classes():
+    jm, _ = jar_map()
+    if not jm:
+        return set()
+    return set().union(*jm.values())
 
 
 def build_legacy_names():
@@ -397,9 +396,20 @@ def build():
         s = r['site']
         # 类名站先查引擎有没有这个类：缺类的单独隔离，免得它在主仓里点开就是网页嗅探/公告页
         _api = str(s.get('api') or '')
-        if _api.startswith('csp_') and _api[4:] not in JAR_CLS:
-            gname = '⛔引擎缺失·待补（点开无法加载）'
-        else:
+        gname = None
+        if _api.startswith('csp_'):
+            _jm, _ = jar_map()
+            _cls = _api[4:]
+            _cur = os.path.basename(unquote(str(s.get('jar') or '')))
+            _sp = os.path.basename(str(r.get('spider') or ''))
+            # 只看这个站真正会加载的那个包，全库有别的包含这个类没用
+            if _cls not in _jm.get(_cur, ()) and _cls not in _jm.get(_sp, ()):
+                _hit = pick_jar(_cls, s.get('jar'), r.get('spider'))
+                if _hit:
+                    s['jar'] = _hit
+                else:
+                    gname = '⛔引擎缺失·待补（点开无法加载）'
+        if not gname:
             gname = legacy.get((norm_name(s.get('name')), norm_api(s.get('api'))))
             if not gname:
                 gname = OWNER_ZH.get(r['owner']) or clean_name(r['cfg'])
